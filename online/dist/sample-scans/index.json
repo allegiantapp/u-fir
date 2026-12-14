@@ -1,0 +1,37 @@
+[
+ {
+  "file": "01 FIR clean scan.jpg",
+  "about": "A clean scan, straight on the page"
+ },
+ {
+  "file": "02 FIR tilted photocopy.jpg",
+  "about": "A tilted, specked photocopy"
+ },
+ {
+  "file": "03 FIR phone photo.jpg",
+  "about": "A photo taken with a phone on a desk: at an angle, with a shadow"
+ },
+ {
+  "file": "04 FIR second case.jpg",
+  "about": "A different made-up case: liquor from another State in an auto rickshaw"
+ },
+ {
+  "file": "05 FIR scanned PDF.pdf",
+  "about": "A scanned PDF: the picture inside a PDF, read by the text reader"
+ },
+ {
+  "file": "08 FIR handwritten cursive.jpg",
+  "about": "Handwritten in joined-up English writing",
+  "ai": true
+ },
+ {
+  "file": "09 FIR handwritten Telugu.jpg",
+  "about": "Handwritten in Telugu on a bilingual form, scanned; one figure struck out and rewritten",
+  "ai": true
+ },
+ {
+  "file": "10 FIR handwritten Telugu phone photo.jpg",
+  "about": "The same Telugu FIR photographed on a desk at an angle, with a shadow",
+  "ai": true
+ }
+]

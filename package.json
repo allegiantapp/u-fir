@@ -1,0 +1,12 @@
+{
+  "name": "ufir-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "u-FIR online view-only copy (Node.js). The full app is the Python backend in backend/.",
+  "main": "online/server.js",
+  "scripts": {
+    "start": "node online/server.js",
+    "build": "node -e \"console.log('online/dist is prebuilt; nothing to build')\""
+  },
+  "engines": { "node": ">=18" }
+}

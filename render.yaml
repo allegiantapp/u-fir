@@ -8,13 +8,7 @@ services:
     envVars:
       - key: UFIR_DATA_KEY
         sync: false        # paste from deploy/DATA_KEY.txt on the owner's computer
-      - key: ANTHROPIC_API_KEY
-        sync: false
       - key: UFIR_JWT_SECRET
         generateValue: true
       - key: UFIR_LLM_PROVIDER
-        value: claude
-      - key: UFIR_PAID_API_APPROVED
-        value: "true"
-      - key: UFIR_SPEND_LIMIT_USD
-        value: "1.00"
+        value: offline   # fixed rules only; no AI model is called
