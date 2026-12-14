@@ -22,7 +22,11 @@ COPY deploy deploy
 COPY --from=web /web/dist frontend/dist
 # Load the text reader once at build time so the first upload is not slow.
 RUN cd backend && python -c "from ufir.scan import _engine; _engine()" || true
-RUN chmod +x deploy/start.sh
+# Hugging Face runs the container as user 1000; give that user the folders the app writes to.
+RUN chmod +x deploy/start.sh \
+ && useradd -m -u 1000 user \
+ && mkdir -p data && chown -R user /app
+USER user
 ENV PYTHONUNBUFFERED=1
 EXPOSE 7860
 CMD ["sh", "deploy/start.sh"]
