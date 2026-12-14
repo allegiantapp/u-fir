@@ -9,6 +9,8 @@ if [ ! -f data/ufir.db ]; then
     echo "Unlocking the demo data..."
     openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:UFIR_DATA_KEY \
       -in deploy/data.bundle.enc | tar -xz -C data
+    # The hosted copy keeps its own spending count, starting from zero, against UFIR_SPEND_LIMIT_USD.
+    rm -f data/cache/usage.jsonl
   else
     echo "No UFIR_DATA_KEY set: starting with an empty database."
   fi
