@@ -17,4 +17,4 @@ services:
       - key: UFIR_PAID_API_APPROVED
         value: "true"
       - key: UFIR_SPEND_LIMIT_USD
-        value: "5.00"
+        value: "1.00"
