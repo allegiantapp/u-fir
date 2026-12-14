@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1140" width="1000" height="1140" font-family="Calibri, 'Nirmala UI', 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/></marker>
+  </defs>
+  <rect width="1000" height="1140" fill="#ffffff"/>
+
+  <!-- Input -->
+  <rect x="0" y="0" width="680" height="104" rx="12" fill="#F2F7FC" stroke="#9DC3E6" stroke-width="1.5"/>
+  <text x="24" y="33" font-size="20" font-weight="700" fill="#1F3864">Facts from the case record</text>
+  <g font-size="18" fill="#3F4A5A">
+    <text x="24" y="63">Offence type · items and quantity seized · number of accused ·</text>
+    <text x="24" y="87">network membership · earlier cases of the accused · station</text>
+  </g>
+  <path d="M340 104 V136" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+  <!-- 1 Candidates -->
+  <rect x="0" y="138" width="680" height="128" rx="12" fill="#ffffff" stroke="#1F3864" stroke-width="2"/>
+  <circle cx="38" cy="172" r="17" fill="#2E75B6"/><text x="38" y="179" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="66" y="180" font-size="21" font-weight="700" fill="#1F3864">Candidates from the verified catalogue</text>
+  <g font-size="17.5" fill="#3F4A5A">
+    <text x="24" y="210">Only sections listed for this offence type, from 125 sections in five Acts:</text>
+    <text x="24" y="233">AP Excise Act 1968, AP Prohibition Act 1995, NDPS Act 1985, BNSS, CrPC.</text>
+    <text x="24" y="256">Nothing outside the catalogue can be suggested.</text>
+  </g>
+  <path d="M340 266 V298" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+  <!-- 2 Practice -->
+  <rect x="0" y="300" width="680" height="104" rx="12" fill="#ffffff" stroke="#1F3864" stroke-width="2"/>
+  <circle cx="38" cy="334" r="17" fill="#2E75B6"/><text x="38" y="341" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="66" y="342" font-size="21" font-weight="700" fill="#1F3864">Rank by earlier practice</text>
+  <g font-size="17.5" fill="#3F4A5A">
+    <text x="24" y="372">How often similar earlier cases were charged with each section:</text>
+    <text x="24" y="395">at this station (weight 60%) and statewide (weight 40%).</text>
+  </g>
+  <path d="M340 404 V436" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+  <!-- 3 Rules -->
+  <rect x="0" y="438" width="680" height="190" rx="12" fill="#ffffff" stroke="#1F3864" stroke-width="2"/>
+  <circle cx="38" cy="472" r="17" fill="#2E75B6"/><text x="38" y="479" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="66" y="480" font-size="21" font-weight="700" fill="#1F3864">Apply explicit rules</text>
+  <g fill="#DEEAF6" stroke="#9DC3E6" stroke-width="1">
+    <rect x="24" y="496" width="632" height="38" rx="8"/>
+    <rect x="24" y="540" width="632" height="38" rx="8"/>
+    <rect x="24" y="584" width="632" height="38" rx="8"/>
+  </g>
+  <g font-size="17" fill="#1F3864">
+    <text x="40" y="521"><tspan font-weight="700">Ganja:</tspan> quantity sets the NDPS tier (under 1 kg small, over 20 kg commercial)</text>
+    <text x="40" y="565"><tspan font-weight="700">3+ accused or a known network:</tspan> the conspiracy section is suggested</text>
+    <text x="40" y="609"><tspan font-weight="700">Earlier cases:</tspan> enhanced punishment flagged; needs a previous conviction</text>
+  </g>
+  <path d="M340 628 V660" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+  <!-- 4 Consistency -->
+  <rect x="0" y="662" width="680" height="92" rx="12" fill="#ffffff" stroke="#1F3864" stroke-width="2"/>
+  <circle cx="38" cy="696" r="17" fill="#2E75B6"/><text x="38" y="703" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="66" y="704" font-size="21" font-weight="700" fill="#1F3864">Check consistency</text>
+  <text x="24" y="736" font-size="17.5" fill="#3F4A5A">Flag when this station’s usual section differs from the statewide majority.</text>
+  <path d="M340 754 V786" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+  <!-- Output -->
+  <rect x="0" y="788" width="680" height="96" rx="12" fill="#DEEAF6" stroke="#2E75B6" stroke-width="2"/>
+  <text x="24" y="820" font-size="20" font-weight="700" fill="#1F3864">Ranked suggestions for the officer</text>
+  <g font-size="17.5" fill="#3F4A5A">
+    <text x="24" y="848">Each with the section text, penalty, official source and its evidence,</text>
+    <text x="24" y="871">e.g. “APP s.8(e): charged in 56% of 235 similar cases at this station”</text>
+  </g>
+  <path d="M340 884 V916" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+  <!-- Officer decision -->
+  <path d="M340 918 L480 982 L340 1046 L200 982 Z" fill="#FBE5D6" stroke="#C55A11" stroke-width="2"/>
+  <text x="340" y="977" font-size="19" font-weight="700" fill="#1F3864" text-anchor="middle">Officer</text>
+  <text x="340" y="1000" font-size="19" font-weight="700" fill="#1F3864" text-anchor="middle">decides</text>
+  <path d="M200 982 H150 V1064" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <path d="M480 982 H530 V1064" stroke="#1F3864" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <text x="165" y="970" font-size="16" font-weight="700" fill="#3F4A5A" text-anchor="middle">Accept</text>
+  <text x="515" y="970" font-size="16" font-weight="700" fill="#3F4A5A" text-anchor="middle">Reject</text>
+  <rect x="0" y="1066" width="300" height="72" rx="10" fill="#E2F0D9" stroke="#548235" stroke-width="1.5"/>
+  <text x="150" y="1095" font-size="18.5" font-weight="700" fill="#1F3864" text-anchor="middle">Accepted</text>
+  <text x="150" y="1120" font-size="16" fill="#3F4A5A" text-anchor="middle">pre-fills the charge-sheet draft</text>
+  <rect x="380" y="1066" width="300" height="72" rx="10" fill="#EEF0F3" stroke="#8A94A6" stroke-width="1.5"/>
+  <text x="530" y="1095" font-size="18.5" font-weight="700" fill="#1F3864" text-anchor="middle">Rejected</text>
+  <text x="530" y="1120" font-size="16" fill="#3F4A5A" text-anchor="middle">recorded; not used in the draft</text>
+
+  <!-- Side notes -->
+  <rect x="720" y="138" width="280" height="128" rx="12" fill="#F2F7FC" stroke="#9DC3E6" stroke-width="1.5"/>
+  <text x="738" y="168" font-size="18" font-weight="700" fill="#1F3864">Verified against</text>
+  <g font-size="16" fill="#3F4A5A">
+    <text x="738" y="194">India Code, AP Gazette</text>
+    <text x="738" y="216">amendment Acts and the</text>
+    <text x="738" y="238">Narcotics Control Bureau</text>
+  </g>
+  <path d="M720 202 H682" stroke="#9DC3E6" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+
+  <rect x="720" y="300" width="280" height="200" rx="12" fill="#F2F7FC" stroke="#2E75B6" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="738" y="332" font-size="18" font-weight="700" fill="#1F3864">Optional AI model</text>
+  <g font-size="16" fill="#3F4A5A">
+    <text x="738" y="360">May re-rank the same</text>
+    <text x="738" y="382">candidates and explain</text>
+    <text x="738" y="404">them in plain language.</text>
+    <text x="738" y="434" font-weight="700" fill="#1F3864">It cannot add a section</text>
+    <text x="738" y="456" font-weight="700" fill="#1F3864">that is not in the</text>
+    <text x="738" y="478" font-weight="700" fill="#1F3864">catalogue.</text>
+  </g>
+  <path d="M720 480 H682" stroke="#2E75B6" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+
+  <rect x="720" y="662" width="280" height="222" rx="12" fill="#FBE5D6" stroke="#C55A11" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="738" y="692" font-size="18" font-weight="700" fill="#1F3864">Example from the prototype</text>
+  <g font-size="16" fill="#3F4A5A">
+    <text x="738" y="718">Crime No. 89/2026, Palasa:</text>
+    <text x="738" y="746">Suggested APP s.8(e) (56%)</text>
+    <text x="738" y="768">and s.8-B (44%) of similar</text>
+    <text x="738" y="790">cases at this station.</text>
+    <text x="738" y="818" font-weight="700" fill="#1F3864">Flag: most stations charge</text>
+    <text x="738" y="840" font-weight="700" fill="#1F3864">AP Excise Act s.34(a) for</text>
+    <text x="738" y="862" font-weight="700" fill="#1F3864">this offence.</text>
+  </g>
+  <path d="M720 708 H682" stroke="#C55A11" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+
+  <rect x="720" y="1000" width="280" height="138" rx="12" fill="#DEEAF6" stroke="#1F3864" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="738" y="1030" font-size="18" font-weight="700" fill="#1F3864">Audit trail</text>
+  <g font-size="16" fill="#3F4A5A">
+    <text x="738" y="1056">Every suggestion and every</text>
+    <text x="738" y="1078">accept or reject is recorded:</text>
+    <text x="738" y="1100">who, when and which model.</text>
+  </g>
+  <path d="M720 1102 H682" stroke="#1F3864" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+</svg>

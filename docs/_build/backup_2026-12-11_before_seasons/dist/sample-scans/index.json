@@ -1,0 +1,22 @@
+[
+ {
+  "file": "01 FIR clean scan.jpg",
+  "about": "A clean scan, straight on the page"
+ },
+ {
+  "file": "02 FIR tilted photocopy.jpg",
+  "about": "A tilted, specked photocopy"
+ },
+ {
+  "file": "03 FIR phone photo.jpg",
+  "about": "A photo taken with a phone on a desk: at an angle, with a shadow"
+ },
+ {
+  "file": "04 FIR second case.jpg",
+  "about": "A different made-up case: liquor from another State in an auto rickshaw"
+ },
+ {
+  "file": "05 FIR scanned PDF.pdf",
+  "about": "A scanned PDF: the picture inside a PDF, read by the text reader"
+ }
+]

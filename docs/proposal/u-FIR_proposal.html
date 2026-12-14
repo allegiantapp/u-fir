@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>u-FIR — Proposal to the AP Prohibition &amp; Excise Department</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Telugu:wght@400;600&family=Public+Sans:wght@400;500;600;700&family=Spectral:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 17mm 17mm 19mm 17mm; }
+  :root {
+    --ink: #1d2a3a; --ink2: #485365; --muted: #5a6272; --rule: #d8ccb0; --paper: #f3eee2; --manila: #ebe3cf;
+    --card: #fffdf8; --tape: #a8251c; --blue: #2d6aa8; --green: #2c6a4c;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Public Sans", "Noto Sans Telugu", Arial, sans-serif; font-size: 10.2pt; line-height: 1.5; color: var(--ink); background: #fff; }
+  h1, h2, h3 { font-family: Spectral, Georgia, serif; color: var(--ink); margin: 0; }
+  h1 { font-size: 30pt; line-height: 1.08; font-weight: 600; letter-spacing: -0.01em; }
+  h2 { font-size: 17pt; font-weight: 600; margin: 0 0 8pt; padding-left: 11pt; border-left: 4pt solid var(--tape); line-height: 1.2; }
+  h3 { font-size: 12pt; font-weight: 600; margin: 12pt 0 4pt; }
+  p { margin: 0 0 7pt; }
+  ul { margin: 0 0 8pt; padding-left: 15pt; }
+  li { margin: 0 0 3pt; }
+  b, strong { font-weight: 600; }
+  .eyebrow { font-size: 8pt; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tape); }
+  .muted { color: var(--muted); }
+  .small { font-size: 8.6pt; }
+  .mono { font-family: "IBM Plex Mono", "Noto Sans Telugu", Consolas, monospace; }
+  section { margin: 0 0 16pt; }
+  .page-break { break-before: page; }
+  .keep { break-inside: avoid; }
+  figure { margin: 6pt 0 12pt; break-inside: avoid; }
+  figure img { width: 100%; display: block; border: 0.75pt solid var(--rule); border-radius: 3pt; }
+  figcaption { font-size: 8.6pt; color: var(--muted); margin-top: 4pt; }
+  figcaption b { color: var(--ink); }
+
+  /* cover */
+  .cover { position: relative; padding: 4pt 0 0 18pt; border-left: 7pt solid var(--tape); margin-bottom: 18pt; }
+  .cover h1 em { font-style: italic; color: var(--tape); }
+  .cover .sub { font-size: 12pt; color: var(--ink2); margin: 10pt 0 14pt; max-width: 150mm; line-height: 1.45; }
+  .meta { display: grid; grid-template-columns: 32mm 1fr; gap: 3pt 10pt; font-size: 9.4pt; }
+  .meta div:nth-child(odd) { color: var(--muted); }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7pt; margin: 10pt 0 6pt; }
+  .kpi { background: var(--paper); border-radius: 4pt; padding: 8pt 9pt 9pt; break-inside: avoid; }
+  .kpi .v { font-family: Spectral, Georgia, serif; font-size: 21pt; font-weight: 600; line-height: 1.05; }
+  .kpi .l { font-size: 8.4pt; color: var(--ink2); margin-top: 3pt; line-height: 1.35; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 4pt 0 10pt; break-inside: auto; }
+  th { text-align: left; font-size: 7.6pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding: 5pt 6pt; border-bottom: 1pt solid var(--ink2); }
+  td { padding: 5pt 6pt; border-bottom: 0.6pt solid var(--rule); vertical-align: top; }
+  tr { break-inside: avoid; }
+  td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td b { color: var(--ink); }
+
+  .note { background: #f7e1db; border-left: 3pt solid var(--tape); padding: 7pt 10pt; border-radius: 0 3pt 3pt 0; font-size: 9.2pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .note.info { background: #e6eef7; border-left-color: var(--blue); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12pt; }
+  .two-61 { display: grid; grid-template-columns: 1.45fr 1fr; gap: 12pt; align-items: start; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 8pt; }
+  .card { background: var(--card); border: 0.75pt solid var(--rule); border-radius: 4pt; padding: 9pt 10pt; break-inside: avoid; }
+  .card h3 { margin-top: 0; font-size: 11pt; }
+  .cards .card { font-size: 9.3pt; line-height: 1.45; padding: 8pt 10pt; }
+  .cards .card li { margin-bottom: 2pt; }
+  .step { display: inline-block; width: 15pt; height: 15pt; line-height: 15pt; text-align: center; border-radius: 50%; background: var(--tape); color: #fff; font-family: "Public Sans", Arial, sans-serif; font-size: 8.5pt; font-weight: 700; margin-right: 6pt; vertical-align: 1pt; }
+  mark { color: inherit; padding: 0 1pt; border-radius: 1.5pt; }
+  mark.p { background: rgba(250, 204, 21, 0.45); }
+  mark.s { background: rgba(74, 222, 128, 0.38); }
+  mark.v { background: rgba(96, 165, 250, 0.38); }
+  mark.l { background: rgba(168, 37, 28, 0.15); text-decoration: underline 1pt var(--tape); text-underline-offset: 2pt; }
+  .record { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 8.4pt; line-height: 1.65; background: var(--card); }
+  .facts { display: grid; grid-template-columns: 20mm 1fr; gap: 2pt 8pt; font-size: 9pt; }
+  .facts div:nth-child(odd) { color: var(--muted); }
+  .timeline td:first-child { white-space: nowrap; font-weight: 600; width: 27mm; }
+  .tick { color: var(--green); font-weight: 700; }
+  .flow { width: 100%; height: auto; display: block; }
+</style>
+</head>
+<body>
+
+<!-- ============================== COVER + SUMMARY ============================== -->
+<div class="cover">
+  <div class="eyebrow">Proposal · AI-Enabled Unified First Information Report (u-FIR)</div>
+  <h1 style="margin-top:8pt">Every excise case file, <em>read</em>, linked and searchable</h1>
+  <p class="sub">u-FIR turns the department’s FIRs, case diaries and charge sheets, written exactly as officers write them today, into intelligence officers can search and act on.</p>
+  <div class="meta">
+    <div>Submitted to</div><div>Andhra Pradesh Prohibition &amp; Excise Department · AI Living Labs Hackathon Arena</div>
+    <div>Applicant</div><div>[Team / entity name]</div>
+    <div>Contact</div><div>[Name · email · mobile]</div>
+    <div>Date</div><div>28 October 2026</div>
+    <div>Status</div><div>Working prototype, demonstrated on a five-year synthetic dataset</div>
+  </div>
+</div>
+
+<section>
+  <h2>Summary</h2>
+  <p>The department’s case records are free text. Each case produces an FIR, case diaries and a charge sheet, written differently from station to station, and the same accused is spelled differently from one record to the next. Years of records therefore cannot be searched, compared or connected; spotting a repeat offender depends on an officer’s memory.</p>
+  <p><b>u-FIR reads these records as they are</b>, in English, Telugu or a mix, without asking officers to change how they write. It extracts who was involved, what was seized and which laws were applied, and links every fact to the line it came from. It recognises the same person across spellings and scripts, reveals networks, suggests verified legal sections, drafts case diaries and charge sheets, maps hotspots and answers officers’ questions. Every officer sees only their jurisdiction, and every AI output is recorded for review.</p>
+  <p>This is a <b>working prototype</b>, not a mock-up. On a five-year synthetic dataset of 8,433 cases in three districts, it measured:</p>
+  <div class="kpis">
+    <div class="kpi"><div class="v">98.5%</div><div class="l">of links between records of the same person are correct</div></div>
+    <div class="kpi"><div class="v">24 / 24</div><div class="l">hidden criminal networks found</div></div>
+    <div class="kpi"><div class="v">92%</div><div class="l">top legal-section suggestion matched what was charged</div></div>
+    <div class="kpi"><div class="v">93%</div><div class="l">of the top-5% high-risk list were booked again within a year</div></div>
+  </div>
+  <p class="small muted">All figures are measured on synthetic data; §7 explains how, and why real records will be harder. We propose a 60-day pilot in three excise districts (§10) whose first task is to repeat these measurements on real records.</p>
+</section>
+
+<section>
+  <h2>1 · The problem</h2>
+  <ul>
+    <li><b>Records are free text.</b> Accused, seizures, vehicles and sections sit inside long descriptions in FIRs, case diaries, progress reports and charge sheets.</li>
+    <li><b>Every station writes differently,</b> and one person appears as “Kolla Venkata Ramana”, “K. V. Ramana”, “Venkataramana K” or “కొల్ల వెంకట రమణ”.</li>
+    <li><b>No view across cases.</b> Officers cannot easily look back over years of cases, connect repeat offenders, or see who works with whom.</li>
+    <li><b>Legal sections depend on memory,</b> so charging practice differs between stations and districts.</li>
+    <li><b>Paperwork takes time</b> that should go to investigation: summaries, case diaries and charge sheets are prepared by hand.</li>
+  </ul>
+</section>
+
+<!-- ============================== WHAT IT DOES ============================== -->
+<section>
+  <h2>2 · What u-FIR does, against the department’s goals</h2>
+  <table>
+    <tr><th style="width:27%">Department goal</th><th>What u-FIR does</th></tr>
+    <tr><td><b>All case records as digital, structured data</b></td><td>Reads FIRs, case diaries, charge sheets and the case register. Extracts accused (name, alias, father, age, residence, phone), seizures (item, quantity, standardised to litres or kg), vehicles and legal sections. Each fact is linked to the exact line it came from; originals are never modified.</td></tr>
+    <tr><td><b>Understand a case quickly</b></td><td>One case file with a plain-language summary, a timeline (FIR, case diary entries, arrests, charge sheet), gaps that need attention (e.g. no charge sheet after 60 days, accused still absconding) and every linked case.</td></tr>
+    <tr><td><b>Suggest the right laws and sections</b></td><td>Suggestions drawn only from a catalogue of 125 sections verified against official texts (AP Excise Act 1968, AP Prohibition Act 1995, NDPS Act 1985, BNSS 2023, CrPC). Ranked by what similar earlier cases were charged with and by explicit rules, e.g. the NDPS ganja quantity tiers. Each shows the section text, penalty and official source. The officer accepts or rejects.</td></tr>
+    <tr><td><b>Spot repeat offenders and networks</b></td><td>Recognises the same person across spellings, initials, word order and Telugu script. Finds networks from people booked together, shared vehicles and shared phone numbers, and highlights who connects the group.</td></tr>
+    <tr><td><b>Case diaries and charge sheets generated</b></td><td>Drafts in the department’s format, pre-filled with accused (and every spelling on record), accepted sections, property, previous involvement and pending items. Officer edits are saved and recorded.</td></tr>
+    <tr><td><b>Crime hotspots identified</b></td><td>Village-level map of cases for any period and offence, with alerts for villages where cases are rising sharply.</td></tr>
+    <tr><td><b>A role-based chatbot</b></td><td>An assistant that answers in English or Telugu using only records the officer is allowed to see, and links every answer to the cases and people it cites.</td></tr>
+    <tr><td><b>Every AI decision recorded</b></td><td>A tamper-evident audit trail of every extraction, suggestion, summary, draft and answer, and every officer decision: who, when and which model.</td></tr>
+    <tr><td><b>Predict risk</b> (pilot measure)</td><td>Three models, each with plain-language reasons: people likely to be booked again within 12 months; licensed outlets likely to fail a decoy check; villages likely to see an offence next month.</td></tr>
+  </table>
+  <p class="small muted">Results are available in the officer web app and through a REST API for other department systems.</p>
+</section>
+
+<!-- ============================== HOW IT WORKS (FLOWCHART) ============================== -->
+<section class="page-break">
+  <h2>3 · How it works</h2>
+  <p>Figure 1 shows the path from the records the department already holds to what officers see. Stages 1 and 2 build the structured, linked record; stage 3 turns it into intelligence; stage 4 puts it in officers’ hands. The governance controls at the bottom apply to every stage.</p>
+  <figure>
+  <svg class="flow" viewBox="0 0 1000 1156" role="img" aria-label="Flowchart: department records are read and stored, people are linked across records with officer review for unsure links, intelligence is produced (networks, legal sections, risk, hotspots, summaries and drafts), and delivered to officers through the web app, assistant and API, with governance across every stage." font-family="'Public Sans', 'Noto Sans Telugu', Arial, sans-serif">
+    <defs>
+      <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d2a3a"/></marker>
+    </defs>
+
+    <!-- Records -->
+    <text x="0" y="20" font-size="16" font-weight="700" letter-spacing="2" fill="#a8251c">DEPARTMENT RECORDS, AS OFFICERS WRITE THEM TODAY · ENGLISH, TELUGU OR MIXED</text>
+    <rect x="0" y="34" width="310" height="90" rx="10" fill="#f3eee2" stroke="#cdbf9f" stroke-width="1.5"/>
+    <rect x="345" y="34" width="310" height="90" rx="10" fill="#f3eee2" stroke="#cdbf9f" stroke-width="1.5"/>
+    <rect x="690" y="34" width="310" height="90" rx="10" fill="#f3eee2" stroke="#cdbf9f" stroke-width="1.5"/>
+    <g font-size="20" font-weight="600" fill="#1d2a3a" text-anchor="middle">
+      <text x="155" y="72">FIRs, case diaries,</text><text x="155" y="98">charge sheets</text>
+      <text x="500" y="72">Case register</text><text x="500" y="98">(five years)</text>
+      <text x="845" y="72">Decoy-check</text><text x="845" y="98">results</text>
+    </g>
+    <g stroke="#1d2a3a" stroke-width="2.5" fill="none">
+      <path d="M155 124 V146 M500 124 V146 M845 124 V146 M155 146 H845"/>
+      <path d="M340 146 V170" marker-end="url(#ah)"/>
+    </g>
+
+    <!-- 1 Read and store -->
+    <rect x="0" y="172" width="680" height="160" rx="12" fill="#fffdf8" stroke="#1d2a3a" stroke-width="2"/>
+    <text x="28" y="210" font-size="22" font-weight="700"><tspan fill="#a8251c">1</tspan><tspan dx="12" fill="#1d2a3a">Read and store</tspan></text>
+    <g font-size="19" fill="#485365">
+      <text x="28" y="240">Originals are kept unchanged and fingerprinted. Accused,</text>
+      <text x="28" y="264">seizures, vehicles and legal sections are extracted, by</text>
+      <text x="28" y="288">rules (offline) or by an AI model, and every fact is linked</text>
+      <text x="28" y="312">to the exact line it came from.</text>
+    </g>
+    <rect x="740" y="172" width="260" height="160" rx="12" fill="#e6eef7" stroke="#2d6aa8" stroke-width="1.5"/>
+    <g font-size="16" fill="#1d2a3a">
+      <text x="760" y="204" font-size="18" font-weight="700">Two engines</text>
+      <text x="760" y="234">Rules: free, works offline</text>
+      <text x="760" y="258">AI model: handles messy</text>
+      <text x="760" y="282">and Telugu text; runs on</text>
+      <text x="760" y="306">department servers</text>
+    </g>
+    <path d="M680 252 H740" stroke="#2d6aa8" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+    <path d="M340 332 V366" stroke="#1d2a3a" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+    <!-- 2 Link people -->
+    <rect x="0" y="368" width="680" height="160" rx="12" fill="#fffdf8" stroke="#1d2a3a" stroke-width="2"/>
+    <text x="28" y="406" font-size="22" font-weight="700"><tspan fill="#a8251c">2</tspan><tspan dx="12" fill="#1d2a3a">Link people across records</tspan></text>
+    <g font-size="19" fill="#485365">
+      <text x="28" y="436">Finds the same person across spellings, initials and</text>
+      <text x="28" y="460">Telugu script, using father’s name, age at each case,</text>
+      <text x="28" y="484">village, phone and co-accused as evidence. Sure links</text>
+      <text x="28" y="508">merge automatically; unsure ones go to an officer.</text>
+    </g>
+    <rect x="740" y="368" width="260" height="160" rx="12" fill="#fbefd0" stroke="#b07d1a" stroke-width="1.5" stroke-dasharray="7 5"/>
+    <g font-size="16" fill="#1d2a3a">
+      <text x="760" y="402" font-size="18" font-weight="700">Officer review</text>
+      <text x="760" y="432">Unsure links come here.</text>
+      <text x="760" y="456">District officer decides:</text>
+      <text x="760" y="480">same person or not.</text>
+      <text x="760" y="504">Kept on every re-run.</text>
+    </g>
+    <g stroke="#1d2a3a" stroke-width="2.5" fill="none">
+      <path d="M680 418 H738" marker-end="url(#ah)"/>
+      <path d="M740 478 H682" marker-end="url(#ah)"/>
+      <path d="M340 528 V562" marker-end="url(#ah)"/>
+    </g>
+
+    <!-- 3 Intelligence -->
+    <rect x="0" y="564" width="1000" height="236" rx="14" fill="#f3eee2" stroke="#cdbf9f" stroke-width="1.5"/>
+    <text x="24" y="598" font-size="22" font-weight="700"><tspan fill="#a8251c">3</tspan><tspan dx="12" fill="#1d2a3a">Intelligence</tspan></text>
+    <g fill="#fffdf8" stroke="#cdbf9f" stroke-width="1.5">
+      <rect x="15" y="616" width="186" height="168" rx="10"/>
+      <rect x="211" y="616" width="186" height="168" rx="10"/>
+      <rect x="407" y="616" width="186" height="168" rx="10"/>
+      <rect x="603" y="616" width="186" height="168" rx="10"/>
+      <rect x="799" y="616" width="186" height="168" rx="10"/>
+    </g>
+    <g font-size="17" font-weight="700" fill="#1d2a3a">
+      <text x="29" y="644">Repeat offenders</text><text x="29" y="665">and networks</text>
+      <text x="225" y="644">Legal sections</text>
+      <text x="421" y="644">Risk scores</text>
+      <text x="617" y="644">Hotspots</text>
+      <text x="813" y="644">Summaries</text><text x="813" y="665">and drafts</text>
+    </g>
+    <g font-size="15.5" fill="#485365">
+      <text x="29" y="696">Co-accused, shared</text><text x="29" y="718">vehicles and phones</text>
+      <text x="225" y="674">Verified catalogue</text><text x="225" y="696">and past practice;</text><text x="225" y="718">officer accepts or</text><text x="225" y="740">rejects each one</text>
+      <text x="421" y="674">People, outlets and</text><text x="421" y="696">villages, each with</text><text x="421" y="718">its reasons</text>
+      <text x="617" y="674">Village map with</text><text x="617" y="696">emerging areas</text>
+      <text x="813" y="696">Case summary,</text><text x="813" y="718">charge sheet and</text><text x="813" y="740">case diary drafts</text>
+    </g>
+    <path d="M500 800 V834" stroke="#1d2a3a" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+    <!-- 4 Officers and systems -->
+    <rect x="0" y="836" width="1000" height="160" rx="14" fill="#f3eee2" stroke="#cdbf9f" stroke-width="1.5"/>
+    <text x="24" y="870" font-size="22" font-weight="700"><tspan fill="#a8251c">4</tspan><tspan dx="12" fill="#1d2a3a">Officers and systems</tspan></text>
+    <g fill="#fffdf8" stroke="#1d2a3a" stroke-width="1.5">
+      <rect x="16" y="886" width="316" height="96" rx="10"/>
+      <rect x="342" y="886" width="316" height="96" rx="10"/>
+      <rect x="668" y="886" width="316" height="96" rx="10"/>
+    </g>
+    <g font-size="17" font-weight="700" fill="#1d2a3a">
+      <text x="34" y="914">Officer web app</text>
+      <text x="360" y="914">Role-aware assistant</text>
+      <text x="686" y="914">REST API</text>
+    </g>
+    <g font-size="16" fill="#485365">
+      <text x="34" y="940">English and తెలుగు,</text><text x="34" y="962">works on a phone</text>
+      <text x="360" y="940">Answers only from records</text><text x="360" y="962">the officer may see</text>
+      <text x="686" y="940">Shares results with other</text><text x="686" y="962">department systems</text>
+    </g>
+
+    <!-- Governance -->
+    <rect x="0" y="1028" width="1000" height="124" rx="14" fill="#ebe3cf" stroke="#a8251c" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <text x="24" y="1060" font-size="17" font-weight="700" letter-spacing="1.5" fill="#a8251c">ACROSS EVERY STAGE</text>
+    <g font-size="16" fill="#1d2a3a">
+      <text x="24" y="1092">Runs on government</text><text x="24" y="1116">servers; works offline</text>
+      <text x="268" y="1092">Each officer sees only</text><text x="268" y="1116">their own jurisdiction</text>
+      <text x="512" y="1092">Tamper-evident record of</text><text x="512" y="1116">every output and decision</text>
+      <text x="756" y="1092">AI suggests; the</text><text x="756" y="1116">officer decides</text>
+    </g>
+  </svg>
+  <figcaption><b>Figure 1.</b> How u-FIR works, from the department’s existing records to the officer.</figcaption>
+  </figure>
+</section>
+
+<section class="page-break">
+  <h3 style="margin-top:0">The four stages</h3>
+  <table>
+    <tr><th style="width:23%">Stage</th><th>What happens</th></tr>
+    <tr><td><span class="step">1</span><b>Read and store</b></td><td>Records are stored as received and fingerprinted. Rules (no AI, fully offline) or an AI model on department servers extract the facts. Values are checked: vehicle-number format, units in litres or kg, every section against the verified catalogue. Doubtful values go to review.</td></tr>
+    <tr><td><span class="step">2</span><b>Link people</b></td><td>The key step. Telugu names put the family name first, often as an initial, so the matcher ignores word order, matches initials, joins compounds (“Venkataramana” = “Venkata Ramana”) and reads Telugu script. Pairs are weighed on name, father’s name, birth year, village, phone and co-accused. A guard refuses merges the evidence contradicts; uncertain pairs go to a district officer.</td></tr>
+    <tr><td><span class="step">3</span><b>Intelligence</b></td><td>Networks from people booked together, shared vehicles and phones; sections from the catalogue, earlier practice and rules; risk scores with reasons; hotspots against the previous period; summaries and drafts from the structured case.</td></tr>
+    <tr><td><span class="step">4</span><b>Officers and systems</b></td><td>Web app (English and Telugu, works on phones), role-aware assistant and REST API, each limited to the officer’s jurisdiction.</td></tr>
+  </table>
+
+  <h2 style="margin-top:14pt">4 · One FIR through the system</h2>
+  <p><b>Figure 2</b> follows one record from the prototype, Crime No. 89/2026 of Palasa station (synthetic data), from the line an officer wrote to the help the system gives. Highlights mark a person, a seizure, a vehicle and a legal section.</p>
+  <div class="cards keep">
+    <div class="card">
+      <h3><span class="step">1</span>The record, as written</h3>
+      <p class="record" style="margin:0">…apprehended the following persons: <mark class="p">Kurr Ramesh S/o late Satyanaraayana, 55 yrs, R/o Tarlakota (V)</mark>; … On search, <mark class="s">15 Ltrs</mark> of illicitly distilled liquor was found along with Honda Shine bearing No. <mark class="v">AP.39.WY.326</mark>. … a case was registered <mark class="l">u/sec. 8-B AP Prohibition Act, 1995</mark>.</p>
+    </div>
+    <div class="card">
+      <h3><span class="step">2</span>Structured facts</h3>
+      <div class="facts">
+        <div>Accused A1</div><div><b>Kurra Ramesh</b>, S/o Satyanarayana, Tarlakota</div>
+        <div>Seized</div><div>15 L of ID liquor</div>
+        <div>Vehicle</div><div class="mono">AP39WY0326</div>
+        <div>Section</div><div>AP Prohibition Act, 1995 s.8-B (in the verified catalogue)</div>
+      </div>
+      <p class="small muted" style="margin:6pt 0 0">Each value is linked to its highlighted place in the original.</p>
+    </div>
+    <div class="card">
+      <h3><span class="step">3</span>Linked history</h3>
+      <ul style="margin:0">
+        <li>Same person in <b>16 cases</b>, written as “KURRA RAMESH”, “Kurr Ramesh”, “K. Ramesh” and more</li>
+        <li>Member of a detected network; booked with 6 different associates</li>
+        <li>Vehicle AP39WY0326 seen in 7 cases; this case links to 25 others</li>
+        <li>Risk of a new case within 12 months: <b>high (97%)</b>. Reasons: 16 earlier cases, 4 in the last 12 months</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3><span class="step">4</span>Help for the officer</h3>
+      <ul style="margin:0">
+        <li>Suggested sections with evidence: APP s.8(e), charged in 56% of 235 similar earlier cases at this station; s.8-B, 44%</li>
+        <li>Consistency flag: this station usually charges APP s.8(e), while most stations charge AP Excise Act s.34(a)</li>
+        <li>Summary, timeline and a pre-filled charge-sheet draft</li>
+        <li>Every suggestion and decision recorded in the audit trail</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PROTOTYPE ============================== -->
+<section class="page-break">
+  <h2>5 · The working prototype (usability)</h2>
+  <p>The prototype runs today, offline, on a single laptop. Officers sign in by role; the screens below are what a Station House Officer at Palasa sees.</p>
+  <figure>
+    <img src="img/casefile.jpg" alt="Case file screen: original FIR with highlighted facts, accused with their other spellings and case counts, summary and sections">
+    <figcaption><b>Figure 3.</b> Case file. The original FIR, unchanged, with every extracted fact highlighted where it came from. Beside it, the accused with every spelling on record, number of cases and risk; below, the summary and sections.</figcaption>
+  </figure>
+  <div class="two-61">
+    <figure>
+      <img src="img/person.jpg" alt="Person page: eleven spellings of one person, connections graph, risk with reasons and associates">
+      <figcaption><b>Figure 4.</b> One person, written eleven ways across 18 cases, with network connections, risk reasons and associates.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/suggestions.jpg" alt="Suggested sections with station and statewide practice and a consistency note">
+      <figcaption><b>Figure 5.</b> Section suggestions show their evidence and flag inconsistent practice. The officer accepts or rejects each.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <figure>
+    <img src="img/map.jpg" alt="Hotspot map of Srikakulam with village circles and emerging villages">
+    <figcaption><b>Figure 6.</b> Hotspot map: cases per village over a chosen period, with emerging villages along the Odisha border flagged. Villages are real (OpenStreetMap); cases are synthetic.</figcaption>
+  </figure>
+  <h3>Designed for officers</h3>
+  <ul>
+    <li><b>English and Telugu</b> throughout, with village names in Telugu; records in either script are understood.</li>
+    <li><b>One search box</b> for a name in any spelling, a vehicle number in any format, a phone number or any word in a case.</li>
+    <li><b>Works on a phone</b>, with a night mode for night duty, and charts that can be switched to tables.</li>
+    <li><b>Explains itself:</b> every risk score has reasons, every suggestion its evidence, every fact its source line.</li>
+  </ul>
+</section>
+
+<!-- ============================== ACCURACY ============================== -->
+<section class="page-break">
+  <h2>6 · Innovation</h2>
+  <ul>
+    <li><b>Telugu-aware identity resolution.</b> Built for how Telugu names are written: family name first, initials, compound names, transliteration variants, Telugu script. It is tuned for precision, because wrongly joining two people is worse than missing a link.</li>
+    <li><b>Source-linked extraction.</b> Every fact points to the exact characters it came from, so an officer can check any value in one glance and a court-ready record is never altered.</li>
+    <li><b>Legal suggestions that cannot invent law.</b> The AI may only rank and explain sections from a verified catalogue; it shows the evidence of practice and surfaces inconsistency between stations.</li>
+    <li><b>Honest risk models.</b> Time-split backtests on the department’s own history, reasons for every score, and metrics that cannot be gamed by predicting “no”.</li>
+    <li><b>Switchable AI.</b> The same system runs on rules alone, on a model on department servers, or on an approved cloud model, chosen by configuration and protected by a spending and approval guard.</li>
+  </ul>
+
+  <h2 style="margin-top:14pt">7 · Accuracy and reliability</h2>
+  <p>Before shortlisting no real data is available, so we built a seeded simulation of five years of excise enforcement in Srikakulam, NTR and Chittoor districts, with real villages. It renders records the way different stations write them, in English, Telugu or mixed, with spelling noise, and keeps an answer key that the pipeline never reads. This lets every component be <b>measured</b>.</p>
+  <table>
+    <tr><th style="width:30%">Component</th><th>What was measured</th><th class="num">Result</th></tr>
+    <tr><td><b>Reading records</b> (1,497 documents)</td><td>People found / correct</td><td class="num">98.6% / 100%</td></tr>
+    <tr><td></td><td>Seizures found / correct · vehicles found / correct</td><td class="num">98.3% / 98.3% · 100% / 100%</td></tr>
+    <tr><td></td><td>Sections found / correct · father, age, residence correct</td><td class="num">95.0% / 100% · 100%, 100%, 99.3%</td></tr>
+    <tr><td><b>Same person across records</b> (12,876 mentions)</td><td>Links that are correct / true links found</td><td class="num">98.5% / 94.5%</td></tr>
+    <tr><td><b>Repeat offenders</b> (1,470 real)</td><td>Found / flagged correctly</td><td class="num">97.1% / 98.9%</td></tr>
+    <tr><td><b>Criminal networks</b> (24 hidden)</td><td>Recovered (at least half their members)</td><td class="num">24 of 24</td></tr>
+    <tr><td><b>Legal sections</b> (500 held-out cases)</td><td>Top suggestion was charged / all charged sections in top 3</td><td class="num">92.4% / 99.0%</td></tr>
+  </table>
+
+  <div class="keep">
+  <h3>About “more than 90% accuracy in predicting risk”</h3>
+  <p>Plain accuracy can mislead: when most people never re-offend, a model that predicts “no” for everyone is already accurate most of the time. We report accuracy as the pilot asks, and alongside it what an officer can act on: how many on the highest-risk list really re-offended, and how much better that is than random selection. All results below are on the held-out final year (July 2025 – June 2026).</p>
+  <table>
+    <tr><th style="width:30%">Model</th><th class="num">Top-5% list correct</th><th class="num">vs random</th><th class="num">AUC</th><th class="num">Accuracy</th><th class="num">“Always no”</th></tr>
+    <tr><td><b>People</b>: booked again within 12 months</td><td class="num"><b>93.1%</b></td><td class="num">3.6×</td><td class="num">0.89</td><td class="num">83.2%</td><td class="num">76.3%</td></tr>
+    <tr><td><b>Outlets</b>: fail the next decoy check</td><td class="num">63.2%</td><td class="num">2.8×</td><td class="num">0.74</td><td class="num">86.1%</td><td class="num">84.9%</td></tr>
+    <tr><td><b>Villages</b>: an offence next month</td><td class="num">86.8%</td><td class="num">2.1×</td><td class="num">0.70</td><td class="num">70.1%</td><td class="num">63.2%</td></tr>
+  </table>
+  </div>
+  <div class="note"><b>Read these numbers honestly.</b> The data is realistic but synthetic, and the offline rule extractor is tuned to its writing styles; real records will be messier. That is what the AI extractor is for, and why the pilot’s first task is to repeat this evaluation on 300 or more hand-checked real documents. The risk backtests use only the records themselves (later cases, later decoy results), so the same method runs unchanged on real data.</div>
+</section>
+
+<!-- ============================== PRIVACY / SCALE ============================== -->
+<section>
+  <h2>8 · Data privacy and security</h2>
+  <div class="cards">
+    <div class="card"><h3>On government servers</h3><p style="margin:0">Deployable inside the department or the AP State Data Centre and works fully offline. AI models run on department servers; a cloud model is used only if the department approves.</p></div>
+    <div class="card"><h3>Access by role and jurisdiction</h3><p style="margin:0">Constable, station officer, district officer and state, enforced in the data layer. The assistant’s tools use the same checks, so the AI never receives records the officer may not see.</p></div>
+    <div class="card"><h3>Personal data minimised</h3><p style="margin:0">Phone numbers are masked for roles that do not need them. Risk models do not use caste, religion or similar attributes. A score is a prompt for attention, never evidence.</p></div>
+    <div class="card"><h3>Tamper-evident audit trail</h3><p style="margin:0">Every extraction, suggestion, summary, draft, answer and officer decision is recorded with who, when and which model. Each entry fingerprints the previous one, so any edit or deletion is detected.</p></div>
+    <div class="card"><h3>Human in the loop</h3><p style="margin:0">AI suggests, officers decide: identity merges, legal sections and drafts all need an officer. Originals are never modified.</p></div>
+    <div class="card"><h3>Compliance</h3><p style="margin:0">Designed to the principles of the DPDP Act 2023. Ready for a security audit by a CERT-In empanelled auditor before go-live; retention follows department policy.</p></div>
+  </div>
+
+  </section>
+  <section class="keep">
+  <h2 style="margin-top:16pt">9 · Scalability and deployment</h2>
+  <table>
+    <tr><th style="width:18%">Component</th><th style="width:27%">Prototype (today)</th><th style="width:27%">Pilot</th><th>Statewide</th></tr>
+    <tr><td><b>Database</b></td><td>SQLite</td><td>PostgreSQL + PostGIS</td><td>PostgreSQL cluster with row-level security</td></tr>
+    <tr><td><b>AI models</b></td><td>Rules, or a switchable AI model</td><td>Open model on a department GPU server</td><td>GPU pool in the State Data Centre</td></tr>
+    <tr><td><b>Sign-in</b></td><td>Demo accounts by role</td><td>Department single sign-on</td><td>Department single sign-on</td></tr>
+    <tr><td><b>Deployment</b></td><td>One machine</td><td>Containers on one server</td><td>Container cluster, all districts</td></tr>
+    <tr><td><b>Integration</b></td><td>REST API</td><td>Department systems, as agreed</td><td>Other agencies’ systems, as agreed</td></tr>
+  </table>
+  <p>The full pipeline (load, read, link, analyse, evaluate) rebuilds 8,433 cases in about 1.5 minutes on a laptop, and every stage is designed to process records incrementally as new ones arrive. The stack is open source: Python, FastAPI, LightGBM, NetworkX and React.</p>
+</section>
+
+<!-- ============================== PILOT / IMPACT ============================== -->
+<section class="page-break">
+  <h2>10 · Pilot plan: 60 days, 3 excise districts, 5–10 officers</h2>
+  <table class="timeline">
+    <tr><th>When</th><th>What</th></tr>
+    <tr><td>Days 1–14</td><td><b>Set up.</b> Install on a department server; load five years of records for the three districts; create accounts for 5–10 officers; hand-check 300 documents to form a real answer key.</td></tr>
+    <tr><td>Days 15–28</td><td><b>Calibrate.</b> Repeat the accuracy evaluation on real records; tune extraction and identity matching to local writing; train and backtest the risk models on real history.</td></tr>
+    <tr><td>Days 29–56</td><td><b>Use.</b> Officers use u-FIR in daily work: case summaries, section suggestions, repeat-offender checks, network views and decoy targeting. Weekly feedback.</td></tr>
+    <tr><td>Days 57–60</td><td><b>Report.</b> Measured accuracy, time saved, decoy hit rate, officer feedback, and a recommendation on expanding to more districts.</td></tr>
+  </table>
+  <h3>Proposed success measures (to agree with the department)</h3>
+  <table>
+    <tr><th style="width:42%">Measure</th><th>Target</th></tr>
+    <tr><td>High-risk list correct (top 5% of people)</td><td><b>above 90%</b> on real records, with accuracy, AUC and recall also reported</td></tr>
+    <tr><td>Links between records of the same person</td><td>at least 95% correct on the hand-checked set</td></tr>
+    <tr><td>Decoy checks targeted by the outlet model</td><td>violations found at twice the routine rate or better</td></tr>
+    <tr><td>Time to brief on a case and to draft a charge sheet</td><td>measured before and after: [baseline to be measured in days 1–14]</td></tr>
+    <tr><td>Officer adoption</td><td>regular use by pilot officers, and their feedback</td></tr>
+  </table>
+
+  <h2 style="margin-top:14pt">11 · Expected impact</h2>
+  <ul>
+    <li><b>More time for investigation:</b> summaries, timelines and pre-filled drafts replace manual preparation.</li>
+    <li><b>Consistent legal decisions:</b> suggestions show station and statewide practice and flag where they differ.</li>
+    <li><b>Hidden networks become visible:</b> repeat offenders are recognised across stations and spellings.</li>
+    <li><b>Five years of records become a resource:</b> searchable by name in any spelling, vehicle, phone or place.</li>
+    <li><b>Better targeting:</b> decoy checks, raids and patrols go where risk is highest.</li>
+    <li><b>Accountability:</b> every AI-assisted decision is recorded and can be reviewed.</li>
+  </ul>
+</section>
+
+<!-- ============================== TEAM / APPENDIX ============================== -->
+<section class="keep">
+  <h2>12 · Team and contact</h2>
+  <div class="meta">
+    <div>Applicant</div><div>[Team / entity name] · [Startup / Technology Expert / MSME]</div>
+    <div>Team</div><div>[Names and roles]</div>
+    <div>Contact</div><div>[Name · email · mobile]</div>
+    <div>Website</div><div>[URL]</div>
+  </div>
+  <p class="small muted" style="margin-top:8pt">A live demonstration of the prototype is available on request.</p>
+</section>
+
+<section class="keep">
+  <h2>Appendix · Data, sources and current limits</h2>
+  <p class="small"><b>Synthetic dataset:</b> 8,433 cases (July 2021 – June 2026) across 15 stations in Srikakulam, NTR and Chittoor; 1,497 documents (1,286 English, 181 mixed, 30 Telugu); 3,744 people behind 11,192 register mentions; 277 licensed outlets and 2,004 decoy checks; 24 hidden networks. No real personal data is used.</p>
+  <p class="small"><b>Places:</b> 252 real villages in 36 mandals from OpenStreetMap (© OpenStreetMap contributors, ODbL), cross-checked with Wikidata.</p>
+  <p class="small"><b>Legal catalogue:</b> 125 sections from the AP Excise Act 1968 (including the 2023 amendment to s.34 penalties), AP Prohibition Act 1995, NDPS Act 1985 (ganja quantity thresholds under S.O. 1055(E)), BNSS 2023 and CrPC 1973. Sources: India Code, AP Gazette amendment Acts, Narcotics Control Bureau. Points needing the department’s legal cell (e.g. the notified quantity for s.34(a) penalty tiers) are listed, not assumed.</p>
+  <p class="small"><b>Not yet done:</b> the AI extractor is built but not yet evaluated on a live run; scanned or handwritten records would need Telugu OCR first; semantic search is not yet integrated; Telugu interface text needs review by native speakers.</p>
+</section>
+
+</body>
+</html>

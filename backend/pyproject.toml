@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ufir"
+version = "0.1.0"
+description = "AI-Enabled Unified FIR (u-FIR) prototype for the AP Prohibition & Excise Department"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "sqlalchemy>=2.0",
+    "pydantic>=2.8",
+    "pydantic-settings>=2.4",
+    "python-dotenv>=1.0",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "lightgbm>=4.5",
+    "shap>=0.46",
+    "networkx>=3.3",
+    "rapidfuzz>=3.9",
+    "splink>=4.0",
+    "duckdb>=1.1",
+    "anthropic>=0.40",
+    "httpx>=0.27",
+    "pyjwt>=2.9",
+    "typer>=0.12",
+    "openpyxl>=3.1",
+    "python-docx>=1.1",
+    "python-multipart>=0.0.9",
+    # reading scanned papers offline (printed English)
+    "rapidocr>=3.0",
+    "onnxruntime>=1.18",
+    "pymupdf>=1.24",
+    "pillow>=10",
+]
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=3.0"]
+dev = ["pytest>=8.3"]
+
+[project.scripts]
+ufir = "ufir.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["ufir*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

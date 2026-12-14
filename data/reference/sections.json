@@ -1,0 +1,2611 @@
+{
+  "generated_at": "2026-10-21",
+  "acts": [
+    {
+      "act_id": "APEA1968",
+      "name": "Andhra Pradesh Excise Act, 1968 (Act 17 of 1968)",
+      "short": "AP Excise Act",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "latest_amendment_seen": "Act No. 26 of 2025 (A.P. Excise (Amendment) Act, 2025; Gazette 30-10-2025; drops 'leprosy' wording in ss.19, 36; commencement by notification). Penalty-relevant: Act 4 of 2020 and Act 17 of 2020 (s.34 raised to 8 years, fines Rs 2/5 lakh; ss.50-B, 56-A inserted), Act 4 of 2023 (s.34 punishments restructured, deemed from 16-05-2020), Act 27 of 2024 (Special Enforcement Bureau references removed, deemed from 26-09-2024).",
+      "status": "in force",
+      "notes": "Base text from India Code (new domain indiacode.gov.in; item 73bd091b-f3f9-4bcc-81fe-d70af97ecd47), consolidated to 2020. 2023-2025 amendments applied from A.P. Gazette scans in PRS compilation: https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf. Old URL www.indiacode.nic.in/handle/123456789/16990 now redirects to the new site."
+    },
+    {
+      "act_id": "APPA1995",
+      "name": "Andhra Pradesh Prohibition Act, 1995 (Act 17 of 1995)",
+      "short": "AP Prohibition Act",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "latest_amendment_seen": "Act No. 18 of 2020 (bootlegging ss.7-B, 8-A, 8-B, 8-C; 8 years) and Act No. 5 of 2020 (fines Rs 2/5 lakh), per India Code footnotes. A.P. Prohibition (Amendment) Bill, 2024 reported passed 19-11-2024 (text not seen).",
+      "status": "in force (since Act 5 of 1997 it prohibits arrack only; other liquor is regulated under the Excise Act)",
+      "notes": "India Code item ac7ffb7c-4f0e-4c3b-86c8-e0522caa1f34. Long title now reads: prohibition of manufacture, sale and consumption of arrack and regulation of other intoxicating liquors."
+    },
+    {
+      "act_id": "NDPS1985",
+      "name": "Narcotic Drugs and Psychotropic Substances Act, 1985 (Act 61 of 1985)",
+      "short": "NDPS Act",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "latest_amendment_seen": "Act 48 of 2021 (India Code text 'Last Update 3-1-2022')",
+      "status": "in force",
+      "notes": "India Code item fe1456eb-e02e-41f2-8338-f134677bbe99 (Central)."
+    },
+    {
+      "act_id": "BNSS2023",
+      "name": "Bharatiya Nagarik Suraksha Sanhita, 2023 (Act 46 of 2023)",
+      "short": "BNSS",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "latest_amendment_seen": "India Code text 'as on 6th October, 2025'",
+      "status": "in force from 1 July 2024",
+      "notes": "Commencement notification S.O. 848(E) dated 23-02-2024. India Code item 72592ac7-d084-4545-95d3-0c98dc49fac3."
+    },
+    {
+      "act_id": "CRPC1973",
+      "name": "Code of Criminal Procedure, 1973 (Act 2 of 1974)",
+      "short": "CrPC",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7940ea7d-5426-44e8-9e38-da955317d59a/content",
+      "latest_amendment_seen": null,
+      "status": "repealed by BNSS s.531 from 1 July 2024 (savings for pending matters)",
+      "notes": "Included only to give old section equivalents."
+    }
+  ],
+  "sections": [
+    {
+      "act_id": "APEA1968",
+      "section": "2(1)",
+      "title": "Definition: arrack",
+      "summary": "Arrack covers liquor made in India and supplied by the Government, other than foreign liquor and Indian Made Foreign Liquor.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "arrack",
+        "country liquor",
+        "definition"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Wording 'Indian Made Foreign liquor' substituted by Act 17 of 2006. The Prohibition Act, 1995 has its own, wider definition of arrack (see APPA1995 s.2(1))."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(17)",
+      "title": "Definition: import",
+      "summary": "To import means bringing an article into the State (or into an area where the Act applies) from outside, other than through a customs station.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "import",
+        "other state",
+        "NDPL",
+        "border"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(18)",
+      "title": "Definition: Indian Made Foreign Liquor",
+      "summary": "IMFL is liquor made in India in the style of imported gin, brandy, whisky or rum, and includes wine, beer and similar liquors, but not foreign liquor.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "IMFL",
+        "liquor",
+        "definition"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Substituted by Act 17 of 2006."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(19)",
+      "title": "Definition: intoxicant",
+      "summary": "Intoxicant means any liquor or intoxicating drug as defined in the Act, and includes mohwa flower (gulmohwa).",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "intoxicant",
+        "definition"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(20)",
+      "title": "Definition: intoxicating drug",
+      "summary": "Covers Indian hemp leaves, small stalks and flowering or fruiting tops (bhang, siddi, ganja), charas resin, mixtures or drinks made from them, and other substances the Government notifies (excluding opium, coca leaf and NDPS manufactured drugs).",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "ganja",
+        "bhang",
+        "charas",
+        "hemp",
+        "intoxicating drug"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Ganja cases are normally dealt with under the NDPS Act, 1985; see open_questions."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(21)",
+      "title": "Definition: liquor",
+      "summary": "Liquor includes spirits of wine, denatured, methylated and rectified spirits, wine, beer, toddy, any liquid containing alcohol, and any other substance the Government notifies as liquor.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "liquor",
+        "definition",
+        "alcohol"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(22)",
+      "title": "Definition: manufacture",
+      "summary": "Manufacture includes any natural or artificial process that produces, prepares or blends fermented, spirituous or intoxicating liquor or drug, including re-distillation and rectification.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "manufacture",
+        "distillation",
+        "fermentation"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(22-A)",
+      "title": "Definition: material",
+      "summary": "Material includes molasses, wash and any other substance the State Government notifies.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "material",
+        "molasses",
+        "wash",
+        "jaggery"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Inserted by Act 12 of 2005 (with 2(22-B) molasses and 2(32) wash)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(29)",
+      "title": "Definition: spirit",
+      "summary": "Spirit means any liquor containing alcohol obtained by distillation, whether denatured or not.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "spirit",
+        "distillation"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(30)",
+      "title": "Definition: toddy",
+      "summary": "Toddy means fermented or unfermented juice drawn from an excise tree (palm, palmyrah, date, coconut, sago etc.) that contains alcohol.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "toddy",
+        "excise tree"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Excise tree is defined in s.2(13)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(31)",
+      "title": "Definition: transport",
+      "summary": "Transport means moving from one place to another within the State, including moving between two places outside the State through the State.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "transport",
+        "vehicle",
+        "transit"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "2(32)",
+      "title": "Definition: wash",
+      "summary": "Wash includes fermented wort or a dilute sugar solution from which spirit is distilled.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "wash",
+        "fermented wash",
+        "jaggery wash",
+        "material"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Inserted by Act 12 of 2005."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "9",
+      "title": "Import of intoxicant",
+      "summary": "No intoxicant may be imported except under a permit from an officer of at least Excise Superintendent rank, on prescribed terms and on payment of duty and fees.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "import",
+        "permit",
+        "duty",
+        "other state liquor",
+        "NDPL"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Prohibitory provision; contravention is punished under s.34(a)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "11",
+      "title": "Regulation of transport of intoxicants",
+      "summary": "The Government may by notification prohibit or regulate transport of intoxicants within or through the State except under a s.12 permit; quantities above the prescribed limit need a permit.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "transport",
+        "permit",
+        "quantity limit"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Prohibitory provision; contravention is punished under s.34(a). The prescribed quantity limits were not verified."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "12",
+      "title": "Permits for transport of intoxicants",
+      "summary": "An authorised officer (Assistant Prohibition and Excise Superintendent or above) may issue general or special transport permits stating person, period, route, quantity, strength and description.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "transport permit",
+        "route",
+        "quantity"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "13",
+      "title": "Manufacture etc. prohibited except under licence",
+      "summary": "Without a licence no one may manufacture or collect an intoxicant, cultivate hemp, tap excise trees or draw toddy, run a distillery or brewery, bottle liquor for sale, or keep stills, materials or apparatus to make any intoxicant other than toddy.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "manufacture",
+        "distillation",
+        "still",
+        "hemp",
+        "toddy tapping",
+        "bottling",
+        "wash"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Prohibitory provision; contraventions are punished under s.34 clauses (a), (b)-(f)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "14",
+      "title": "Possession beyond notified quantity",
+      "summary": "The Government may notify maximum quantities of intoxicants a person may possess; holding more is barred except under a licence or permit.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "possession",
+        "quantity limit",
+        "permit"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Prohibitory provision; contravention is punished under s.34(a). The notified possession limits were not verified."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "15",
+      "title": "Sale or buying without licence prohibited",
+      "summary": "No one may sell or buy any intoxicant except under, and in line with, a licence granted for that purpose; clubs and hotels also need a licence to supply liquor.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "sale",
+        "unlicensed sale",
+        "belt shop",
+        "buying"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Prohibitory provision; unlicensed sale is punished under s.34(a), buying under s.34(g)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "19",
+      "title": "No children or persons with contagious disease employed",
+      "summary": "A licensee selling for on-premises consumption must not employ children below the prescribed age where liquor is consumed, nor persons with a contagious disease.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "licensee",
+        "child employment",
+        "bar"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Penalty under s.36(1)(h). Act 26 of 2025 removes the words 'leprosy or any other' from s.19(2) (commencement by notification)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "31",
+      "title": "Cancellation or suspension of licence",
+      "summary": "The licensing authority may cancel or suspend a licence or permit for unpaid duty or fees, breach of conditions, conviction under the Act or certain other laws, after giving the holder a chance to respond.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "licence cancellation",
+        "suspension",
+        "licensee"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "No compensation or refund on cancellation (s.31(3))."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34",
+      "title": "Penalties for illegal import, export, transport, manufacture, possession, sale etc.",
+      "summary": "Main offence section: punishes anyone who, against the Act, rules or a licence, deals in intoxicants (clause a) or does acts in clauses (b) to (i). Punishment depends on the clause and, for clause (a), on quantity and repeat offending.",
+      "penalty": "Three tiers: s.34(1) for clause (a); s.34(2) for clauses (d),(e),(f),(h),(i); s.34(3) for clauses (b),(c),(g). See the clause entries.",
+      "kind": "penalty",
+      "keywords": [
+        "illicit liquor",
+        "NDPL",
+        "ID liquor",
+        "transport",
+        "possession",
+        "sale",
+        "manufacture"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh). Source pages: Act 4 of 2023 at PDF pp. 61-63 of the PRS compilation of A.P. Gazette amendment Acts."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(a)",
+      "title": "Illegal import, export, transport, manufacture, collection, possession or sale of intoxicant",
+      "summary": "Covers importing, exporting, transporting, manufacturing, collecting, possessing or selling any intoxicant in breach of the Act, rules, notifications or licence terms.",
+      "penalty": "First offence below the notified quantity: 6 months to 3 years and fine of at least 5 times the intoxicant's value (non-duty-paid) or 3 times (duty-paid). Repeat offence below that quantity: 1 to 8 years and fine of at least Rs 2 lakh. Above the notified quantity: 1 to 8 years and fine of at least Rs 2 lakh (first) or Rs 5 lakh (subsequent).",
+      "kind": "offence",
+      "keywords": [
+        "possession",
+        "transport",
+        "sale",
+        "manufacture",
+        "import",
+        "NDPL",
+        "ID liquor",
+        "belt shop",
+        "arrack"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh). The 'notified quantity' was not found (see open_questions). Arrest without warrant: s.53; non-bailable: s.60-A."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(b)",
+      "title": "Tapping an excise tree unlawfully",
+      "summary": "Tapping any excise tree in contravention of the Act or licence.",
+      "penalty": "Imprisonment of 6 months to 1 year and fine up to Rs 10,000 (s.34(3)).",
+      "kind": "offence",
+      "keywords": [
+        "toddy",
+        "excise tree",
+        "tapping"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh). Compoundable under s.47(1)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(c)",
+      "title": "Drawing toddy unlawfully",
+      "summary": "Drawing toddy from any excise tree in contravention of the Act or licence.",
+      "penalty": "Imprisonment of 6 months to 1 year and fine up to Rs 10,000 (s.34(3)).",
+      "kind": "offence",
+      "keywords": [
+        "toddy",
+        "excise tree"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh). Compoundable under s.47(1)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(d)",
+      "title": "Constructing or working a distillery or brewery unlawfully",
+      "summary": "Building or operating any distillery or brewery in contravention of the Act or licence.",
+      "penalty": "Imprisonment of 6 months to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (subsequent) (s.34(2)).",
+      "kind": "offence",
+      "keywords": [
+        "distillery",
+        "brewery",
+        "illicit distillation"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(e)",
+      "title": "Possessing materials, stills or apparatus for manufacture",
+      "summary": "Using, keeping or possessing materials, stills, utensils, implements or apparatus to manufacture any intoxicant other than toddy, in contravention of the Act.",
+      "penalty": "Imprisonment of 6 months to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (subsequent) (s.34(2)).",
+      "kind": "offence",
+      "keywords": [
+        "still",
+        "utensils",
+        "wash",
+        "jaggery",
+        "material",
+        "illicit distillation",
+        "apparatus"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh). 'Material' includes molasses and wash (s.2(22-A))."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(f)",
+      "title": "Bottling liquor for sale unlawfully",
+      "summary": "Bottling any liquor for sale in contravention of the Act or licence.",
+      "penalty": "Imprisonment of 6 months to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (subsequent) (s.34(2)).",
+      "kind": "offence",
+      "keywords": [
+        "bottling",
+        "spurious liquor",
+        "repacking"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(g)",
+      "title": "Buying an intoxicant unlawfully",
+      "summary": "Buying any intoxicant in contravention of the Act, rules or licence.",
+      "penalty": "Imprisonment of 6 months to 1 year and fine up to Rs 10,000 (s.34(3)).",
+      "kind": "offence",
+      "keywords": [
+        "buying",
+        "purchase"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh). Compoundable under s.47(1)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(h)",
+      "title": "Possessing packing material, labels or packing machines",
+      "summary": "Possessing packing material or film (with or without a Government logo of any State), wrappers, or any apparatus or machine for packing intoxicants, in contravention of the Act.",
+      "penalty": "Imprisonment of 6 months to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (subsequent) (s.34(2)).",
+      "kind": "offence",
+      "keywords": [
+        "packing",
+        "labels",
+        "sachets",
+        "spurious liquor"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh). Bail only after hearing the prosecutor (s.60(5))."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "34(i)",
+      "title": "Removing intoxicant from distillery, brewery or warehouse unlawfully",
+      "summary": "Removing any intoxicant from a licensed or established distillery, brewery or warehouse in contravention of the Act.",
+      "penalty": "Imprisonment of 6 months to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (subsequent) (s.34(2)).",
+      "kind": "offence",
+      "keywords": [
+        "distillery",
+        "warehouse",
+        "duty evasion",
+        "diversion"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Penalty text is from A.P. Act 4 of 2023 (Gazette 19-04-2023, deemed in force from 16-05-2020), which replaced s.34's punishment sub-clauses. India Code's consolidated print still shows the 2020 version (6 months to 8 years; fine Rs 2 lakh / Rs 5 lakh)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "35",
+      "title": "Rendering denatured spirit fit for drinking",
+      "summary": "Making, or trying to make, denatured spirit fit for human consumption, or knowingly possessing spirit so treated. Spirit containing prescribed denaturants is presumed to be denatured.",
+      "penalty": "Imprisonment of 2 to 5 years and fine up to Rs 5,000.",
+      "kind": "offence",
+      "keywords": [
+        "denatured spirit",
+        "methylated spirit",
+        "spurious liquor"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Text checked in India Code consolidated version (includes amendments up to 2020)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "36",
+      "title": "Misconduct by licensees and their employees",
+      "summary": "Punishes a licence or permit holder, or employee, who fails to produce the licence, wilfully breaches licence conditions or rules, permits drunkenness or gaming, sells to drunk persons or to persons apparently under 21, or employs children.",
+      "penalty": "Clauses (a)-(c): 6 months to 2 years and fine up to Rs 1,000 (bar licensee: fine at least twice the licence fee). Clauses (d)-(h): up to 3 months, or fine up to Rs 500, or both.",
+      "kind": "offence",
+      "keywords": [
+        "licensee",
+        "licence conditions",
+        "MRP",
+        "timings",
+        "minors",
+        "bar",
+        "retail shop"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Bar-licence fine added by Act 4 of 2020. Act 26 of 2025 removes 'leprosy or other' from clause (h). Burden on licensee to show steps taken against drunkenness (s.36(2))."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "36(1)(b)",
+      "title": "Wilful breach of licence conditions",
+      "summary": "A licensee or employee wilfully doing or omitting anything in breach of licence or permit conditions not otherwise covered by the Act.",
+      "penalty": "Imprisonment of 6 months to 2 years and fine up to Rs 1,000; for a bar licensee the fine is at least twice the licence fee.",
+      "kind": "offence",
+      "keywords": [
+        "licence conditions",
+        "MRP",
+        "sale hours",
+        "retail shop",
+        "bar"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Which licence condition covers MRP or sale hours depends on the licence rules (not verified). Licence may also be cancelled under s.31 or the breach compounded under s.47."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "36(1)(c)",
+      "title": "Wilful contravention of rules by licensee",
+      "summary": "A licensee or employee wilfully contravening any rule made under the Act.",
+      "penalty": "Imprisonment of 6 months to 2 years and fine up to Rs 1,000; for a bar licensee the fine is at least twice the licence fee.",
+      "kind": "offence",
+      "keywords": [
+        "rules",
+        "licensee",
+        "sale hours",
+        "MRP"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Specific rule numbers for MRP or hours were not verified."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "36(1)(g)",
+      "title": "Sale to person apparently under 21",
+      "summary": "A licensee or employee selling or giving any intoxicant to a person apparently under 21, or letting such a person stay on premises where excisable articles are sold or made.",
+      "penalty": "Imprisonment up to 3 months, or fine up to Rs 500, or both (s.36(1)(ii)).",
+      "kind": "offence",
+      "keywords": [
+        "minors",
+        "under 21",
+        "age",
+        "sale to minor"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Compoundable under s.47(1)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "37",
+      "title": "Adulteration, false labelling and counterfeit labels by licensee",
+      "summary": "A licensed seller or manufacturer (or employee) who adds noxious or prohibited ingredients, passes Indian liquor off as foreign liquor, uses misleading marks, or makes or holds counterfeit excise labels, corks or capsules.",
+      "penalty": "First offence: 3 to 5 years and fine of Rs 10,000 to Rs 30,000. Second or later: 3 to 6 years and fine of Rs 50,000 to Rs 1 lakh. Bar licensee: fine at least twice the licence fee.",
+      "kind": "offence",
+      "keywords": [
+        "adulteration",
+        "counterfeit label",
+        "spurious liquor",
+        "licensee",
+        "brand mixing"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Terms as raised by Act 8 of 2010 and shown in India Code; bar-licence fine added by Act 4 of 2020. Non-bailable per Gazette text of Act 4 of 2020 (see s.60-A)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "37-A",
+      "title": "Adulteration causing death, grievous hurt or disability",
+      "summary": "Anyone who mixes a noxious or harmful substance into liquor or an intoxicating drug, fails to take reasonable precautions against such mixing, or knowingly possesses such liquor.",
+      "penalty": "Mixing causing harm or death: at least 3 years up to life, fine up to Rs 1 lakh; otherwise 1-10 years, fine up to Rs 50,000. Negligence causing death or grievous hurt: at least 3 years up to life, fine up to Rs 1 lakh; otherwise 1-10 years. Knowing possession: 1-10 years, fine up to Rs 50,000.",
+      "kind": "offence",
+      "keywords": [
+        "hooch",
+        "spurious liquor",
+        "death",
+        "adulteration",
+        "poisonous liquor"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Act 8 of 2010 raised the minimum in (1)(i) and (2)(i) from 2 to 3 years; India Code's print still shows 'two years' with that footnote. Non-bailable (s.60-A)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "37-B",
+      "title": "Compensation to victims of adulterated liquor",
+      "summary": "In a s.37-A case the court may order the seller (the licensee, for a licensed shop) to pay compensation to victims or legal heirs, even without conviction; appeal to High Court within 90 days.",
+      "penalty": null,
+      "kind": "penalty",
+      "keywords": [
+        "compensation",
+        "hooch tragedy",
+        "victims"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "39",
+      "title": "Manufacture, sale or possession on account of another",
+      "summary": "If liquor is made, sold or held for another person who knows it, that person is treated as the maker, seller or possessor; the actual handler remains liable too.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "financier",
+        "owner",
+        "deemed possession",
+        "kingpin"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "41",
+      "title": "Offences not otherwise provided for",
+      "summary": "Any contravention of the Act, rules, notifications or orders for which no specific punishment is provided.",
+      "penalty": "Imprisonment up to 6 months and fine up to Rs 5,000.",
+      "kind": "penalty",
+      "keywords": [
+        "residual offence",
+        "rules"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Compoundable under s.47(1). Cognizance only on complaint of Collector or Excise Superintendent-rank officer (s.61(1)(a))."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "42",
+      "title": "Presumption of offence",
+      "summary": "In prosecutions under ss.34, 37 and 37-A the accused is presumed guilty for intoxicants, stills or apparatus, or partly processed materials he cannot satisfactorily account for.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "presumption",
+        "burden of proof",
+        "still",
+        "wash"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "43",
+      "title": "Licensee liable for acts of servants",
+      "summary": "If an employee of a licensee commits an offence under ss.34, 35, 37 or 38 on the licensee's behalf, the licensee is also punishable unless due diligence is shown.",
+      "penalty": "Same punishment as for the offence.",
+      "kind": "penalty",
+      "keywords": [
+        "licensee",
+        "vicarious liability",
+        "employee"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "43-A",
+      "title": "Licensee allowing premises or conveyance for an offence",
+      "summary": "A licensee who knowingly lets his house, room, space, animal or conveyance be used by another to commit an offence under the Act.",
+      "penalty": "Same punishment as if he had committed the offence himself.",
+      "kind": "offence",
+      "keywords": [
+        "licensee",
+        "premises",
+        "vehicle",
+        "belt shop supply"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "44",
+      "title": "Enhanced punishment after previous conviction",
+      "summary": "A person previously convicted under ss.34, 35, 37, 38 or 40 who is again convicted under any of them faces up to twice the punishment for a first conviction.",
+      "penalty": "Liable to twice the punishment for a first conviction.",
+      "kind": "penalty",
+      "keywords": [
+        "habitual offender",
+        "repeat offender",
+        "previous conviction"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "s.34(1) as substituted in 2023 also builds in higher punishment for repeat offences; how ss.34 and 44 combine is a legal question."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "45",
+      "title": "Things liable to confiscation",
+      "summary": "When an offence is committed, the intoxicant, materials, stills and apparatus, any lawful liquor found with it, and the containers and any animal, vehicle, vessel or conveyance used to carry them can be confiscated.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "confiscation",
+        "vehicle",
+        "seizure",
+        "conveyance"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "46",
+      "title": "Confiscation by Deputy Commissioner of Prohibition and Excise",
+      "summary": "Seized property liable to confiscation must be produced before the Deputy Commissioner of Prohibition and Excise, who may confiscate it (with or without prosecution), order destruction or auction, and report to the Commissioner within 24 hours.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "confiscation",
+        "vehicle release",
+        "auction",
+        "Deputy Commissioner"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "46-A",
+      "title": "Show-cause notice before confiscation",
+      "summary": "No confiscation order may be made without a written notice of the grounds and a chance to make a written representation.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "show cause notice",
+        "confiscation"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "46-B",
+      "title": "Confiscation where offender unknown",
+      "summary": "If the offender is unknown or seized goods are unclaimed and unexplained, the District Prohibition and Excise Officer may confiscate them, but not before one month from seizure.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "unclaimed",
+        "absconding",
+        "confiscation"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Officer title as renamed by Act 4 of 2023 (formerly Prohibition and Excise Superintendent). SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "46-E",
+      "title": "Bar on courts in confiscation matters",
+      "summary": "While the Deputy Commissioner or appellate authority is dealing with confiscation, no court may entertain applications for release of the seized articles or vehicles.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "vehicle release",
+        "court jurisdiction",
+        "confiscation"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Appeal against confiscation lies to the Commissioner within 60 days (s.46-C)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "47",
+      "title": "Compounding of offences",
+      "summary": "The Collector or an empowered officer may accept money instead of licence cancellation for unpaid fees or breaches, or as compensation for offences under s.34(b),(c),(g), s.36(a),(e)-(h), s.37(b)-(d) or s.41, and release seized property on payment of its value.",
+      "penalty": "Amount subject to minima prescribed and notified by Government. Bar licensee: first offence compounded for twice the licence fee with a warning; second offence leads to cancellation.",
+      "kind": "procedure",
+      "keywords": [
+        "compounding",
+        "licensee",
+        "bar",
+        "fine in lieu"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Illicitly manufactured liquor is never released. Act 4 of 2023 added a proviso letting an empowered officer compound a first-time s.34(a) offence by a non-licensee involving less than the notified quantity. Compounding counts as acquittal (s.47(2)). A Sept 2026 G.O. (G.O.Ms.No.583) reportedly sets shop-licensee compounding amounts; not verified."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "47-A",
+      "title": "Compounding by the Commissioner",
+      "summary": "A person suspected of an offence under s.38 (consumption in chemist's shop) may apply to the Commissioner for compounding before conviction.",
+      "penalty": "5 to 10 times the duty involved; where no duty is involved, Rs 15,000 to Rs 1 lakh.",
+      "kind": "procedure",
+      "keywords": [
+        "compounding",
+        "Commissioner"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "50",
+      "title": "Abetment",
+      "summary": "Punishes any officer or person who unlawfully releases or helps an arrested person escape, abets any offence under the Act, or helps someone evade the Act or defraud excise revenue.",
+      "penalty": "Imprisonment of 3 months to 1 year.",
+      "kind": "offence",
+      "keywords": [
+        "abetment",
+        "escape",
+        "collusion",
+        "officer"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Bail only after hearing the prosecutor (s.60(5))."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "50-A",
+      "title": "Assault or obstruction of officers",
+      "summary": "Assaulting, threatening, obstructing or using criminal force on a Prohibition and Excise Officer during detection, seizure, arrest, investigation or prosecution.",
+      "penalty": "Imprisonment up to 3 years and fine up to Rs 50,000.",
+      "kind": "offence",
+      "keywords": [
+        "assault",
+        "obstruction",
+        "raid"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "50-B",
+      "title": "Criminal conspiracy",
+      "summary": "When two or more persons agree to commit any offence under the Act or to breach licence or permit conditions, each is punishable as if he had abetted the offence.",
+      "penalty": "Punishable in the same manner as abetment of the offence.",
+      "kind": "offence",
+      "keywords": [
+        "conspiracy",
+        "gang",
+        "network",
+        "financier"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Inserted by Act 17 of 2020. Abetment punishment in s.50 is 3 months to 1 year; how s.50-B applies should be confirmed by the legal cell."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "51",
+      "title": "Duty to give information",
+      "summary": "Land owners and occupiers, village officers, panchayat members and revenue staff must report unlawful manufacture, toddy tapping or hemp cultivation on land or buildings, and help prevent it.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "information",
+        "village officers",
+        "informant"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "52",
+      "title": "Inspection of licensed premises",
+      "summary": "Senior excise officers or empowered police may inspect licensed manufacturing premises any time, and licensed sale premises during sale hours or while open, and examine accounts and stock.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "inspection",
+        "licensed shop",
+        "stock check",
+        "bar"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "53",
+      "title": "Arrest without warrant, seizure and search",
+      "summary": "Prohibition and Excise, Police and Revenue officers may arrest without warrant for offences under ss.27, 34, 35, 36, 37, 37-A, 40-A, 50, 50-A, seize articles liable to confiscation, and search persons and vehicles.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "arrest",
+        "seizure",
+        "search",
+        "vehicle check"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "54",
+      "title": "Magistrate's warrant",
+      "summary": "A Magistrate who believes an offence under ss.34-37 is being committed may issue warrants to search places and arrest suspects.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "warrant",
+        "search warrant"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "55",
+      "title": "Search without warrant",
+      "summary": "The Commissioner, Collector, police station officers or excise officers of Sub-Inspector rank and above may, after recording reasons, search any place day or night and arrest suspects when a warrant cannot be obtained without risk of escape.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "search",
+        "raid",
+        "night search"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "56",
+      "title": "Investigation powers of excise officers",
+      "summary": "Excise officers of Sub-Inspector rank and above have the investigation powers of an officer in charge of a police station for offences under ss.27, 34, 35, 36, 37, 37-A and 40-A in notified areas.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "investigation",
+        "excise station",
+        "police station powers"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Refers to CrPC 1973; CrPC s.156 now corresponds to BNSS s.175. SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "56-A",
+      "title": "All offences cognizable; summary trial",
+      "summary": "All offences under the Act are cognizable. Offences punishable with up to two years' imprisonment are tried by summary procedure.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "cognizable",
+        "summary trial"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Inserted by Act 17 of 2020; not removed by Act 27 of 2024. Summary trial chapter was CrPC Ch. XXI, now BNSS Ch. XXII (s.283 onwards)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "57",
+      "title": "Report by investigating officer",
+      "summary": "If an investigation by an excise officer of Sub-Inspector rank or above shows enough evidence, he files a report with the Magistrate that is treated as a police report.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "charge sheet",
+        "final report",
+        "police report"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "Refers to CrPC s.190 (now BNSS s.210). SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "58",
+      "title": "Report of arrest, seizure or search within 24 hours",
+      "summary": "An excise officer making an arrest, seizure or search must report full particulars to his superior within 24 hours and send the arrested person or seized items to the Magistrate unless bail is accepted.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "seizure report",
+        "arrest report",
+        "24 hours"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "59",
+      "title": "Arrest and search procedure",
+      "summary": "Arrested persons must be told the grounds of arrest; otherwise the Code of Criminal Procedure provisions on arrest, custody, search and seized property apply.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "arrest",
+        "grounds of arrest",
+        "CrPC",
+        "BNSS"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "CrPC references now read as BNSS 2023 (BNSS s.531)."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "60",
+      "title": "Bail by excise officers; bail restriction",
+      "summary": "Notified excise officers may release on bail persons arrested without warrant. Courts may not bail persons accused under s.34(h), 40-A, 50 or 50-A without hearing the prosecutor and recording reasons.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "bail",
+        "station bail"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "s.60(5) as substituted by Act 4 of 2020. SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "60-A",
+      "title": "Non-bailable offences",
+      "summary": "Offences punishable under s.34 sub-clause (1) (the clause (a) dealing offences), s.37 and s.37-A are non-bailable.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "non-bailable",
+        "bail"
+      ],
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1989/1989AndhraPradesh10.pdf",
+      "verified": true,
+      "notes": "Text per Gazette of Act 4 of 2020 (PDF p.54 of the PRS compilation), which includes s.37; India Code's print omits s.37. After the 2023 restructuring of s.34, whether clause (d)-(i) offences remain non-bailable is unclear."
+    },
+    {
+      "act_id": "APEA1968",
+      "section": "61",
+      "title": "Cognizance of offences",
+      "summary": "Magistrates take cognizance of ss.38 and 41 offences only on complaint of the Collector or an Excise Superintendent-rank officer; other offences on own knowledge or on report of an excise or police officer.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "cognizance",
+        "complaint"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content",
+      "verified": true,
+      "notes": "SEB/Executive Magistrate wording inserted by Act 17 of 2020 was removed by A.P. Act 27 of 2024 (deemed from 26-09-2024); India Code consolidated print still shows the 2020 wording."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "2(1)",
+      "title": "Definition: arrack",
+      "summary": "Arrack means country liquor, including arrack that is brewed, coloured, flavoured or spiced.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "arrack",
+        "country liquor",
+        "ID liquor",
+        "natu sara"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 5 of 1997. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "2(1B)",
+      "title": "Definition: boot legging offence",
+      "summary": "Manufacturing, storing, transporting, importing, exporting or selling illicitly distilled liquor or other intoxicants without a valid licence under the Excise Act, including knowingly supplying raw materials, vessels or receptacles.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "bootlegging",
+        "ID liquor",
+        "raw materials",
+        "jaggery"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 18 of 2020. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "7",
+      "title": "Prohibition of selling, buying, possession and consumption",
+      "summary": "Selling, buying, possessing or consuming liquor other than as allowed by this Act or the A.P. Excise Act, 1968 is prohibited.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "prohibition",
+        "possession",
+        "consumption"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "7-A",
+      "title": "Prohibition of arrack",
+      "summary": "Producing, manufacturing, storing, possessing, collecting, buying, selling or transporting arrack is prohibited.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "arrack",
+        "ID liquor",
+        "country liquor",
+        "transport",
+        "possession"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 5 of 1997; penalty in s.8(e). Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "7-B",
+      "title": "Prohibition of boot legging",
+      "summary": "Illegally or clandestinely making, transporting, selling, buying, importing, exporting or storing alcoholic liquor, or supplying or transporting raw materials for making it, outside the Excise Act is prohibited.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "bootlegging",
+        "ID liquor",
+        "raw material",
+        "jaggery",
+        "wash"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 18 of 2020; penalties in ss.8-A and 8-B. No separate penalty clause for raw-material supply alone was found. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8(a)",
+      "title": "Consumption contrary to law",
+      "summary": "Consuming liquor other than as allowed under this Act or the Excise Act, rules, licence or permit.",
+      "penalty": "Imprisonment up to 6 months, or fine up to Rs 1,000, or both.",
+      "kind": "offence",
+      "keywords": [
+        "consumption",
+        "drinking"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Compoundable under s.11-B. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8(b)",
+      "title": "Possession, sale, transport or manufacture of liquor (other than arrack) outside the Excise Act",
+      "summary": "Possessing, collecting, buying, selling, transporting, producing or making liquor other than arrack except as the A.P. Excise Act, rules or a licence allow; abettors are punished alike.",
+      "penalty": "Imprisonment of 6 months to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (second offence).",
+      "kind": "offence",
+      "keywords": [
+        "NDPL",
+        "belt shop",
+        "unlicensed sale",
+        "transport",
+        "possession",
+        "IMFL"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Clauses substituted by Act 5 of 2020; 'eight years' by Act 18 of 2020. Overlaps APEA s.34(a). Bail restricted (s.11-A); compounding of 8(b)(i) needs Commissioner's approval (s.11-B). Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8(c)",
+      "title": "Licensee selling liquor contrary to rules or licence",
+      "summary": "A holder of an Excise Act licence or permit who sells liquor (other than arrack) otherwise than as this Act, the rules or the licence terms allow.",
+      "penalty": "Imprisonment up to 6 months, or fine up to Rs 1,000, or both.",
+      "kind": "offence",
+      "keywords": [
+        "licensee",
+        "retail shop",
+        "licence conditions"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8(d)",
+      "title": "Allowing consumption of arrack on premises",
+      "summary": "Allowing arrack to be consumed on premises in one's immediate possession.",
+      "penalty": "Imprisonment up to 3 years, or fine up to Rs 10,000, or both.",
+      "kind": "offence",
+      "keywords": [
+        "arrack",
+        "premises"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8(e)",
+      "title": "Contravention of arrack prohibition",
+      "summary": "Contravening s.7-A by producing, manufacturing, storing, possessing, buying, selling or transporting arrack.",
+      "penalty": "Imprisonment of 1 to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (second offence).",
+      "kind": "offence",
+      "keywords": [
+        "arrack",
+        "ID liquor",
+        "illicit distillation",
+        "transport",
+        "possession"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "'Eight years' by Act 18 of 2020; fine by Act 5 of 2020. Bail restricted (s.11-A). Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8-A",
+      "title": "Manufacture or storage of illicitly distilled liquor",
+      "summary": "Manufacturing or storing illicitly distilled alcoholic liquor in contravention of s.7-B.",
+      "penalty": "Imprisonment of 3 to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (second offence).",
+      "kind": "offence",
+      "keywords": [
+        "illicit distillation",
+        "ID liquor",
+        "manufacture",
+        "storage"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 18 of 2020. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8-B",
+      "title": "Sale, import, export or transport of illicitly distilled liquor",
+      "summary": "Selling, exporting, importing or transporting illicitly distilled alcoholic liquor in contravention of s.7-B.",
+      "penalty": "Imprisonment of 1 to 8 years and fine of at least Rs 2 lakh (first offence) or Rs 5 lakh (second offence).",
+      "kind": "offence",
+      "keywords": [
+        "ID liquor",
+        "transport",
+        "sale",
+        "smuggling"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 18 of 2020. Bail restricted (s.11-A). Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "8-C",
+      "title": "Conspiracy",
+      "summary": "When two or more persons agree to commit an offence under the Act or to breach licence or permit conditions, each is punishable as if he had abetted the offence.",
+      "penalty": "Punishable in the same manner as abetment of the offence.",
+      "kind": "offence",
+      "keywords": [
+        "conspiracy",
+        "gang",
+        "network"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 18 of 2020. Bail restricted (s.11-A). Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "9",
+      "title": "Intoxication in a public place",
+      "summary": "Being found intoxicated in a public place other than as permitted by law.",
+      "penalty": "Imprisonment of 2 months to 1 year, or fine up to Rs 2,000, or both.",
+      "kind": "offence",
+      "keywords": [
+        "public drunkenness",
+        "intoxication"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Compoundable under s.11-B. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "11-A",
+      "title": "Restriction on bail",
+      "summary": "No court may bail a person accused under s.8(b), 8(e), 8-B or 8-C without hearing the prosecutor and recording reasons.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "bail"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "11-B",
+      "title": "Compounding of offences",
+      "summary": "The Collector or an empowered officer may accept money as compensation for offences under s.8(a) or s.9 and release seized property on payment of its value; illicit liquor is not released.",
+      "penalty": "Sum as prescribed, not exceeding the maximum fine for the offence.",
+      "kind": "procedure",
+      "keywords": [
+        "compounding"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Proviso refers to s.8(b)(i) needing the Commissioner's approval. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "12",
+      "title": "Things liable to confiscation",
+      "summary": "Liquor used in an offence, with its receptacles, packages, coverings, animals, vessels, carts or vehicles used to hold or carry it, is liable to confiscation, without prejudice to Excise Act s.46.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "confiscation",
+        "vehicle"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "13",
+      "title": "Confiscation by Deputy Commissioner",
+      "summary": "Seized property is produced before the Deputy Commissioner of Prohibition and Excise (and, per 2020 text, other listed officers), who may confiscate it with or without prosecution, or release vehicles on payment of a prescribed sum in s.8(b)(i) cases.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "confiscation",
+        "vehicle release"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Followed by ss.13-A to 13-F (show cause, absent offender, appeal, bar of jurisdiction). Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "18",
+      "title": "Entry and search without warrant",
+      "summary": "Collectors, Prohibition Officers or police of Sub-Inspector rank and above may, recording reasons, enter and search any place day or night, seize articles and arrest suspects for offences under ss.7 to 8-C.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "search",
+        "raid",
+        "arrest"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "21",
+      "title": "Arrest and seizure without warrant",
+      "summary": "Prohibition Officers and police of Sub-Inspector rank and above may arrest without warrant anyone found committing offences under ss.7 to 8-C or 9, seize liquor, and search persons and vehicles.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "arrest",
+        "seizure",
+        "vehicle search"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "24",
+      "title": "Investigation powers",
+      "summary": "Prohibition and Excise Officers of Sub-Inspector rank and above have the investigation powers of an officer in charge of a police station in notified areas.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "investigation",
+        "police station powers"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "25",
+      "title": "Cognizance and trial",
+      "summary": "All offences under the Act are cognizable; those punishable with up to two years' imprisonment are tried summarily.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "cognizable",
+        "summary trial"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "25-A",
+      "title": "Enhanced punishment after previous conviction",
+      "summary": "A person previously convicted under this Act who is convicted again is liable to up to twice the first-conviction punishment.",
+      "penalty": "Up to twice the punishment for a first conviction.",
+      "kind": "penalty",
+      "keywords": [
+        "habitual offender",
+        "repeat offender"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Inserted by Act 10 of 1996. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "31",
+      "title": "Overriding effect",
+      "summary": "Except as otherwise provided, this Act prevails over inconsistent provisions of the A.P. Excise Act, 1968 and its rules.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "overriding",
+        "conflict of laws"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "See also APEA s.1(2) proviso. Text per India Code consolidated version (includes Acts 5 of 2020 and 18 of 2020). An A.P. Prohibition (Amendment) Bill, 2024 was reported passed on 19-11-2024; its text was not seen."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "2(iii)",
+      "title": "Definition: cannabis (hemp)",
+      "summary": "Cannabis means charas (separated resin, including hashish oil), ganja (flowering or fruiting tops, excluding seeds and leaves without tops), and any mixture or drink made from them.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "ganja",
+        "charas",
+        "hashish",
+        "cannabis"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "2(iv)",
+      "title": "Definition: cannabis plant",
+      "summary": "Cannabis plant means any plant of the genus cannabis.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "cannabis plant",
+        "cultivation"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "2(viia)",
+      "title": "Definition: commercial quantity",
+      "summary": "Commercial quantity means any quantity greater than the quantity notified by the Central Government.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "commercial quantity",
+        "threshold"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Ganja: 20 kg (S.O. 1055(E)). India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "2(xxiiia)",
+      "title": "Definition: small quantity",
+      "summary": "Small quantity means any quantity less than the quantity notified by the Central Government.",
+      "penalty": null,
+      "kind": "definition",
+      "keywords": [
+        "small quantity",
+        "threshold"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Ganja: 1,000 g (S.O. 1055(E)). India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "8",
+      "title": "Prohibition of certain operations",
+      "summary": "No one may cultivate opium poppy or cannabis plant, or produce, possess, sell, buy, transport, use, consume or move inter-State any narcotic drug, except for medical or scientific purposes as the Act and licences allow.",
+      "penalty": null,
+      "kind": "offence",
+      "keywords": [
+        "ganja",
+        "cultivation",
+        "possession",
+        "transport",
+        "prohibition"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Penalty for cannabis contraventions is in s.20. India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "20(a)",
+      "title": "Cultivation of cannabis plant",
+      "summary": "Cultivating any cannabis plant in contravention of the Act, rules, orders or licence conditions.",
+      "penalty": "Rigorous imprisonment up to 10 years and fine up to Rs 1 lakh.",
+      "kind": "offence",
+      "keywords": [
+        "ganja cultivation",
+        "cannabis plant",
+        "crop"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Punishment is s.20 sub-clause (i). India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "20(b)(ii)(A)",
+      "title": "Cannabis offence - small quantity",
+      "summary": "Producing, making, possessing, selling, buying, transporting, moving inter-State or using cannabis (ganja/charas) in a small quantity.",
+      "penalty": "Rigorous imprisonment up to 1 year, or fine up to Rs 10,000, or both.",
+      "kind": "offence",
+      "keywords": [
+        "ganja",
+        "possession",
+        "transport",
+        "small quantity"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Ganja small quantity: below 1 kg. Citation style '20(b)(ii)(A)' is the usual charge-sheet form. India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "20(b)(ii)(B)",
+      "title": "Cannabis offence - intermediate quantity",
+      "summary": "Same acts as s.20(b) involving more than small quantity but less than commercial quantity.",
+      "penalty": "Rigorous imprisonment up to 10 years and fine up to Rs 1 lakh.",
+      "kind": "offence",
+      "keywords": [
+        "ganja",
+        "possession",
+        "transport",
+        "intermediate quantity"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Ganja: 1 kg up to 20 kg. India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "20(b)(ii)(C)",
+      "title": "Cannabis offence - commercial quantity",
+      "summary": "Same acts as s.20(b) involving commercial quantity.",
+      "penalty": "Rigorous imprisonment of 10 to 20 years and fine of Rs 1 lakh to Rs 2 lakh (court may exceed Rs 2 lakh with reasons).",
+      "kind": "offence",
+      "keywords": [
+        "ganja",
+        "commercial quantity",
+        "trafficking",
+        "transport"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Ganja: above 20 kg. Strict bail conditions under s.37. India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "25",
+      "title": "Allowing premises or conveyance to be used",
+      "summary": "An owner, occupier or person controlling a house, place, animal or conveyance who knowingly lets another use it to commit an NDPS offence.",
+      "penalty": "Same punishment as for that offence.",
+      "kind": "offence",
+      "keywords": [
+        "vehicle owner",
+        "premises",
+        "harbouring"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "27",
+      "title": "Consumption of narcotic drug",
+      "summary": "Punishes consuming any narcotic drug or psychotropic substance; ganja is not among the drugs named in clause (a), so clause (b) applies unless notified otherwise.",
+      "penalty": "Clause (b): imprisonment up to 6 months, or fine up to Rs 10,000, or both. Clause (a) (cocaine, morphine, heroin or notified drugs): RI up to 1 year, or fine up to Rs 20,000, or both.",
+      "kind": "offence",
+      "keywords": [
+        "ganja consumption",
+        "addict",
+        "consumption"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "27A",
+      "title": "Financing illicit traffic and harbouring offenders",
+      "summary": "Directly or indirectly financing illicit traffic (including cannabis cultivation and dealing) or harbouring persons engaged in it.",
+      "penalty": "Rigorous imprisonment of 10 to 20 years and fine of Rs 1 lakh to Rs 2 lakh (court may exceed with reasons).",
+      "kind": "offence",
+      "keywords": [
+        "financing",
+        "harbouring",
+        "kingpin"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "'Illicit traffic' is defined in s.2(viiib). India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "28",
+      "title": "Attempt",
+      "summary": "Attempting, or causing an attempt, to commit an offence under Chapter IV with an act towards it.",
+      "penalty": "Same punishment as for the offence.",
+      "kind": "offence",
+      "keywords": [
+        "attempt"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "29",
+      "title": "Abetment and criminal conspiracy",
+      "summary": "Abetting, or being party to a criminal conspiracy to commit, an offence under Chapter IV, whether or not the offence is committed.",
+      "penalty": "Same punishment as for the offence.",
+      "kind": "offence",
+      "keywords": [
+        "abetment",
+        "conspiracy",
+        "network"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "31",
+      "title": "Enhanced punishment after previous conviction",
+      "summary": "A person convicted again of an NDPS offence carrying the same punishment gets up to one and a half times the maximum term and fine; minimums also rise one and a half times.",
+      "penalty": "Up to 1.5 times the maximum imprisonment and fine; minimum term and fine raised to 1.5 times.",
+      "kind": "penalty",
+      "keywords": [
+        "habitual offender",
+        "repeat offender"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "37",
+      "title": "Cognizable and non-bailable; bail limits",
+      "summary": "All NDPS offences are cognizable. For commercial-quantity offences (and ss.19, 24, 27A), bail needs a hearing of the Public Prosecutor and court satisfaction that the accused is likely not guilty and unlikely to reoffend.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "bail",
+        "cognizable",
+        "commercial quantity"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "42",
+      "title": "Entry, search, seizure and arrest without warrant",
+      "summary": "Empowered officers of Central or State departments (including excise and police) may, on recorded information or personal knowledge, enter and search buildings or conveyances, seize drugs and arrest suspects.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "search",
+        "seizure",
+        "arrest",
+        "information in writing"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Officer must be empowered by general or special order. India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "43",
+      "title": "Seizure and arrest in public place",
+      "summary": "Officers of the departments in s.42 may seize drugs and conveyances in a public place or in transit and detain, search and arrest persons found with them.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "vehicle check",
+        "public place",
+        "transit",
+        "seizure"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "48",
+      "title": "Attachment of illegally cultivated crop",
+      "summary": "A Magistrate or empowered gazetted officer may order attachment of illegally cultivated cannabis, poppy or coca, including its destruction.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "ganja cultivation",
+        "crop destruction"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "50",
+      "title": "Conditions for personal search",
+      "summary": "A person about to be searched may ask to be taken before a Gazetted Officer or Magistrate; women may be searched only by women.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "personal search",
+        "gazetted officer",
+        "magistrate"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "52A",
+      "title": "Disposal of seized drugs",
+      "summary": "Notified drugs and conveyances can be disposed of soon after seizure. The officer prepares an inventory and applies to a Magistrate to certify it, certify photographs and draw samples; courts treat these as primary evidence.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "sampling",
+        "inventory",
+        "disposal",
+        "magistrate certification"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "57",
+      "title": "Report of arrest and seizure",
+      "summary": "Whoever makes an arrest or seizure under the Act must send a full report to his immediate superior within 48 hours.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "seizure report",
+        "48 hours"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "NDPS1985",
+      "section": "60",
+      "title": "Confiscation of drugs, materials and conveyances",
+      "summary": "Drugs, cannabis plants, materials and utensils used in an offence, connected containers, and animals or conveyances used to carry them are liable to confiscation.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "confiscation",
+        "vehicle"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7e871cae-4f33-42ca-bcc4-0fe75bd4e65f/content",
+      "verified": true,
+      "notes": "Under s.60(3) a conveyance escapes confiscation only if the owner proves it was used without his, his agent's or the person-in-charge's knowledge and that all reasonable precautions were taken. India Code text marked 'Last Update 3-1-2022'."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "173",
+      "title": "Information in cognizable cases (FIR)",
+      "summary": "Information about a cognizable offence may be given orally or electronically to the officer in charge of a police station, regardless of where it occurred; it is recorded, signed and entered in the prescribed book, with a free copy to the informant.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "FIR",
+        "first information report",
+        "zero FIR",
+        "e-FIR"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Old CrPC equivalent: s.154 (same heading). Electronic information must be signed within 3 days. BNSS in force from 1 July 2024 (S.O. 848(E) dated 23-02-2024). India Code text 'as on 6th October, 2025'."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "175",
+      "title": "Police officer's power to investigate cognizable case",
+      "summary": "An officer in charge of a police station may investigate any cognizable case within the station's local jurisdiction without a Magistrate's order; the SP may assign a DSP for serious cases.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "investigation",
+        "cognizable"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Old CrPC equivalent: s.156 (same heading); APEA s.56(2) refers to it. BNSS in force from 1 July 2024 (S.O. 848(E) dated 23-02-2024). India Code text 'as on 6th October, 2025'."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "192",
+      "title": "Diary of proceedings in investigation (case diary)",
+      "summary": "The investigating officer must record each day's proceedings in a paginated diary: time information was received, start and close of investigation, places visited, facts found, and witness statements.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "case diary",
+        "CD file",
+        "investigation diary"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Old CrPC equivalent: s.172 (same heading). Courts may use the diary to aid inquiry, not as evidence; the accused cannot demand it. BNSS in force from 1 July 2024 (S.O. 848(E) dated 23-02-2024). India Code text 'as on 6th October, 2025'."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "193",
+      "title": "Report on completion of investigation (charge sheet)",
+      "summary": "When investigation is complete, the officer in charge forwards a report (electronically allowed) to the Magistrate with parties, witnesses, offences, arrest and bail status and documents; the informant is updated within 90 days.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "charge sheet",
+        "final report",
+        "police report"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Old CrPC equivalent: s.173 (same heading). Further investigation during trial needs court permission and 90 days. BNSS in force from 1 July 2024 (S.O. 848(E) dated 23-02-2024). India Code text 'as on 6th October, 2025'."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "105",
+      "title": "Audio-video recording of search and seizure",
+      "summary": "Searches and seizures, including preparing and signing the seizure list, must be recorded on audio-video (preferably mobile phone) and sent without delay to the Magistrate.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "videography",
+        "seizure list",
+        "panchanama",
+        "search"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "New provision; no direct CrPC equivalent. BNSS in force from 1 July 2024 (S.O. 848(E) dated 23-02-2024). India Code text 'as on 6th October, 2025'."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "210",
+      "title": "Cognizance of offences by Magistrate",
+      "summary": "A first-class (or empowered second-class) Magistrate may take cognizance on a complaint, on a police report (including electronic), or on other information or own knowledge.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "cognizance",
+        "police report"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Old CrPC equivalent: s.190 (same heading); APEA s.57 deems the excise officer's report a police report for this purpose. BNSS in force from 1 July 2024 (S.O. 848(E) dated 23-02-2024). India Code text 'as on 6th October, 2025'."
+    },
+    {
+      "act_id": "CRPC1973",
+      "section": "154",
+      "title": "Information in cognizable cases (old FIR section)",
+      "summary": "Former FIR provision; replaced by BNSS s.173.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "FIR",
+        "CrPC"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7940ea7d-5426-44e8-9e38-da955317d59a/content",
+      "verified": true,
+      "notes": "Repealed by BNSS s.531 from 1 July 2024, except for matters pending on that date."
+    },
+    {
+      "act_id": "CRPC1973",
+      "section": "156",
+      "title": "Police officer's power to investigate cognizable case",
+      "summary": "Former provision; replaced by BNSS s.175.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "investigation",
+        "CrPC"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7940ea7d-5426-44e8-9e38-da955317d59a/content",
+      "verified": true,
+      "notes": "Repealed by BNSS s.531 from 1 July 2024, except for matters pending on that date."
+    },
+    {
+      "act_id": "CRPC1973",
+      "section": "172",
+      "title": "Diary of proceedings in investigation",
+      "summary": "Former case-diary provision; replaced by BNSS s.192.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "case diary",
+        "CrPC"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7940ea7d-5426-44e8-9e38-da955317d59a/content",
+      "verified": true,
+      "notes": "Repealed by BNSS s.531 from 1 July 2024, except for matters pending on that date."
+    },
+    {
+      "act_id": "CRPC1973",
+      "section": "173",
+      "title": "Report of police officer on completion of investigation",
+      "summary": "Former charge-sheet provision; replaced by BNSS s.193.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "charge sheet",
+        "CrPC"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7940ea7d-5426-44e8-9e38-da955317d59a/content",
+      "verified": true,
+      "notes": "Repealed by BNSS s.531 from 1 July 2024, except for matters pending on that date."
+    },
+    {
+      "act_id": "CRPC1973",
+      "section": "190",
+      "title": "Cognizance of offences by Magistrates",
+      "summary": "Former cognizance provision; replaced by BNSS s.210.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "cognizance",
+        "CrPC"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7940ea7d-5426-44e8-9e38-da955317d59a/content",
+      "verified": true,
+      "notes": "Repealed by BNSS s.531 from 1 July 2024, except for matters pending on that date."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "35",
+      "title": "When police may arrest without warrant",
+      "summary": "Lists when arrest without warrant is allowed. Where arrest is not required, the officer must issue a notice to appear (sub-section 3); the person must comply (4) and is then not arrested unless reasons are recorded (5); failing to comply or to identify himself allows arrest for the offence in the notice (6). Arrest of an infirm person or one above sixty for an offence punishable with less than three years needs prior permission of an officer of Deputy Superintendent rank or above (7).",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "notice of appearance",
+        "35(3)",
+        "arrest without warrant",
+        "Form No.1"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Text read from India Code (as on 6 October 2025), pages 29-31. Replaces Cr.P.C. ss.41 and 41-A. Cited in the department's formats supplied in November 2026."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "47",
+      "title": "Person arrested to be informed of grounds of arrest and of right to bail",
+      "summary": "Anyone arresting a person without warrant must at once tell him the full particulars of the offence or the other grounds for the arrest (sub-section 1). If the offence is bailable, the person must be told he is entitled to bail and may arrange sureties (2).",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "grounds of arrest",
+        "47(1)",
+        "right to bail"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Text read from India Code (as on 6 October 2025), page 33. Replaces Cr.P.C. s.50. Cited in the department's formats supplied in November 2026."
+    },
+    {
+      "act_id": "BNSS2023",
+      "section": "48",
+      "title": "Obligation of person making arrest to inform about arrest, etc., to relative or friend",
+      "summary": "Anyone making an arrest must at once inform a relative, friend or other person named by the arrested person, and the designated police officer in the district, of the arrest and where the person is held (sub-section 1). The arrested person is told of this right (2), an entry is made in the station book (3), and the Magistrate checks compliance (4).",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "intimation of arrest",
+        "48(1)",
+        "relative",
+        "friend"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "verified": true,
+      "notes": "Text read from India Code (as on 6 October 2025), pages 33-34. Replaces Cr.P.C. s.50-A. Cited in the department's formats supplied in November 2026."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "22",
+      "title": "Arrest of persons refusing to give name or giving false name",
+      "summary": "A person accused or reasonably suspected of an offence under the Act who refuses to give his name and residence, or gives one believed to be false, may be arrested so that they can be ascertained.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "arrest",
+        "false name"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidation (to Act 18 of 2020)."
+    },
+    {
+      "act_id": "APPA1995",
+      "section": "23",
+      "title": "Arrest, search etc., how to be made",
+      "summary": "A person arrested under the Act must be told the grounds of arrest as soon as may be. Unless the Act says otherwise, the Code of Criminal Procedure, 1973 applies to arrests, custody, searches, warrants, production of arrested persons and disposal of seized things.",
+      "penalty": null,
+      "kind": "procedure",
+      "keywords": [
+        "grounds of arrest",
+        "arrest procedure",
+        "search"
+      ],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/aeae58af-3ca8-4088-9a58-c77a3dfbf096/content",
+      "verified": true,
+      "notes": "Text per India Code consolidation (to Act 18 of 2020); the section still names the Cr.P.C., 1973, while the department's grounds-of-arrest format reads it with BNSS s.47(1). Cited in the department's formats supplied in November 2026."
+    }
+  ],
+  "offence_categories": [
+    {
+      "category_id": "illicit_distillation",
+      "label": "Illicit distillation (ID liquor / arrack manufacture)",
+      "sections": [
+        {
+          "act_id": "APEA1968",
+          "section": "13"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "34(a)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "34(e)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "34(d)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "42"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "45"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "46"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "44"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "50-B"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "53"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "55"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "60-A"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "7-A"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8(e)"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "7-B"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8-A"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8-C"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "12"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "25-A"
+        }
+      ],
+      "notes": "ID liquor is country liquor, i.e. arrack under APPA s.2(1); APPA s.8-A (3-8 years) targets manufacture or storage of illicitly distilled liquor. APEA s.34(e) covers stills and materials. Choice between overlapping APEA and APPA sections (APPA s.31 overriding effect) is for the legal cell. Use s.37-A if liquor is adulterated or caused harm."
+    },
+    {
+      "category_id": "id_liquor_possession_transport",
+      "label": "Possession or transport of ID liquor",
+      "sections": [
+        {
+          "act_id": "APEA1968",
+          "section": "34(a)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "2(31)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "42"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "45"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "46"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "53"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "60-A"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "7-A"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8(e)"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "7-B"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8-B"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8-C"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "12"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "13"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "21"
+        }
+      ],
+      "notes": "Under APEA s.34(a) the penalty tier depends on the notified quantity (not found). APPA s.8-B covers sale or transport of illicitly distilled liquor; s.8(e) covers possession or transport of arrack. Vehicles are confiscable (APEA s.45(3), APPA s.12)."
+    },
+    {
+      "category_id": "fermented_wash_possession",
+      "label": "Possession of fermented jaggery wash",
+      "sections": [
+        {
+          "act_id": "APEA1968",
+          "section": "2(32)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "2(22-A)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "13"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "34(e)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "42"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "45"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "53"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "7-B"
+        }
+      ],
+      "notes": "Wash is 'material' (APEA s.2(22-A), 2(32)); keeping material for making liquor other than toddy falls under s.34(e) (6 months-8 years). APPA s.7-B bans supplying or transporting raw materials, but no separate penalty for that alone was found; if fermentation is part of manufacture, APPA s.8-A or APEA s.34(a) may also be considered."
+    },
+    {
+      "category_id": "ndpl_transport_other_states",
+      "label": "Transport of non-duty-paid liquor (NDPL) from other States",
+      "sections": [
+        {
+          "act_id": "APEA1968",
+          "section": "2(17)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "9"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "11"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "14"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "34(a)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "42"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "45"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "46"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "53"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "44"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "50-B"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8(b)"
+        }
+      ],
+      "notes": "Bringing liquor from another State is 'import' (s.2(17)) and needs a s.9 permit and duty. Under s.34(a) (2023 text), a first offence below the notified quantity carries a fine of at least 5 times the liquor's value when non-duty-paid. APPA s.8(b) also covers transport of liquor other than arrack outside the Excise Act. Permit-free quantity limits were not verified."
+    },
+    {
+      "category_id": "belt_shops",
+      "label": "Unlicensed sale (belt shops)",
+      "sections": [
+        {
+          "act_id": "APEA1968",
+          "section": "15"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "34(a)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "14"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "39"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "42"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "45"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "50"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "50-B"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "43-A"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8(b)"
+        }
+      ],
+      "notes": "Selling without a licence breaches s.15 and is punished under s.34(a). If stock comes from a licensed shop, consider s.43-A (licensee allowing use) and s.36(1)(b) or s.31 against that licensee; s.39 reaches the person on whose account liquor is sold. APPA s.8(b) also covers unlicensed sale."
+    },
+    {
+      "category_id": "licensed_outlet_violations",
+      "label": "Licensed retail outlet violations (above MRP, outside hours, sale to minors)",
+      "sections": [
+        {
+          "act_id": "APEA1968",
+          "section": "36"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "36(1)(b)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "36(1)(c)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "36(1)(g)"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "31"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "47"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "52"
+        },
+        {
+          "act_id": "APEA1968",
+          "section": "19"
+        },
+        {
+          "act_id": "APPA1995",
+          "section": "8(c)"
+        }
+      ],
+      "notes": "Sale to a person apparently under 21: s.36(1)(g) (up to 3 months or Rs 500). MRP and sale-hour breaches are licence-condition or rule breaches under s.36(1)(b)/(c) (6 months-2 years), with cancellation under s.31 or compounding under s.47. The specific licence rules (MRP, hours) were not verified. A reported 2026 G.O. sets compounding amounts for shop licensees (unverified). Adulteration or brand mixing: s.37."
+    },
+    {
+      "category_id": "ganja_cultivation_possession_transport",
+      "label": "Ganja cultivation, possession or transport",
+      "sections": [
+        {
+          "act_id": "NDPS1985",
+          "section": "8"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "20(a)"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "20(b)(ii)(A)"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "20(b)(ii)(B)"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "20(b)(ii)(C)"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "25"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "27"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "27A"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "28"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "29"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "31"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "37"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "42"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "43"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "48"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "50"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "52A"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "57"
+        },
+        {
+          "act_id": "NDPS1985",
+          "section": "60"
+        }
+      ],
+      "notes": "Ganja tier: under 1 kg small (20(b)(ii)(A)); 1-20 kg intermediate (B); over 20 kg commercial (C). Cultivation: s.20(a). Leaves and seeds without flowering tops are not 'ganja' under s.2(iii)(b). Mandatory search safeguards: ss.42, 50, 52A, 57."
+    }
+  ],
+  "ganja_quantity_thresholds": {
+    "small_kg": 1.0,
+    "commercial_kg": 20.0,
+    "source_url": "https://narcoticsindia.nic.in/legislation/ndps-amendment-2001.pdf",
+    "verified": true,
+    "notification": "S.O. 1055(E) dated 19-10-2001, Ministry of Finance (Department of Revenue), Table entry 55 'Ganja': small 1000 g, commercial 20 kg",
+    "notes": "Read from the Gazette reproduction on the Narcotics Control Bureau site (PDF p.19). Entry 23 'Cannabis and cannabis resin' (charas, hashish): small 100 g, commercial 1 kg. Later amendments to the notification were not checked for changes to these entries."
+  },
+  "open_questions": [
+    "APEA s.34(1): the 'quantity as may be notified' that separates the lower and higher penalty tiers for clause (a) offences was not found.",
+    "India Code's consolidated APEA text (entered 2021) does not include Acts 4 of 2023, 27 of 2024 or 26 of 2025; those changes were applied by hand from A.P. Gazette scans hosted by PRS. An official updated consolidation should be checked.",
+    "Commencement notifications were not seen for amendment Acts that start 'on a notified date' (Act 8 of 2010, Act 4 of 2020, Act 26 of 2025). India Code already incorporates the 2010 and 2020 Acts.",
+    "Act 4 of 2023 (s.34 penalties) is deemed in force from 16-05-2020; how a retrospective penalty change applies to older cases (Article 20(1)) needs legal review.",
+    "Discrepancies in India Code's APEA print: s.34(2) lists clauses '(a)(b)(e)(f)(h)(i)' where the Act 4 of 2020 Gazette says '(a),(d),(e),(f),(h),(i)'; s.60-A omits s.37 although the Gazette includes it; s.37-A still prints 'two years' although Act 8 of 2010 substituted 'three years'.",
+    "After the 2023 restructuring of s.34, does s.60-A ('sub-clause (1) of section 34') still make clause (d)-(i) offences non-bailable?",
+    "Text of the A.P. Prohibition (Amendment) Act, 2024 (Bill passed 19-11-2024) was not seen; it may change APPA SEB references or penalties.",
+    "Overlap between APEA s.34(a) and APPA ss.7-A/8(e), 8(b), 8-A, 8-B: which to charge (APPA s.31 gives that Act overriding effect) should be decided by the department's legal cell.",
+    "Specific licence rules or conditions for MRP, sale hours and age checks at retail shops (e.g. the 2024 shop licence rules) were not verified; G.O.Ms.No.583 dated 11-09-2026 on shop-licensee compounding amounts was seen only through a secondary summary (TeamLease RegTech).",
+    "How APEA s.50-B (conspiracy punished as abetment) interacts with the s.50 abetment penalty (3 months-1 year) needs legal confirmation.",
+    "APEA has no general 'attempt' section (only s.35 covers attempts for denatured spirit); NDPS s.28 covers attempts.",
+    "APEA also treats ganja as an 'intoxicating drug' (s.2(20), s.13(1)(b) hemp cultivation); whether APEA sections are ever charged alongside NDPS for ganja was not resolved.",
+    "Preventive detention of habitual bootleggers under the A.P. Prevention of Dangerous Activities ... Act, 1986 was not covered.",
+    "Notified possession limits (s.14) and transport limits (s.11) for travellers carrying liquor across State borders were not verified.",
+    "A.P. Prohibition Act s.23 still refers to the Code of Criminal Procedure, 1973. The department's grounds-of-arrest format reads it with BNSS s.47(1); the legal cell should confirm the reading, and whether the 2024 amendment touched ss.21-23.",
+    "The FIR format supplied by the department is headed 'Under Section 154 Cr.P.C'. For cases registered from 1 July 2024 the prototype prints 'Section 173 BNSS'; the department should confirm the heading it wants."
+  ]
+}

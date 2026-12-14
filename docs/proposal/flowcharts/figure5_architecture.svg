@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" width="1000" height="880" font-family="Calibri, 'Nirmala UI', 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/></marker>
+    <marker id="sm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/></marker>
+  </defs>
+  <rect width="1000" height="880" fill="#ffffff"/>
+
+  <!-- Band backgrounds -->
+  <g fill="#F2F7FC" stroke="#9DC3E6" stroke-width="1.5">
+    <rect x="0" y="0" width="830" height="96" rx="12"/>
+    <rect x="0" y="122" width="830" height="96" rx="12"/>
+    <rect x="0" y="328" width="830" height="152" rx="12"/>
+    <rect x="0" y="506" width="830" height="96" rx="12"/>
+    <rect x="0" y="628" width="830" height="126" rx="12"/>
+    <rect x="0" y="780" width="1000" height="96" rx="12"/>
+  </g>
+  <rect x="0" y="244" width="830" height="58" rx="12" fill="#1F3864"/>
+
+  <!-- Band labels -->
+  <g font-size="14" font-weight="700" letter-spacing="1.5" fill="#2E75B6">
+    <text x="16" y="22">USERS</text>
+    <text x="16" y="144">DELIVERY</text>
+    <text x="16" y="350">INTELLIGENCE SERVICES</text>
+    <text x="16" y="528">CORE DATA</text>
+    <text x="16" y="650">PROCESSING PIPELINE</text>
+    <text x="16" y="802">SOURCES · DEPARTMENT RECORDS</text>
+  </g>
+  <text x="16" y="266" font-size="14" font-weight="700" letter-spacing="1.5" fill="#9DC3E6">ACCESS CONTROL</text>
+  <text x="16" y="290" font-size="17.5" fill="#ffffff">Every screen, API call and assistant lookup passes the same role and jurisdiction check</text>
+
+  <!-- Users -->
+  <g fill="#ffffff" stroke="#9DC3E6" stroke-width="1.2">
+    <rect x="14" y="32" width="152" height="52" rx="8"/>
+    <rect x="176" y="32" width="152" height="52" rx="8"/>
+    <rect x="338" y="32" width="152" height="52" rx="8"/>
+    <rect x="500" y="32" width="152" height="52" rx="8"/>
+    <rect x="662" y="32" width="154" height="52" rx="8"/>
+  </g>
+  <g font-size="16.5" font-weight="700" fill="#1F3864" text-anchor="middle">
+    <text x="90" y="64">Constable</text>
+    <text x="252" y="55">Station House</text><text x="252" y="75">Officer</text>
+    <text x="414" y="64">District officer</text>
+    <text x="576" y="55">State officers</text><text x="576" y="75">(Commissioner)</text>
+    <text x="739" y="55">Other department</text><text x="739" y="75">systems</text>
+  </g>
+
+  <!-- Delivery -->
+  <g fill="#ffffff" stroke="#9DC3E6" stroke-width="1.2">
+    <rect x="14" y="154" width="260" height="52" rx="8"/>
+    <rect x="285" y="154" width="260" height="52" rx="8"/>
+    <rect x="556" y="154" width="260" height="52" rx="8"/>
+  </g>
+  <g text-anchor="middle">
+    <g font-size="17" font-weight="700" fill="#1F3864">
+      <text x="144" y="176">Officer web app</text>
+      <text x="415" y="176">Role-aware assistant</text>
+      <text x="686" y="176">REST API</text>
+    </g>
+    <g font-size="14.5" fill="#3F4A5A">
+      <text x="144" y="196">English and Telugu · works on phones</text>
+      <text x="415" y="196">answers cite cases and people</text>
+      <text x="686" y="196">results for other department systems</text>
+    </g>
+  </g>
+
+  <!-- Intelligence -->
+  <g fill="#ffffff" stroke="#9DC3E6" stroke-width="1.2">
+    <rect x="14" y="360" width="193" height="52" rx="8"/>
+    <rect x="217" y="360" width="193" height="52" rx="8"/>
+    <rect x="420" y="360" width="193" height="52" rx="8"/>
+    <rect x="623" y="360" width="193" height="52" rx="8"/>
+    <rect x="14" y="420" width="260" height="52" rx="8"/>
+    <rect x="285" y="420" width="260" height="52" rx="8"/>
+    <rect x="556" y="420" width="260" height="52" rx="8"/>
+  </g>
+  <g text-anchor="middle">
+    <g font-size="17" font-weight="700" fill="#1F3864">
+      <text x="110" y="382">Search</text>
+      <text x="313" y="382">Case summary</text>
+      <text x="516" y="382">Section suggester</text>
+      <text x="719" y="382">Drafts</text>
+      <text x="144" y="442">Networks</text>
+      <text x="415" y="442">Risk models</text>
+      <text x="686" y="442">Hotspots</text>
+    </g>
+    <g font-size="14.5" fill="#3F4A5A">
+      <text x="110" y="402">names in any spelling</text>
+      <text x="313" y="402">timeline and gaps</text>
+      <text x="516" y="402">verified catalogue only</text>
+      <text x="719" y="402">case diary, charge sheet</text>
+      <text x="144" y="462">co-accused, shared vehicles and phones</text>
+      <text x="415" y="462">people, outlets and villages</text>
+      <text x="686" y="462">village map, emerging areas</text>
+    </g>
+  </g>
+
+  <!-- Core data -->
+  <g fill="#ffffff" stroke="#9DC3E6" stroke-width="1.2">
+    <rect x="14" y="538" width="193" height="52" rx="8"/>
+    <rect x="217" y="538" width="193" height="52" rx="8"/>
+    <rect x="420" y="538" width="193" height="52" rx="8"/>
+    <rect x="623" y="538" width="193" height="52" rx="8"/>
+  </g>
+  <g text-anchor="middle">
+    <g font-size="17" font-weight="700" fill="#1F3864">
+      <text x="110" y="560">Case store</text>
+      <text x="313" y="560">Identity graph</text>
+      <text x="516" y="560">Legal catalogue</text>
+      <text x="719" y="560">Gazetteer</text>
+    </g>
+    <g font-size="14.5" fill="#3F4A5A">
+      <text x="110" y="580">cases, people, seizures</text>
+      <text x="313" y="580">one profile per person</text>
+      <text x="516" y="580">125 verified sections</text>
+      <text x="719" y="580">districts, mandals, villages</text>
+    </g>
+  </g>
+
+  <!-- Pipeline -->
+  <g fill="#ffffff" stroke="#1F3864" stroke-width="1.5">
+    <rect x="14" y="664" width="100" height="60" rx="8"/>
+    <rect x="136" y="664" width="100" height="60" rx="8"/>
+    <rect x="258" y="664" width="100" height="60" rx="8"/>
+    <rect x="380" y="664" width="100" height="60" rx="8"/>
+    <rect x="502" y="664" width="100" height="60" rx="8"/>
+  </g>
+  <g text-anchor="middle">
+    <g font-size="16" font-weight="700" fill="#1F3864">
+      <text x="64" y="689">Ingest</text>
+      <text x="186" y="689">Extract</text>
+      <text x="308" y="689">Validate</text>
+      <text x="430" y="689">Link people</text>
+      <text x="552" y="689">Analyse</text>
+    </g>
+    <g font-size="13.5" fill="#3F4A5A">
+      <text x="64" y="709">originals kept</text>
+      <text x="186" y="709">rules or AI</text>
+      <text x="308" y="709">formats, units</text>
+      <text x="430" y="709">Telugu-aware</text>
+      <text x="552" y="709">graph, risk</text>
+    </g>
+  </g>
+  <g stroke="#1F3864" stroke-width="2" fill="none">
+    <path d="M114 694 H134" marker-end="url(#sm)"/>
+    <path d="M236 694 H256" marker-end="url(#sm)"/>
+    <path d="M358 694 H378" marker-end="url(#sm)"/>
+    <path d="M480 694 H500" marker-end="url(#sm)"/>
+  </g>
+  <rect x="630" y="656" width="186" height="88" rx="10" fill="#DEEAF6" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="642" y="678" font-size="15.5" font-weight="700" fill="#1F3864">AI engine (switchable)</text>
+  <g font-size="13.5" fill="#3F4A5A">
+    <text x="642" y="698">Rules only, offline</text>
+    <text x="642" y="716">Model on dept. server</text>
+    <text x="642" y="734">Approved cloud (optional)</text>
+  </g>
+  <path d="M186 724 V742 H628" stroke="#2E75B6" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/>
+
+  <!-- Sources -->
+  <g fill="#ffffff" stroke="#9DC3E6" stroke-width="1.2">
+    <rect x="14" y="812" width="235" height="52" rx="8"/>
+    <rect x="259" y="812" width="235" height="52" rx="8"/>
+    <rect x="504" y="812" width="235" height="52" rx="8"/>
+    <rect x="749" y="812" width="237" height="52" rx="8"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#1F3864" text-anchor="middle">
+    <text x="131" y="833">FIRs, case diaries,</text><text x="131" y="853">charge sheets</text>
+    <text x="376" y="833">Case register</text><text x="376" y="853">(five years)</text>
+    <text x="621" y="833">Decoy-check</text><text x="621" y="853">results</text>
+    <text x="867" y="833">Licensed outlets</text><text x="867" y="853">register</text>
+  </g>
+
+  <!-- Audit bar -->
+  <rect x="852" y="122" width="148" height="632" rx="12" fill="#DEEAF6" stroke="#1F3864" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="866" y="152" font-size="14" font-weight="700" letter-spacing="1.5" fill="#2E75B6">AUDIT TRAIL</text>
+  <g font-size="16" fill="#1F3864">
+    <text x="866" y="184">Records every</text>
+    <text x="866" y="206">extraction,</text>
+    <text x="866" y="228">suggestion,</text>
+    <text x="866" y="250">summary, draft,</text>
+    <text x="866" y="272">answer and</text>
+    <text x="866" y="294">officer decision</text>
+    <text x="866" y="336">Who, when and</text>
+    <text x="866" y="358">which model</text>
+    <text x="866" y="400">Each entry</text>
+    <text x="866" y="422">fingerprints the</text>
+    <text x="866" y="444">previous one, so</text>
+    <text x="866" y="466">any edit or</text>
+    <text x="866" y="488">deletion is</text>
+    <text x="866" y="510">detected</text>
+  </g>
+  <g stroke="#1F3864" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <path d="M830 170 H852"/><path d="M830 273 H852"/><path d="M830 404 H852"/><path d="M830 554 H852"/><path d="M830 691 H852"/>
+  </g>
+
+  <!-- Flow arrows between bands -->
+  <g stroke="#1F3864" stroke-width="2.2" fill="none">
+    <path d="M400 119 V102" marker-end="url(#ah)"/><path d="M430 99 V116" marker-end="url(#ah)"/>
+    <path d="M415 240 V222" marker-end="url(#ah)"/>
+    <path d="M415 324 V306" marker-end="url(#ah)"/>
+    <path d="M415 502 V484" marker-end="url(#ah)"/>
+    <path d="M415 624 V606" marker-end="url(#ah)"/>
+    <path d="M415 776 V758" marker-end="url(#ah)"/>
+  </g>
+</svg>

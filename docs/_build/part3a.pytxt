@@ -1,0 +1,73 @@
+# ===================== PART 3A: PART 3 IN PLAIN WORDS =====================
+DIA = r"d:/CodingStuff/Offline/HKThone/AI-Enabled Unified FIR (u-FIR)/docs/diagrams"
+
+CONTENT += [
+    ("pagebreak", None),
+    ("h1", "Part 3A — The same techniques, in plain words"),
+    ("plain", "Part 3 gave the techniques their proper names, because a judge may ask for them. This part says the same four things the way you would say them out loud to someone who has never seen the system. Four ideas, four pictures. Full-size copies of each picture are in **docs/diagrams** as PNG, SVG and PDF — drop the SVG into PowerPoint if you want it to stay sharp when you scale it, and the PNG if the SVG gives you any trouble."),
+
+    ("h2", "Idea 1 — How it knows two records are the same man"),
+    ("image", (DIA + "/01_same_person.png", "Diagram 1 — the same person, found across three records")),
+    ("p", "**The problem.** The same man is written down three different ways. Once in Telugu. Once in English with the family name first, the way people here actually say it. Once with just an initial. A computer comparing the strings letter by letter sees three strangers. A clerk reading all three sees one man."),
+    ("p", "**What we do.** Three steps, in this order:"),
+    ("numbered", [
+        "**Put it all in one script.** The Telugu is turned into English letters by a table we wrote by hand for Telugu — not a general translator. \u0915\u0943 Then we soften the sounds that Telugu writers swap freely, so Ramana and Ramanaa and Ramanna all collapse to the same spelling.",
+        "**Stop caring about word order.** We compare the set of name-words, not the sentence. Kolla Venkata Ramana and Ramana Kolla Venkata are the same set. An initial — K. V. — is allowed to stand for a whole word that starts with it.",
+        "**Weigh the evidence instead of counting matches.** Every piece of agreement is worth a different amount. A matching phone number is strong. A matching father's name is strong. A matching village is weak, because a village has thousands of people. We add those weights up into one number: the probability that this is the same man.",
+    ]),
+    ("p", "**Then two lines decide what happens.** Above 0.97 the system merges them on its own. Below 0.60 it does nothing. In between it does not guess — it puts the pair in front of an officer and asks. That middle band is the point: the system is allowed to be unsure, and when it is unsure a human decides."),
+    ("note", "**SAY THIS:** \u201cIt is not fuzzy string matching. It is the same statistical method used for census record linkage, with the evidence weights fitted to your own register — and it is allowed to say \u2018I am not sure, you decide.\u2019\u201d"),
+    ("p", "**And one guard.** If A looks like B, and B looks like C, a naive system would chain all three together and eventually merge half the district into one person. We refuse the merge unless the evidence holds for every pair directly. That one rule is what stops the register from quietly corrupting itself over a year."),
+    ("warn", "**WATCH OUT — \u201cwhat if it merges two different men?\u201d** Answer: it only merges on its own above 0.97, every merge is written into the audit trail with the evidence that justified it, and a merge can be undone. Below that line a person decides, not the machine."),
+
+    ("pagebreak", None),
+    ("h2", "Idea 2 — The model cannot invent a section of law"),
+    ("image", (DIA + "/02_cannot_invent_section.png", "Diagram 2 — a checked list first, station practice second, a model only third")),
+    ("p", "**The fear in the room.** Everyone has now seen a chatbot state a fake case citation with complete confidence. In a charge sheet that is not an embarrassment, it is a collapsed prosecution. So the honest question a judge will ask is: what stops yours from doing that?"),
+    ("p", "**The answer is that it is structurally unable to.** The suggestion is built in three stages, and the model only ever sees the third one:"),
+    ("bullets", [
+        "**A checked list, first.** 130 sections across five Acts — AP Excise Act 1968, AP Prohibition Act 1995, NDPS 1985, BNSS 2023, Cr.P.C. 1973 — each one read off India Code or the AP Gazette, with the link to the official text kept beside it. Where the law was genuinely unclear we wrote the question down rather than guess at it.",
+        "**What this station actually did, second.** For this kind of offence, how often did earlier cases at this station carry each section? At Korukonda, 7-B r/w 8-B appears in 312 of 322 similar cases. 34(a) AP Excise in 4. 7-A r/w 8(e) in 1. That is a count from your own register, not an opinion.",
+        "**Only then, a model.** And all it is permitted to do is re-order those same candidates and explain in plain words why each one fits. It cannot add a section that is not on the list, it cannot change a penalty, and it does not decide. The officer decides, and the officer's choice goes into the audit trail with their name on it.",
+    ]),
+    ("p", "**And it was measured on your own register.** On 837 cases it had never seen, the first suggestion was the section the officer actually used 86.1% of the time, and the section used was somewhere in the first three 98.2% of the time. Every case was judged using only the cases registered before it — never a later one."),
+    ("note", "**SAY THIS:** \u201cThe model is the last step, not the first, and the only thing it is allowed to do is re-order a list the rules already produced. It cannot name a section that is not on the verified list, because the list is the only thing it is given.\u201d"),
+    ("p", "**A bonus nobody expected.** Because the counts are per station, the system also shows where stations disagree. Chintalapudi charges 7-A r/w 8(e) for the same offence most stations charge 7-B r/w 8-B. So a \u201cwrong\u201d suggestion is sometimes a station out of step with the rest of the district — which is worth knowing in itself, and is exactly the sort of thing a register of 5,098 cases can tell you and a human reading them one at a time cannot."),
+
+    ("pagebreak", None),
+    ("h2", "Idea 3 — How it was tested"),
+    ("image", (DIA + "/03_how_it_was_tested.png", "Diagram 3 — the past teaches, the future marks the paper")),
+    ("p", "**The cheat we refused.** The easy way to get an impressive number is to test a model on the same cases it learned from. It then scores beautifully and fails the moment it meets a real case. So we cut the register by date, not at random."),
+    ("p", "The model learns only from January 2025 to June 2026. It is then marked on July to October 2026 — months it has never seen. Nothing it was allowed to learn from is ever scored."),
+    ("p", "**And we never score against zero.** Every number is set against the simplest thing an officer would do anyway, because beating nothing proves nothing. The three results:"),
+    ("table", {
+        "head": ["What it predicts", "Tested on", "Result", "Against the simple rule", "Verdict"],
+        "rows": [
+            ["Which section to charge", "837 unseen cases", "86.1% first-time; 98.2% in the first three", "Far better than always charging the commonest section", "Clearly better"],
+            ["What kind of crime to expect", "795 unseen cases", "54.6% right first time", "36.7% for the simple rule \u2014 almost 18 points", "Clearly better"],
+            ["Which village, next month", "1,300 villages, 4 months", "43.3% of the top tenth had a case \u2014 3.8\u00d7 chance", "Better across the board, but the simple rule ties on the worst 20 villages", "Partly better"],
+        ],
+        "widths": [3.4, 2.6, 4.2, 4.6, 2.2],
+    }),
+    ("p", "**The right answers come out of your own records.** We do not need an answer key written by hand: a later case or a later arrest in the register is the answer. That is why the same test runs unchanged on real data, in your department, next month."),
+    ("note", "**SAY THIS:** \u201cFor the twenty worst villages, \u2018most cases in the last three months\u2019 does just as well as our model. That sentence is on the Evaluation page inside the product \u2014 not buried in an appendix. We publish the one we lose.\u201d"),
+    ("warn", "**WATCH OUT \u2014 this is your strongest slide, so do not rush it.** Most teams in the room will show accuracy numbers with no baseline and no date split. Saying out loud which of your three results is only partly better is what makes the other two believable."),
+
+    ("pagebreak", None),
+    ("h2", "Idea 4 — What sits behind each part"),
+    ("image", (DIA + "/04_what_sits_behind.png", "Diagram 4 — every capability, and the technique underneath it")),
+    ("p", "**Use this one if a judge asks a broad question** \u2014 \u201cso what is actually under the hood?\u201d \u2014 or if you are short of time and want one slide that covers the whole system. Twelve capabilities, and the technique behind each, in one view."),
+    ("p", "The point the picture makes without you having to say it: **no part of this is a black box.** Every answer traces back to a record, an Act, or a count. The risk scores print the three strongest reasons in words. The forecast prints its reasons rather than a score. The section suggestion prints the count it came from. A number on a screen that an officer cannot argue with is a number an officer will not use."),
+    ("p", "And the line along the bottom is the one worth saying slowly: **all of it runs on one laptop, and no AI model has ever been switched on.** Everything measured above was produced by the rules and the statistics. When the department does permit a model, it may only re-order and explain what the rules have already found \u2014 and it can run on your own machines instead of anybody's cloud."),
+    ("note", "**SAY THIS:** \u201cThe AI is optional. The system works with it switched off, and every number we have shown you was produced with it switched off.\u201d"),
+
+    ("h2", "If you remember only four sentences"),
+    ("numbered", [
+        "**On names:** it is statistical record linkage, not fuzzy matching, with weights fitted to your own register \u2014 and it is allowed to say \u2018I am not sure, you decide.\u2019",
+        "**On law:** the model is the last step, not the first, and it cannot name a section that is not on the verified list of 130.",
+        "**On testing:** nothing is scored on months it was allowed to learn from, and nothing is scored against zero \u2014 everything is set against the simplest rule an officer already uses.",
+        "**On trust:** no part of it is a black box, it runs on one laptop, and the AI is optional \u2014 every number here was produced with it switched off.",
+    ]),
+]
+
+# Parts 2-5 and the dashboard walkthrough are appended in later passes.

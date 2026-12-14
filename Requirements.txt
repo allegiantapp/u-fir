@@ -1,0 +1,330 @@
+================================================================================
+u-FIR  -  WHAT WAS ASKED FOR, IN SIMPLE BULLET POINTS
+================================================================================
+Prepared 10 December 2026.
+Full sources: the detailed call notes further down this file (with timestamps),
+              docs/orientation_meeting_transcript.txt,
+              the hackathon web page.
+The part above the line "DETAILED NOTES" is a short read-first summary.
+Where the two sources differ,
+the orientation call of 19 Nov 2026 is the later and more specific one.
+
+
+--------------------------------------------------------------------------------
+1. THE PROBLEM
+--------------------------------------------------------------------------------
+- Client is the Andhra Pradesh Prohibition & Excise Department.
+- It is NOT the Police. Only excise and prohibition crime is in scope:
+  illicit liquor, jaggery wash, toddy, duty-paid liquor, shop and bar
+  licence violations, ganja. No theft, assault or murder.
+- Today its case records (FIRs, case diaries, charge sheets) are free text.
+- Every one of its 208 stations writes them differently.
+- They are in English, Telugu, or a mix of both.
+- So finding a repeat offender or a crime pattern means reading files by hand.
+- The challenge is to turn those records into searchable intelligence.
+
+
+--------------------------------------------------------------------------------
+2. THE TEN ITEMS ON THE HACKATHON WEB PAGE (October 2026)
+--------------------------------------------------------------------------------
+- 1. Turn free-text records into structured, searchable data.
+- 2. Give a quick summary of any case.
+- 3. Suggest the legal sections that apply.
+- 4. Find repeat offenders and criminal networks.
+- 5. Draft case diaries and charge sheets automatically.
+- 6. Show crime hotspots on a map.
+- 7. Provide a question-and-answer assistant that respects each officer's role.
+- 8. Keep a record of every AI output and officer decision (an audit trail).
+- 9. Deliver it through a dashboard or an API.
+- 10. In the pilot, predict risk with more than 90% accuracy.
+
+Note: the 90% target was never mentioned in the orientation call.
+
+
+--------------------------------------------------------------------------------
+3. WHAT THE DEPARTMENT ACTUALLY WANTS FIRST
+   (orientation call, 19 Nov 2026, said by Vivek, Deputy Commissioner)
+--------------------------------------------------------------------------------
+
+A. A portal that generates the FIR
+- A web portal where the SHO enters a case as soon as it is detected.
+- 208 excise stations in the state will use it.
+- The FIR comes out in the department's own prescribed format.
+- The FIR number is generated automatically.
+- No manual typing and no manual signing.
+- Fields to capture: accused name, father's name, address, place of offence,
+  type of offence, section and Act, who registered it, the complainant,
+  the station, the seizures, and the brief facts.
+- The SHO can edit the details before the FIR is finalised.
+
+B. The other documents, from that same single entry
+- Letter of advice to the chemical examiner (the lab).
+- Remand report.
+- A third document heard as "risk card" - name unclear, needs confirming.
+- Case diary.
+- Later: a model charge sheet built from the case history, which the SHO
+  corrects, cross-checks and files in court.
+- Other statutorily required documents - the department will send the list.
+- When "Generate FIR" is clicked, the other documents should come with it.
+
+C. A case database that answers questions
+- One repository of all case data, queryable at any time.
+- Head office and district officers run their review meetings from the portal,
+  instead of ringing field officers for figures.
+- Example question: how many cases at this station, under this section,
+  of this Act. The answer must match the department's own figures.
+- Track what happens after the case is registered:
+    - arrests made later
+    - accused who absconded and were arrested afterwards
+    - confiscation of seized property
+    - auction of that property
+- A dashboard is wanted now. A chatbot over the whole database is a welcome extra.
+- The department will tell us which queries it needs.
+
+D. Crime patterns and prediction  (this is where they want the AI)
+- Village profile: for a village in a mandal, which crimes happen there,
+  and in which part of the year.
+- Forecast for the coming month: where to concentrate the force, and what
+  crime to expect in which area, from past data.
+- The department accepts two years of data cannot predict much. It wants
+  confidence that the system is robust and useful.
+- It sees AI as needed in exactly two places: the charge sheet and the
+  prediction. It called everything else "database management".
+
+
+--------------------------------------------------------------------------------
+4. USERS, SCALE AND TECHNOLOGY
+--------------------------------------------------------------------------------
+- About 300 users: 208 stations plus about 50 district and divisional offices.
+- Several roles. The SHO is the lowest role and does nearly all the data entry.
+- At least 200 visits a day.
+- Data must be reflected minute to minute, not by an end-of-day batch.
+- Web application only. No mobile app needed.
+- Any tech stack. Cloud platforms and open-source models are both allowed.
+- Data security must be "of the highest order" - the records hold
+  personal details of real individuals.
+- Later: integration with the department's other applications.
+  No specific system was named.
+
+
+--------------------------------------------------------------------------------
+5. WHAT THE DEPARTMENT GIVES US  (all received)
+--------------------------------------------------------------------------------
+- Two years of past case data, in Excel, with the accused names changed.
+    - Received: 5,098 rows, 14 stations, East Godavari and Eluru,
+      Jan 2025 to Oct 2026.
+    - Accused are masked as "Test Accused-N". No father's name, age or phone.
+    - No written documents and no later case history.
+- The section of the Act for each type of offence, as a column.
+- The AP Excise Act, the NDPS Act, and five government orders.
+- Blank formats, in two batches:
+    - 4 Dec: FIR form, and the BNSS notice / grounds of arrest /
+      arrest intimation forms.
+    - 10 Dec: typed FIR form, Case Diary Part I, remand report,
+      letter of advice, charge sheet, destruction proposal,
+      vehicle confiscation proposal.
+
+
+--------------------------------------------------------------------------------
+6. NOT NEEDED FOR THE DEMO
+--------------------------------------------------------------------------------
+- Digitising handwritten legacy records. That is a later stage.
+- A mobile app.
+
+
+--------------------------------------------------------------------------------
+7. HOW THEY WILL JUDGE IT
+--------------------------------------------------------------------------------
+- The demo need not be perfect.
+- They will judge whether the system is robust, and whether it can be
+  adapted to their needs.
+- A good demo shows one complete journey: enter the details, see them
+  captured correctly, generate the FIR at a click, edit it, then the
+  case diary and the charge sheet.
+- Details must be captured accurately, with the right links between records.
+- Results will be checked against the data they supplied, because they
+  know what they gave us.
+
+
+--------------------------------------------------------------------------------
+8. STILL TO CONFIRM WITH THE DEPARTMENT
+--------------------------------------------------------------------------------
+- The real name of the "risk card" document at B3.
+  (Likely the "Arrest Card" their remand report lists as an enclosure.)
+- The full list of statutory documents they want.
+- The list of review-meeting queries they need.
+- The missing formats: Arrest Card and Special Report.
+  (We have built both in our own layout, clearly marked as ours.)
+- Whether to cite the old law (Cr.P.C.) or the new (BNSS) in the remand
+  report and charge sheet. Their formats still cite Cr.P.C.
+- How the FIR is to be signed, given they said "no manual signing".
+- Whether cloud AI is permitted on real case data.
+- Their sheet's own total for the numbers column (2,366) does not match
+  the sum of its own rows (2,369.07).
+
+Department contact: Inspector Venu Madhav.
+
+More detail and the full set of questions: docs/briefing_questions.md
+What we built against each item:     docs/requirements_vs_implementation.md
+
+
+################################################################################
+#  DETAILED NOTES (original text: web page invitation and the orientation call)
+################################################################################
+
+The challenge aims to transform existing case records into searchable intelligence, enabling:
+
+Faster case understanding and investigation
+AI-assisted legal support
+Identification of repeat offenders and networks
+Improved decision-making through intelligent case insights
+This is more than a hackathon. It is an opportunity to:
+
+Showcase your solution directly to the Andhra Pradesh Government
+Work on a real government problem statement
+Explore opportunities for pilot implementation and further collaboration with government departments
+Demonstrate the impact and scalability of your AI solution in the public sector
+We believe your organization's expertise could be highly relevant to this challenge and encourage you to review the problem statement and submit your application.
+
+Challenge Details & Application:
+AI-Enabled Unified First Information Report (u-FIR)
+
+We look forward to seeing innovative solutions from startups and technology organizations that can help solve meaningful governance challenges and contribute to Andhra Pradesh's AI-driven transformation journey.
+
+https://ailivinglabs.ap.gov.in/hackathon-arena/ai-enabled-unified-first-information-report-u-fir-a8eb#apply
+
+
+================================================================================
+REQUIREMENTS FROM THE ORIENTATION CALL (19 November 2026)
+================================================================================
+
+Source: recording "u-FIR Hackathon Orientation-20261119_160009-Meeting Recording.mp4"
+in DatSets/. Full transcript: docs/orientation_meeting_transcript.txt (timestamps
+below refer to it). Requirements were stated by Vivek, Deputy Commissioner, Excise.
+The call was run by Swagata and Harsha of the organising team. 16 startups are
+shortlisted.
+
+Where this differs from the website text above, the call is the later and more
+specific statement of what the department wants.
+
+A. FIR generation portal
+------------------------
+A1. A web portal where Station House Officers (SHOs) enter case details as soon
+    as a case is detected. There are 208 excise stations in the state. [06:49]
+A2. The portal generates the FIR in the department's prescribed format, with no
+    manual typing or signing. The FIR number is generated automatically.
+    [07:23, 10:32]
+A3. Fields captured include: accused name, father's name, address, place of
+    offence, type of offence, section and Act, who registered the FIR, the
+    complainant, the station, seizures, and brief facts of the case.
+    [10:38, 35:50]
+A4. The SHO must be able to edit the details before the FIR is finalised, in
+    case something was captured wrongly. [26:44, said by a participant and not
+    contradicted]
+
+B. Other documents generated from the same case entry
+-----------------------------------------------------
+B1. Letter of advice to the chemical examiner (lab). [10:58, 37:42]
+B2. Remand report. [11:03, 37:46]
+B3. A third document heard as "risk card" at 11:03. The name is unclear in the
+    recording and needs confirming.
+B4. Other statutorily required documents. The department will supply the list
+    and the details. [11:37]
+B5. Later: a model charge sheet built from the history of the case, which the
+    SHO corrects, cross-checks and submits in court. [11:13]
+B6. Case diary. Raised by a participant from the website text; the department
+    did not object. [26:47, 34:47]
+B7. When "Generate FIR" is clicked, the accompanying documents should come with
+    it. [37:58]
+
+C. Case database and queries
+----------------------------
+C1. A repository of all case data that answers queries at any time. [07:30, 12:10]
+C2. Head office and district officers will run review meetings from the portal,
+    so they no longer ask field officers for information. [07:41, 14:31]
+C3. Example query: number of cases registered at a given station under a given
+    section of a given Act. The answer must match the department's own figures.
+    [37:15]
+C4. Track what happens after registration: later arrests, accused who are
+    absconding and arrested afterwards, confiscation of seized property and its
+    auction. [11:52]
+C5. A dashboard is wanted now. A chatbot that searches the whole database is
+    welcome as an extra. [13:15]
+C6. The department will tell us which queries it needs. [19:17]
+
+D. Crime patterns and prediction (the AI part)
+----------------------------------------------
+D1. Village profile: for a village in a mandal, the crimes prevalent there and
+    in which part of the year. [08:39]
+D2. Forecast for the coming month: where to concentrate the force, and what
+    crime to expect in which area, based on past data. [08:55, 38:19]
+D3. The department accepts that two years of data is not enough to predict much.
+    It wants confidence that the system will be robust and useful. [39:07]
+D4. The department sees AI as needed in two places: the charge sheet (B5) and
+    the prediction (D1, D2). It described the rest as database management.
+    [19:07, 38:15]
+
+E. Users, access and scale
+--------------------------
+E1. About 300 users: 208 stations plus about 50 district and divisional
+    offices. Some enter data, others review it. [18:05]
+E2. Several roles. The SHO, the lowest role, does nearly all the data entry.
+    [29:08]
+E3. At least 200 visits a day. Data must be reflected minute to minute, not by
+    an end-of-day batch. [16:27, 17:09]
+E4. Web application only. No mobile app is needed. [29:44]
+
+F. Technology and security
+--------------------------
+F1. Any tech stack. The department knows of no restriction, though the Deputy
+    Commissioner said he would check with other vendors. [15:57]
+F2. Cloud platforms and open-source models are both allowed. [25:42]
+F3. Data security is "of the highest order", because the records hold personal
+    details of individuals. [26:02]
+F4. Later: integration with the department's other applications. No systems
+    were named. [09:34]
+
+G. Data the department provides
+-------------------------------
+G1. Two years of past data, in Excel, with names changed. [09:07, 10:06, 25:28]
+G2. A typical row: a person, age, father's name, residence, date of the
+    offence, station, section, and the seizures. [39:58]
+G3. The section of the Act for each type of offence, as a column. [31:33]
+G4. A model FIR copy with details masked. [36:40]
+G5. Status: received. DatSets/Datasets for u-FIR (1).zip holds TESTDATA.xlsx,
+    the AP Excise Act, the NDPS Act and government orders. FIR Format.zip holds
+    the blank FIR and arrest forms.
+
+H. Demo and evaluation
+----------------------
+H1. The demo need not be perfect. The department will judge whether the system
+    is robust and whether it can be adapted to its needs. [19:39]
+H2. A good demo shows one complete user journey: enter or upload the details,
+    capture them correctly, generate the FIR at a click, edit it, then the case
+    diary and the charge sheet. [26:34, 34:36]
+H3. Details must be captured accurately and the right relationships made
+    between records. [27:23]
+H4. Results will be checked against the data the department supplied, because
+    it knows what it gave. [28:26, 36:55]
+H5. Timeline: demo about 10 days to two weeks after the data is shared.
+    "December second week" was mentioned but not confirmed. The organisers will
+    send the schedule. [18:44, 21:30, 35:06]
+H6. The ">90% accuracy" target from the website was not mentioned.
+
+I. Not needed for the demo
+--------------------------
+I1. Digitising handwritten legacy case records. This is for a later stage.
+    [32:54]
+I2. A mobile app. [29:44]
+
+J. Contacts and open points
+---------------------------
+J1. Department contact for data and requirement queries: an inspector, name
+    heard as Venu Madhav, to be added to the participants' group. [22:21, 41:28]
+J2. The organisers were to email the prototype requirements and the schedule.
+    [34:09]
+J3. Whether teams may show work in progress to the department before the demo
+    was left open ("if it is allowed"). [23:42]
+J4. The hackathon falls under a government order heard as "GO 33". [32:01]
+J5. To confirm with the contact: the document name at B3, the full list of
+    statutory documents at B4, and the list of queries at C6.

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Secrets / local config
+.env
+
+# Generated data (reproducible via `ufir` CLI)
+data/synthetic/
+data/cache/
+data/eval/
+data/ufir.db
+data/ufir.db-*
+data/models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+data/*.log
+
+# Department test data and local database backups: never commit
+DatSets/
+data/*.backup*.db
+data/*.db
+data/*.db-*
+data/scans/
+ufir.egg-info/
+
+# Local copies of files from before each change (kept on this computer only)
+_backup/
+
+# Hosted demo: only the locked bundle is committed, never the plain one or its key
+deploy/data.tar.gz
+deploy/DATA_KEY.txt

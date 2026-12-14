@@ -1,0 +1,30 @@
+[
+ {
+  "file": "01 FIR (scanned).jpg",
+  "what": "FIR, typed and scanned"
+ },
+ {
+  "file": "02 Seizure mahazar.pdf",
+  "what": "Seizure mahazar, typed PDF"
+ },
+ {
+  "file": "03 Arrest memo A1.docx",
+  "what": "Arrest memo of A1, Word file"
+ },
+ {
+  "file": "04 Statement LW1 complainant.docx",
+  "what": "Statement of the complainant, Word file"
+ },
+ {
+  "file": "05 Statement LW2 mediator (scanned).jpg",
+  "what": "Statement of the first mediator, scanned"
+ },
+ {
+  "file": "06 Chemical examiner report.pdf",
+  "what": "Chemical examiner's report, typed PDF"
+ },
+ {
+  "file": "07 Property seized.xlsx",
+  "what": "Property sheet, Excel"
+ }
+]

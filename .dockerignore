@@ -1,0 +1,17 @@
+.git
+.env
+DatSets
+_backup
+docs
+Sample case folder
+**/node_modules
+**/.venv
+**/__pycache__
+**/*.egg-info
+frontend/dist
+data
+!data/reference
+deploy/data.tar.gz
+deploy/DATA_KEY.txt
+*.pdf
+*.zip

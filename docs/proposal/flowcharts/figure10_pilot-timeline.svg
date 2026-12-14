@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Calibri, 'Nirmala UI', 'Segoe UI', Arial, sans-serif">
+  <rect width="1000" height="420" fill="#ffffff"/>
+  <!-- chart area: x 320..990 for days 1..60 (11.1667 px per day) -->
+  <!-- grid at ends of day 14, 28, 42, 56 -->
+  <g stroke="#DCE6F2" stroke-width="1.5">
+    <path d="M320 44 V318"/><path d="M476.3 44 V318"/><path d="M632.7 44 V318"/><path d="M789 44 V318"/><path d="M945.3 44 V318"/><path d="M990 44 V318"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#3F4A5A" text-anchor="middle">
+    <text x="300" y="30" text-anchor="end">Day</text>
+    <text x="326" y="30">1</text>
+    <text x="476.3" y="30">14</text>
+    <text x="632.7" y="30">28</text>
+    <text x="789" y="30">42</text>
+    <text x="945.3" y="30">56</text>
+    <text x="984" y="30">60</text>
+  </g>
+  <path d="M320 40 H990" stroke="#9DC3E6" stroke-width="1.5"/>
+
+  <!-- Row labels -->
+  <g>
+    <text x="0" y="76" font-size="19" font-weight="700" fill="#1F3864">Set up</text>
+    <text x="0" y="97" font-size="15.5" fill="#3F4A5A">install, load records, real answer key</text>
+    <text x="0" y="140" font-size="19" font-weight="700" fill="#1F3864">Calibrate</text>
+    <text x="0" y="161" font-size="15.5" fill="#3F4A5A">re-measure accuracy on real records</text>
+    <text x="0" y="204" font-size="19" font-weight="700" fill="#1F3864">Use in daily work</text>
+    <text x="0" y="225" font-size="15.5" fill="#3F4A5A">5–10 officers, weekly feedback</text>
+    <text x="0" y="268" font-size="19" font-weight="700" fill="#1F3864">Report</text>
+    <text x="0" y="289" font-size="15.5" fill="#3F4A5A">results and recommendation</text>
+  </g>
+
+  <!-- Bars -->
+  <rect x="320" y="64" width="156.3" height="36" rx="6" fill="#2E75B6"/>
+  <rect x="476.3" y="128" width="156.4" height="36" rx="6" fill="#2E75B6"/>
+  <rect x="632.7" y="192" width="312.6" height="36" rx="6" fill="#1F3864"/>
+  <rect x="945.3" y="256" width="44.7" height="36" rx="6" fill="#C55A11"/>
+  <g font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="398.2" y="88">Days 1–14</text>
+    <text x="554.5" y="152">Days 15–28</text>
+    <text x="789" y="216">Days 29–56 · weekly reviews</text>
+    <text x="967.6" y="279" font-size="13.5">57–60</text>
+  </g>
+  <!-- weekly review ticks on the Use bar -->
+  <g fill="#ffffff">
+    <circle cx="710.9" cy="224" r="3"/><circle cx="789" cy="224" r="3"/><circle cx="867.2" cy="224" r="3"/><circle cx="943" cy="224" r="3"/>
+  </g>
+
+  <!-- Milestones -->
+  <path d="M0 318 H1000" stroke="#9DC3E6" stroke-width="1.5"/>
+  <text x="0" y="352" font-size="19" font-weight="700" fill="#1F3864">Milestones</text>
+  <g fill="#C55A11">
+    <path d="M476.3 334 l11 11 l-11 11 l-11 -11 z"/>
+    <path d="M632.7 334 l11 11 l-11 11 l-11 -11 z"/>
+    <path d="M979 334 l11 11 l-11 11 l-11 -11 z"/>
+  </g>
+  <g font-size="15.5" fill="#3F4A5A" text-anchor="middle">
+    <text x="476.3" y="380" font-weight="700" fill="#1F3864">Real answer key</text><text x="476.3" y="400">300+ documents checked</text>
+    <text x="632.7" y="380" font-weight="700" fill="#1F3864">Accuracy measured</text><text x="632.7" y="400">on real records</text>
+    <text x="1000" y="380" font-weight="700" fill="#1F3864" text-anchor="end">Final report</text><text x="1000" y="400" text-anchor="end">and recommendation</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+# Render Blueprint for the hosted u-FIR demo. Secrets are entered in Render's dashboard, never here.
+services:
+  - type: web
+    name: u-fir
+    runtime: docker
+    plan: standard        # 2 GB memory; the app needs about 600 MB, more than the free plan's 512 MB
+    healthCheckPath: /
+    envVars:
+      - key: UFIR_DATA_KEY
+        sync: false        # paste from deploy/DATA_KEY.txt on the owner's computer
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: UFIR_JWT_SECRET
+        generateValue: true
+      - key: UFIR_LLM_PROVIDER
+        value: claude
+      - key: UFIR_PAID_API_APPROVED
+        value: "true"
+      - key: UFIR_SPEND_LIMIT_USD
+        value: "5.00"

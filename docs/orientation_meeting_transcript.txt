@@ -1,0 +1,505 @@
+[00:04:48] Good afternoon, everyone. So, sir, can we start with the orientation session now? Most
+[00:04:59] of the teams have joined.
+[00:05:00] Yeah, good afternoon. I am Vivek, Deputy Commissioner, Excise. Am I audible, please?
+[00:05:21] Yes, sir, you are audible.
+[00:05:24] Okay. So, shall we start? How many of them are there?
+[00:05:28] Sir, around 17 people have joined.
+[00:05:35] Okay. So, these are all right.
+[00:05:37] But there are total 16 startups shortlisted for this hackathon.
+[00:05:43] So out of them, I will ask every startup to introduce themselves and say their company
+[00:05:52] name.
+[00:05:54] Is that necessary?
+[00:05:55] Because this is only an orientation session, right?
+[00:05:56] We talent, they understand what are.
+[00:05:57] We can do that at last.
+[00:05:58] Yes, that would be better.
+[00:05:59] So.
+[00:06:00] Sure, sir.
+[00:06:01] they understand what our problem statement is. Yes, that would be better. So, how do we start now?
+[00:06:11] We will start by establishing our problem statement and then they can ask their queries.
+[00:06:17] Is that how it is? Yes, sir. So, hi sir, Harsha here.
+[00:06:24] You can start your orientation, explain a little bit about the problem statement
+[00:06:29] and what is the expectation out of this problem statement and like even the startups are allowed
+[00:06:36] to ask their queries and regarding if there is any data sets available then you can also
+[00:06:42] explain that this is the data sets which you will be sharing with them. Okay, see I will start off.
+[00:06:49] So see what we expect is we want a proper online FIR generation system. We want you to develop a
+[00:06:57] portal kind of thing wherein all the stakeholders. Here in this case it is station house officers of
+[00:07:03] the excess department. We have totally 208 stations across the state of Andhra Pradesh.
+[00:07:09] So all the station house officers, they register, they feed data on a daily basis.
+[00:07:17] They see, they detect the case. So they'll enter the data, case data in the portal. The portal is
+[00:07:23] expected to generate one FIR, the prescribed proforma which will be communicated to you,
+[00:07:30] of course. And we want you to maintain a proper database for subsequent queries. We also want to
+[00:07:41] conduct our meetings through the portal so that we need not ask the field officers for information
+[00:07:48] time and again whatever kind of data in whatever you know format it should be
+[00:07:55] it should be available to us here till here this is only just database management system.
+[00:08:00] I hope you understood. There is some case there will be an accused there will be you know the
+[00:08:07] location of the crime and FIR number anyway is automatically generated. We want a repository
+[00:08:16] of all this database and we want to in future develop it. As I said, we want to conduct
+[00:08:25] our review meetings on this. We don't want to disturb the field offices.
+[00:08:29] I'm sitting here. I want to know what kind of case is generated in a particular station. And
+[00:08:39] given a village profile, given a village in a particular mandal, I want to know its profile
+[00:08:44] also what are the prevalent crimes there you know during a particular period of the year
+[00:08:55] okay and supposing upcoming month is november i want to know where we have to concentrate our
+[00:09:02] force in now as our upcoming month is december in december based on we'll give you past date of
+[00:09:07] five years three years yes we'll give you past date of two years based on it you can develop
+[00:09:17] your system and you using AIU shows where I should concentrate my force where I should
+[00:09:27] you understood right at what part of the year what crime is expected in which area along with
+[00:09:34] the generic database management you know queries post that we'll have some integration with
+[00:09:42] with our other applications also, but the main part is really this, am I clear till
+[00:09:52] now or are there any queries?
+[00:09:56] Thank you sir, the records are in the written format if I am not wrong.
+[00:10:06] Yes sir, we will give you online copies only, we are actually maintaining it in an excel
+[00:10:11] format.
+[00:10:12] Ok.
+[00:10:13] We expect you to and henceforth you must have seen an FIR copy in any station.
+[00:10:21] Throughout India, FIR is more or less in the same format.
+[00:10:25] So, henceforth once this system is implemented, we want FIRs to be generated in that format.
+[00:10:32] We plan on issuing FIRs online itself and there is no manual typing, there is no manual signing.
+[00:10:38] We type in the details of the case, like name of the accused, his father's name, address,
+[00:10:46] other, et cetera, and everything.
+[00:10:48] And seizures, location of the crime, or whatever appears in FIR, that will be fed into the
+[00:10:54] system.
+[00:10:55] And system is expected to print out the FIR.
+[00:10:58] And there are certain other documents also, like letter of advice to the lab and risk
+[00:11:03] card, remand report, et cetera.
+[00:11:04] etc. All of those will be told to you when we give you the data sets. They are all supposed to be
+[00:11:13] generated by the system and we also expect the system to, at a later date,
+[00:11:19] charge sheeting the case also. So given the history of that particular case, the system
+[00:11:26] shall generate a model charge sheet which the SHO finally corrects here and there,
+[00:11:32] cross checks and then submits in the court. During this course of action there are certain other
+[00:11:37] documents also which are statutorily required. All of those, their details will be told to you,
+[00:11:44] their details will be furnished and you are expected to generate those documents.
+[00:11:52] And we have certain other procedures also in the department like confiscation of the seized
+[00:11:56] property and its subsequent auction and there are subsequent arrests in a particular case and
+[00:12:02] If there is an excuse, he is right now absconding, but tomorrow they will arrest him.
+[00:12:06] So, all of these things will have to be properly placed in the database of the system.
+[00:12:10] And different kinds of queries will be at any point of time made to the system,
+[00:12:16] it will have to generate proper results. So, this is the basic idea.
+[00:12:26] Any further queries from the participating startups?
+[00:12:48] Ma'am, can you hear me?
+[00:12:49] Yes, please, I can hear you.
+[00:12:54] So this is Thiru from Quantis Solutions.
+[00:12:58] One quick question I have is,
+[00:13:01] would you like to have this as a conversational AI
+[00:13:05] where you just need to have a dashboard or
+[00:13:09] would you prefer to have a conversation where you can chat and you'll get relevant information?
+[00:13:15] We right now want a dashboard,
+[00:13:20] but the chatbot is also fine, we'll take it.
+[00:13:28] Yeah, so in that way, you can ask specifically
+[00:13:31] and it will search through the entire database
+[00:13:33] and get to the relevant information, right?
+[00:13:36] So-
+[00:13:37] Yes, that will be more comfortable.
+[00:13:38] If you can do it, yes.
+[00:13:41] Okay, okay.
+[00:13:42] Yeah, we have deployed that similar solutions elsewhere.
+[00:13:45] So we can use that, repurpose that
+[00:13:50] that and, and we can use that here, yeah.
+[00:13:59] Yes.
+[00:14:10] Good evening, sir.
+[00:14:11] Yeah, please, good evening.
+[00:14:12] Yeah, so you have mentioned that there should be a common area to discuss about the case
+[00:14:18] with the other police officers or the requirement, particular respect to police stations, right,
+[00:14:24] regarding the case.
+[00:14:25] Oh, I have not mentioned any requirement of common area.
+[00:14:30] The meeting.
+[00:14:31] No, no, no, meeting is a review meeting, meeting is a review meeting.
+[00:14:39] So head office wants to review a particular district or the district hierarchy wants to
+[00:14:44] review a particular station or a particular division.
+[00:14:49] So I was talking about such meetings.
+[00:14:52] Okay.
+[00:14:53] Yeah.
+[00:15:05] So, is there any preferable tech stack is there for you to deploy the solution or okay,
+[00:15:13] I can, do we have free hand to work with any tech stack?
+[00:15:24] Sir, you are on mute.
+[00:15:29] I'm sorry.
+[00:15:30] What was the thing you were asking me?
+[00:15:31] Text what?
+[00:15:34] Text stack.
+[00:15:35] Text stack means what is,
+[00:15:37] do you have any preferable tech stack?
+[00:15:39] Like should we use only Java or something else
+[00:15:45] or any tech stack is fine
+[00:15:48] because generally there can be some guidelines, right?
+[00:15:51] only your current systems can support only this tech stack
+[00:15:54] or other things?
+[00:15:57] If there is anything I'm not aware of it,
+[00:15:59] I'll have to discuss with my other vendors.
+[00:16:02] But I don't think there is any such thing.
+[00:16:03] You can use any technology.
+[00:16:06] I don't think we have that limitation.
+[00:16:10] OK, OK, OK.
+[00:16:12] And one more point is, how frequently
+[00:16:16] you want to update this?
+[00:16:17] Is it a day to day?
+[00:16:19] you are going to drop that latest information
+[00:16:22] in the interface so that we can pick it up from there?
+[00:16:27] You should consider that the tool will be used
+[00:16:31] at least 200 times a day.
+[00:16:33] There are 208 stations.
+[00:16:36] Yeah.
+[00:16:36] So around 200 clicks will always be there,
+[00:16:39] I mean 200 visits,
+[00:16:41] because as soon as a case is detected,
+[00:16:44] it will definitely have to be registered in the portal
+[00:16:48] and they'll access it for so many other purposes,
+[00:16:51] their own generic information thing and everything.
+[00:16:55] Oh, okay, okay.
+[00:16:56] So it is like mostly the dynamic, not necessarily like,
+[00:17:00] so we take the dump from every day, end of the day,
+[00:17:04] and we generate the intelligence and dashboard
+[00:17:07] and chatbot on top of that, right?
+[00:17:09] It has to be dynamic.
+[00:17:11] It should be minute to minute reflection.
+[00:17:13] Yes, yes.
+[00:17:16] And how many systems you have today, sir,
+[00:17:19] how many we need to integrate with what systems do you mean do you mean
+[00:17:26] standalone devices in our stations yeah any system if you if you have any
+[00:17:32] system today visit like where you are logging the current FIR data or all
+[00:17:42] that see generally you are saying how many standalone devices that we use to
+[00:17:48] or to use your portal. Is that right? Yeah, so yeah, our technology.
+[00:17:58] Yeah, I would prefer you use my language so that I also will understand.
+[00:18:05] 208 stations and around 50 odd district or divisional offices. So put together around 300,
+[00:18:15] I believe who will access the system for every other purpose somebody will feed it somebody will
+[00:18:21] review it so it's like that okay got it yeah I think it is clear to me at least the outline and
+[00:18:32] we can work on the you know the solution part and we can come back may know how much time we have to
+[00:18:38] to showcase the solution?
+[00:18:42] Sooner the better.
+[00:18:44] It is supposed to be, it is supposed to be in December 2nd week.
+[00:18:54] December 2nd week.
+[00:18:56] Ok.
+[00:18:57] See, no, who said December 2nd week, I do not know.
+[00:19:03] Sir, you may please inform about this.
+[00:19:07] Initially, it is only a database management system, I believe,
+[00:19:10] because what I told you was we'll give you data,
+[00:19:14] and we'll ask certain queries.
+[00:19:17] So we'll also tell you what kind of database queries
+[00:19:24] that we require, more or less.
+[00:19:27] So the first part is more or less query-based only.
+[00:19:31] I don't think you would need much time to develop it.
+[00:19:34] The other part, where I am talking
+[00:19:36] about generating a charge sheet using AI and all.
+[00:19:39] They might take a little time,
+[00:19:41] but we are not expecting a perfect demo, right?
+[00:19:44] In your demo, what we will see,
+[00:19:48] we will see whether it is robust or not.
+[00:19:51] We will see if we can adapt it to our requirements
+[00:19:53] because I am writable right now.
+[00:19:56] I am also not able to communicate
+[00:19:57] my requirements totally thoroughly to you.
+[00:20:00] So you will develop it with whatever you could understand.
+[00:20:04] When I look at your demo,
+[00:20:05] I will convince myself whether this is workable or not,
+[00:20:09] whether I can generate what I want from your demo or not.
+[00:20:12] So don't think it should be perfect on the first day itself.
+[00:20:16] So please don't take much time.
+[00:20:19] Sure, sure, yeah.
+[00:20:20] So I would then, is there any tentative timeline
+[00:20:24] you want to carry so that I can inform my team
+[00:20:27] to align with the timeline because we need to develop
+[00:20:30] and we need to test it to some extent.
+[00:20:31] And that is depending on the database
+[00:20:35] provide also to us. When can we provide that test data and so once we once we have the test data
+[00:20:42] based on that we yeah. That I'll work out with Ms. Swagat and Mr. Harsha. Okay. I'll talk to them
+[00:20:51] and see what is the minimum timeline that we can go ahead on this either Ms. Swagat or Mr. Harsha
+[00:21:00] can please respond. Sir we would require the data like we would need to share them the data at least
+[00:21:13] two weeks prior to the demonstration. Okay and two weeks is it and can you not do it earlier than
+[00:21:23] two weeks? Sure sir we can share it earlier also. No no we'll see I am talking about two weeks,
+[00:21:30] I am talking about like once we share the data sets with the participants then we can schedule
+[00:21:44] this hackathon by like I mean good 10 days or two weeks. Let us first share the data sets
+[00:21:53] then we can finalize the data. Okay, sir. Anyway, sure.
+[00:22:03] Data sets will tentatively give on Monday. Okay, sir. Okay. So because that is the starting
+[00:22:09] point for us because first we need to understand the data and then so then based on that we
+[00:22:14] would like to you know prepare the data DBMS or RDBMS and then we need to generate the
+[00:22:21] dashboard and the chatbot. I will do one thing then, in this group I will add Mr. Venumadham who is the who is our
+[00:22:28] inspector here, datasets he will share and if there is any any other query regarding to datasets or
+[00:22:35] regarding to the proposed tool that is to be developed, he'll also give certain inputs
+[00:22:42] I'll add him in the group.
+[00:22:44] OK.
+[00:22:45] OK.
+[00:22:46] And then we'll share the data sets.
+[00:22:52] Super.
+[00:22:52] Yeah.
+[00:22:53] Then as soon as we get the database,
+[00:22:55] and then my team can start working on it
+[00:22:57] and start building the systems.
+[00:23:00] And so I would prefer the fail-fast model.
+[00:23:05] So once we are ready with one quick demo,
+[00:23:09] if you can give us one POC, point of contact,
+[00:23:14] we would like to show as we are building right you know so if you are aligning with you know so
+[00:23:19] your thought process or an are we completely deviating right fail fast model I would prefer
+[00:23:25] and you know so as and in that way we don't waste a lot of time right you know so we will build
+[00:23:31] for a couple of days and we will show and you know so if we are in the correct direction then
+[00:23:36] you know we can develop you know keep working on that so if that works for you I would go in that
+[00:23:42] I don't know if it's allowed or not in this thing because this is supposed to be some kind of thing.
+[00:23:48] I'm not sure. If it is allowed, we are happy to engage with you. I don't mind.
+[00:23:52] Okay. Okay. So in that way, it is more efficient, right? You know, so because you build the entire
+[00:23:58] system, then if it is not working, there is no point. I understand your point. But as I said,
+[00:24:05] if it's allowed, we are happy to engage with any of the participants. I don't mind.
+[00:24:09] Okay. Yeah, if you can give us the POC and I can, I can, you know, so as we are building,
+[00:24:16] we can talk to them.
+[00:24:17] Okay.
+[00:24:18] The POC, I'll add him in the group if I'm there. When I add or else I'll ask somebody
+[00:24:23] to add. He'll be in the group by, in an hour or two.
+[00:24:30] Yeah.
+[00:24:31] We have somebody has raised Mr. Basit.
+[00:24:35] Am I audible?
+[00:24:42] Oh, no, you're not audible, actually.
+[00:24:46] Hi, I'm Shokumar from Saraswati Waves. Can we use the open source models and do we need
+[00:24:57] to use like Google or like whatever? Can we use open source models for hosting also?
+[00:25:13] What do you want to use?
+[00:25:16] So even I have a similar question, sir. My name is Sai Tejal. So as we are dealing with
+[00:25:21] a bit sensitive data right now, even in the data set or coming future times. So is there any
+[00:25:28] particular way that we will be building ourselves? We ask time till Monday so that we'll change names
+[00:25:34] at least. Okay. In the data center. That's the reason we wanted time till.
+[00:25:42] So in terms of technology, we are open to use any cloud platforms or even open source models.
+[00:25:50] there is no particular restriction of what they would be. I don't understand the repercussions of it
+[00:25:56] whether you use it use an open source thing or whatever I don't exactly understand what happens
+[00:26:02] if you use open source thing but the bottom line is data shall be secure because we deal with
+[00:26:08] individual persons there are other numbers and all so security is of the highest order
+[00:26:15] you have to take it, that's all.
+[00:26:19] All right.
+[00:26:22] Agatha or Harsha, if you can maybe clear it up
+[00:26:25] on these aspects of the prototype build.
+[00:26:28] I'm guessing that this is a prototype build
+[00:26:30] that we are saying.
+[00:26:32] As Commissioner Garu has mentioned that,
+[00:26:34] you know, it doesn't need to work entirely,
+[00:26:36] at least the flow from the aspect of,
+[00:26:39] if you upload a document which has details,
+[00:26:42] it will capture those details at the click of a button,
+[00:26:44] you can generate an FIR and even edit the details
+[00:26:47] if anything is wrong captured and then have a case diary
+[00:26:50] and then be able to create a charge sheet.
+[00:26:52] Now it doesn't need to be accurate from end to end
+[00:26:55] but at least have one user journey flow in this manner.
+[00:26:58] Probably, two weeks for the prototype demo
+[00:27:04] for sample data that we have in hand.
+[00:27:07] Please confirm Harsha that I mean,
+[00:27:11] obviously on the conditions,
+[00:27:13] I mean, security of highest importance, obviously.
+[00:27:16] And I believe that if security is of highest importance,
+[00:27:19] you can use any of the tech stack
+[00:27:21] to be able to showcase the solution.
+[00:27:23] What they would require is basically for a solution to work
+[00:27:27] that if you are entering details,
+[00:27:29] it is captured accurately
+[00:27:30] and right relationships are being made
+[00:27:32] and not wrong relations are being made.
+[00:27:38] Yeah, I think I would prefer to have the data,
+[00:27:42] which is the real data.
+[00:27:43] You can mask the data, you can jumble the names
+[00:27:47] or you can mask it and you can send it.
+[00:27:50] I can understand if it is a person name and personal data
+[00:27:54] and it has to be DPI IT recognized, right?
+[00:27:57] So you can mask it, right?
+[00:27:59] You can change that and you can flip-flop that
+[00:28:01] and you can send it.
+[00:28:03] But I would prefer to have the real data
+[00:28:06] than some random data from the website
+[00:28:11] because it may or may not work right for your situations.
+[00:28:18] Not necessarily, when we see it, we will know whether it is working or not because we have
+[00:28:24] self-detect expertise.
+[00:28:26] So whatever data that I give you, I know what I gave you.
+[00:28:30] So when you show me the result, I will obviously know if it is working or not.
+[00:28:35] So you are right.
+[00:28:45] Maruti and Navya, you have your hands up.
+[00:28:49] Please start with your question, Maruti.
+[00:28:51] Yes, Vashith, you are audible.
+[00:28:56] Hi, hello sir. So one of my questions was that how many roles are there like who will log in like will the only SHO log in or will there be like superintendent or like commissioner or like what are the type of logins?
+[00:29:08] Yes, there are multiple roles. There are multiple roles. However, only the SHO will feed the data most of the times. 99.99% the SHO is the one, the bottom most role will feed the data.
+[00:29:23] data, restore the data, restore the memory.
+[00:29:28] Got it.
+[00:29:28] So we have the app and the portal.
+[00:29:31] So the portal is on web.
+[00:29:33] It's on a website for you to log in on laptops or PCs.
+[00:29:37] And the app is on Play Store.
+[00:29:39] It is deployed.
+[00:29:40] So who can we contact so that we can give out the app for you?
+[00:29:44] Actually, we don't need an app as such.
+[00:29:48] We don't need an app because this will be done.
+[00:29:51] No, we don't need an app.
+[00:29:52] The web application is more than enough.
+[00:29:56] It's more than enough.
+[00:29:57] No problem.
+[00:29:58] So we have both.
+[00:29:59] So who can we provide this app so that they can test out?
+[00:30:03] I'm telling you, Mr. Venumadov is an inspector.
+[00:30:06] He works with me.
+[00:30:07] I'll add him in that group.
+[00:30:11] He'll be the first.
+[00:30:13] Yes, for any kind of queries, you can be shorted.
+[00:30:17] Thanks, that's all.
+[00:30:21] This is Marky, AI engineering from QBIT.
+[00:30:25] Yes, please tell me.
+[00:30:27] Sir, are you providing legal sections also with the dataset
+[00:30:31] or only dataset you are providing?
+[00:30:36] If you want legal sections, we can provide legal sections.
+[00:30:40] That is what we have taken two or three days' time.
+[00:30:43] So we want to structure that data to you.
+[00:30:45] We don't have it in a structured way.
+[00:30:47] I'll have somebody sit and make a proper dataset
+[00:30:50] in an Excel sheet, and I'll give it to you.
+[00:30:52] So when you make your demo, I'll understand what I gave you.
+[00:30:56] So I'll understand the limitation of your demo also
+[00:30:59] on that day.
+[00:31:01] You cannot work wonders with what limited data
+[00:31:04] that I give you.
+[00:31:05] So that is what I was telling when somebody asked me,
+[00:31:08] when you showcase your demo, when you show me the result,
+[00:31:10] I'll know what is expected of it.
+[00:31:14] Yes, if you want legal sections, I don't know,
+[00:31:16] can we provide them just?
+[00:31:31] Yes.
+[00:31:33] We can give you the particular section of the act
+[00:31:36] pertaining to that nature of offense
+[00:31:37] that corresponding column. Any further queries from the participating startups, please ask.
+[00:31:56] This is a question more of to you like the RTGS team, is this also this hackathon also
+[00:32:01] comes under the Geo33? Yes, Varsit getting to you in a minute. Yes, can you repeat?
+[00:32:23] Yeah, Harsha, is this hackathon also coming under the Go33?
+[00:32:28] Yes, yes.
+[00:32:29] Okay.
+[00:32:30] Okay.
+[00:32:31] Okay.
+[00:32:32] Thank you.
+[00:32:33] That's all.
+[00:32:45] Okay.
+[00:32:46] Thank you.
+[00:32:47] Any further questions?
+[00:32:50] Good evening, sir.
+[00:32:51] I'm Prem from Appleton Innovations of Appleton Innovations.
+[00:32:54] Sir, actually, in the problem statement mentioned in the website, it is written that we have
+[00:33:00] to work with the existing handwritten case records
+[00:33:04] also based on the information you have given now,
+[00:33:09] I think it's not needed.
+[00:33:11] Am I right, sir?
+[00:33:12] No, no.
+[00:33:13] That was given to you so that at a future point of time,
+[00:33:16] we want legacy data also to be digitized.
+[00:33:21] See, it is not relevant to your demo.
+[00:33:24] Whoever is developing it for us at a future date,
+[00:33:27] they can as well do it.
+[00:33:31] OK.
+[00:33:32] For this demo, it's not needed.
+[00:33:33] Am I right, sir?
+[00:33:35] Obviously, yes.
+[00:33:37] OK, sir.
+[00:33:57] We would be closing the session in a couple of minutes.
+[00:34:00] If there are any further questions,
+[00:34:01] you may please ask, sir.
+[00:34:09] Questions are such, Swagata, just to reiterate,
+[00:34:13] you and Harsha, EY team, are going to send us mail
+[00:34:17] on what are the requirements.
+[00:34:19] Data would be provided on Monday in the structured format
+[00:34:22] through Excel files or whatever other formats are there.
+[00:34:26] The prototype, which will take around two weeks to build
+[00:34:29] and you will post the schedule later on
+[00:34:31] is for our showcase on how the flow is looking like
+[00:34:36] in terms of capturing the details accurately,
+[00:34:38] registering an FIR at the click of a button
+[00:34:41] and being able to do other aspects
+[00:34:43] and whatever would be the requirements
+[00:34:45] because in the website, obviously,
+[00:34:47] we talked about case diary and charge sheet also.
+[00:34:51] We can do that, actually.
+[00:34:52] If they are also part of it, please do keep us posted on
+[00:34:56] what are the requirements of the prototype?
+[00:34:59] What would a good prototype have,
+[00:35:01] successful prototype have in the showcase?
+[00:35:05] Sure.
+[00:35:06] You would be informed about the schedules
+[00:35:09] and the data would be shared by next week.
+[00:35:20] Sir, one more question, sir.
+[00:35:22] Actually, while giving the data,
+[00:35:25] the department will give us every,
+[00:35:28] I mean, all the 208 or any number of the police stations
+[00:35:33] you have under, for those police stations,
+[00:35:37] two years of data we are going to get, am I right, sir?
+[00:35:41] See, I'll make it clear for everybody's benefit.
+[00:35:48] Most of you may not have seen an FIR.
+[00:35:50] So an FIR is basically a document which showcases
+[00:35:56] the name of the accused, father's name, address, et cetera,
+[00:36:00] state, place of offense, what kind of offense it is, and under which section of which act
+[00:36:04] it is treated as an offense, who has registered the FIR, who is the complainant, in which
+[00:36:10] police station or excess station that offense has been registered.
+[00:36:13] And also there will be a brief description, sort of a brief facts of the case.
+[00:36:18] So whoever looks at the FIR, he'll understand what the case is about.
+[00:36:22] So this basically is a document which goes to the court.
+[00:36:26] What your proposed tool is expected to do
+[00:36:31] is generate this document based on the information.
+[00:36:34] So you'll basically capture all those fields,
+[00:36:36] put it in the model FHR that we'll supply you with.
+[00:36:40] We'll mask all the details and we'll
+[00:36:42] give you a model FHR copy also.
+[00:36:44] You grab details, you populate this sheet.
+[00:36:47] So this is the basic idea.
+[00:36:49] We'll give you more or less dummy data.
+[00:36:55] and because we know what data we gave you,
+[00:36:58] so we'll know when you give us that result also
+[00:37:01] that this is what is this.
+[00:37:02] See, there is a particular station,
+[00:37:04] some X station is there.
+[00:37:07] During the past two years,
+[00:37:09] let us say around some 50 or 60 cases have been registered
+[00:37:13] under different sections or different dates.
+[00:37:15] So if I run a query,
+[00:37:17] what is the number of cases registered
+[00:37:19] in that particular station under this section of this act?
+[00:37:23] it should be able to give me the proper number,
+[00:37:26] which I'll compare with my data, which I already have,
+[00:37:28] and the same data is given to you also.
+[00:37:31] So, see, this is, till now, it is only generic.
+[00:37:34] Then later on, you know, we want you to develop it.
+[00:37:37] Now we are typing our chart sheets,
+[00:37:40] we are typing our, you know,
+[00:37:42] letter of advice to the chemical examiner,
+[00:37:44] we are typing our remand report.
+[00:37:46] Our lot of documents that are accompanied
+[00:37:49] along with the accused and, you know,
+[00:37:51] posted to the judiciary are manually typed.
+[00:37:54] We want all of them to be made online.
+[00:37:58] Once we feed it, once we click Generate FIR,
+[00:38:00] FIR comes along with it.
+[00:38:02] All these documents are also supposed to come.
+[00:38:04] Whatever data is expected to be in these documents
+[00:38:08] will be provided with you and during real time
+[00:38:11] that will be fed in the system.
+[00:38:14] This is as simple as it.
+[00:38:15] AI, where AI is required is when I develop a charge sheet.
+[00:38:19] And then AI will give me prompts at what time what kind of crime is expected to occur, where
+[00:38:31] this crime is expected to occur. And I'm not asking you to create some matches.
+[00:38:36] Given your two years data, you will give me see this is where during this season this kind of
+[00:38:41] crime is expected in this area. So this is what we expect. Okay.
+[00:38:47] all of a sudden you'll look at based on the previous data we need to build a like a
+[00:38:53] wave the based on the previous crimes or whatever the
+[00:39:00] like happened so we need to predict the cause before you know as well as
+[00:39:07] prediction right away okay two years data is exactly not enough to predict
+[00:39:13] anything yes yes but we should be confident you know that your data if
+[00:39:18] if you are engaged with us.
+[00:39:21] Going further, we should be confident
+[00:39:25] that you will build a robust system and useful system.
+[00:39:29] OK, OK.
+[00:39:33] OK, sir.
+[00:39:35] But while giving the data, if you
+[00:39:37] gave some particular region, like if it's
+[00:39:42] Vizag data or some Vijayawada data around that place's data,
+[00:39:49] It will give us a room to do some analysis, sir, analysis.
+[00:39:54] By that analysis, we can recognize and give you
+[00:39:56] information about that.
+[00:39:58] When we give you data, it will be more or less like this.
+[00:40:01] Some ex-person, aged such and such,
+[00:40:05] his father's name is some white, residence of some area,
+[00:40:11] date of occurrence of crime is some date,
+[00:40:14] registered in some police station,
+[00:40:17] and under such and such section.
+[00:40:21] and these are the seizures in all these are the incriminating material that has been seized from
+[00:40:28] this person. This will be a typical row of the data. I hope all the questions are very clear.
+[00:40:46] Yes, it is very clear. Thank you. Thanks a lot for your time, sir. And I am sure we will
+[00:40:53] come back with very good models and I'm sure we can we can help you on that.
+[00:41:03] I hope so too then that's all right. Hi during the development if we get any
+[00:41:19] if we require any like department like help or like suggestions whom we need to contact?
+[00:41:28] I repeat myself, Mr. Wayne Mado, he is inspector, he works with me. He will be added to the group. He will serve as POC. You can reach out to him for any kind of queries.
+[00:41:39] Thank you.
+[00:41:40] Thank you so much Vivek sir. And thank you startups for participating in this orientation. We may conclude the session now. Thank you.
+[00:41:54] Thanks.
+[00:41:55] Thank you guys. Thank you, sir. Bye. Thanks a lot, sir.

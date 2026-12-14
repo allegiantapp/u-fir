@@ -1,0 +1,3903 @@
+{
+  "source": "OpenStreetMap contributors (ODbL), retrieved 2026-10-21 via Overpass",
+  "districts": [
+    {
+      "district_id": "SKL",
+      "name_en": "Srikakulam",
+      "name_te": "శ్రీకాకుళం",
+      "lat": 18.58422,
+      "lon": 84.11608,
+      "alt_names": [
+        "Srikakulam District",
+        "Chicacole"
+      ],
+      "alt_names_te": [
+        "శ్రీకాకుళం జిల్లా"
+      ],
+      "coord_source": "boundary_area_centroid",
+      "osm_ref": "relation/2022096",
+      "wikidata": "Q15395",
+      "mandals": [
+        {
+          "mandal_id": "SKL-01",
+          "name_en": "Srikakulam",
+          "name_te": "శ్రీకాకుళం",
+          "lat": 18.29493,
+          "lon": 83.89388,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Srikakulam",
+          "osm_ref": "relation/10130265",
+          "hq_osm_ref": "node/245644077",
+          "wikidata": "Q24946368",
+          "villages": [
+            {
+              "village_id": "SKL-01-01",
+              "name_en": "Alikam",
+              "name_te": "అలికం",
+              "lat": 18.37675,
+              "lon": 83.94470,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3999121403",
+              "wikidata": "Q12990755"
+            },
+            {
+              "village_id": "SKL-01-02",
+              "name_en": "Ippili",
+              "name_te": "ఇప్పిలి",
+              "lat": 18.24850,
+              "lon": 83.96164,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3986411581",
+              "wikidata": "Q15690301"
+            },
+            {
+              "village_id": "SKL-01-03",
+              "name_en": "Sanivada",
+              "name_te": "సానివాడ",
+              "lat": 18.30141,
+              "lon": 83.94182,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3988273448",
+              "wikidata": "Q13011204"
+            },
+            {
+              "village_id": "SKL-01-04",
+              "name_en": "Singupuram",
+              "name_te": "సింగుపురం",
+              "lat": 18.35368,
+              "lon": 83.97102,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/1685848472",
+              "wikidata": "Q16339588"
+            },
+            {
+              "village_id": "SKL-01-05",
+              "name_en": "Patrunivalasa",
+              "name_te": "పాత్రునివలస",
+              "lat": 18.32187,
+              "lon": 83.91840,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3999121415",
+              "wikidata": "Q25565136"
+            },
+            {
+              "village_id": "SKL-01-06",
+              "name_en": "Tandemvalasa",
+              "name_te": "తందెంవలస",
+              "lat": 18.35557,
+              "lon": 83.94502,
+              "alt_names": [
+                "Thandemvalasa"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3999121421",
+              "wikidata": "Q15702422"
+            },
+            {
+              "village_id": "SKL-01-07",
+              "name_en": "Silagamsingivalasa",
+              "name_te": "సిలగంసింగివలస",
+              "lat": 18.37276,
+              "lon": 83.92734,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3999121419",
+              "wikidata": "Q13011493"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-02",
+          "name_en": "Amadalavalasa",
+          "name_te": "ఆమదాలవలస",
+          "lat": 18.41114,
+          "lon": 83.89933,
+          "border_state": null,
+          "alt_names": [
+            "Amudalavalasa"
+          ],
+          "alt_names_te": [
+            "ఆముదాలవలస"
+          ],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Amadalavalasa",
+          "osm_ref": "relation/10130268",
+          "hq_osm_ref": "node/807717906",
+          "wikidata": "Q58339380",
+          "villages": [
+            {
+              "village_id": "SKL-02-01",
+              "name_en": "Garimella Kottavalasa",
+              "name_te": "గరిమెళ్ళకొత్తవలస",
+              "lat": 18.45576,
+              "lon": 83.81987,
+              "alt_names": [
+                "Garimellakotha Valasa"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5518148879",
+              "wikidata": "Q15697792"
+            },
+            {
+              "village_id": "SKL-02-02",
+              "name_en": "Totada",
+              "name_te": "తోటాడ",
+              "lat": 18.34446,
+              "lon": 83.87599,
+              "alt_names": [
+                "Thotada"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5488682961",
+              "wikidata": "Q15703791"
+            },
+            {
+              "village_id": "SKL-02-03",
+              "name_en": "Munagavalasa",
+              "name_te": "మునగవలస",
+              "lat": 18.46515,
+              "lon": 83.90908,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5518149228",
+              "wikidata": "Q13006641"
+            },
+            {
+              "village_id": "SKL-02-04",
+              "name_en": "Togaram",
+              "name_te": "తొగరాం",
+              "lat": 18.39650,
+              "lon": 83.84548,
+              "alt_names": [
+                "Thogaragam"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5488682978",
+              "wikidata": "Q12999366"
+            },
+            {
+              "village_id": "SKL-02-05",
+              "name_en": "Bobbilipeta",
+              "name_te": "బొబ్బిలిపేట",
+              "lat": 18.43512,
+              "lon": 83.86574,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5518148888",
+              "wikidata": "Q13004461"
+            },
+            {
+              "village_id": "SKL-02-06",
+              "name_en": "Kanugulavalasa",
+              "name_te": "కనుగులవలస",
+              "lat": 18.38775,
+              "lon": 83.88028,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3999121410",
+              "wikidata": "Q15691742"
+            },
+            {
+              "village_id": "SKL-02-07",
+              "name_en": "Chittivalasa",
+              "name_te": "చిట్టివలస",
+              "lat": 18.44063,
+              "lon": 83.91793,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5505725541",
+              "wikidata": "Q15700387"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-03",
+          "name_en": "Narasannapeta",
+          "name_te": "నరసన్నపేట",
+          "lat": 18.41510,
+          "lon": 84.04470,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Narasannapeta",
+          "osm_ref": "relation/10130266",
+          "hq_osm_ref": "node/245644748",
+          "wikidata": "Q58339190",
+          "villages": [
+            {
+              "village_id": "SKL-03-01",
+              "name_en": "Chodavaram",
+              "name_te": "చొడవరం",
+              "lat": 18.46664,
+              "lon": 83.96637,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5514699321",
+              "wikidata": "Q12997468"
+            },
+            {
+              "village_id": "SKL-03-02",
+              "name_en": "Madapam",
+              "name_te": "మడపాం",
+              "lat": 18.37463,
+              "lon": 83.99415,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/1685848469",
+              "wikidata": "Q13645783"
+            },
+            {
+              "village_id": "SKL-03-03",
+              "name_en": "Urlam",
+              "name_te": "ఉర్లాం",
+              "lat": 18.41963,
+              "lon": 83.99214,
+              "alt_names": [],
+              "alt_names_te": [
+                "ఉర్లాము"
+              ],
+              "place": "village",
+              "osm_ref": "node/3986411588",
+              "wikidata": "Q7900682"
+            },
+            {
+              "village_id": "SKL-03-04",
+              "name_en": "Killam",
+              "name_te": "కిళ్ళాం",
+              "lat": 18.37385,
+              "lon": 84.04524,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5488683167",
+              "wikidata": "Q15692531"
+            },
+            {
+              "village_id": "SKL-03-05",
+              "name_en": "Kambakaya",
+              "name_te": "కంబకాయ",
+              "lat": 18.45220,
+              "lon": 84.02825,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5514699361",
+              "wikidata": "Q15691571"
+            },
+            {
+              "village_id": "SKL-03-06",
+              "name_en": "Komarthi",
+              "name_te": "కోమర్తి",
+              "lat": 18.39368,
+              "lon": 84.01253,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5488682293",
+              "wikidata": "Q6428170"
+            },
+            {
+              "village_id": "SKL-03-07",
+              "name_en": "Ampalam",
+              "name_te": "అంపలాం",
+              "lat": 18.42771,
+              "lon": 84.02006,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5514699339",
+              "wikidata": "Q12989900"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-04",
+          "name_en": "Tekkali",
+          "name_te": "టెక్కలి",
+          "lat": 18.60843,
+          "lon": 84.23109,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Tekkali",
+          "osm_ref": "relation/10130094",
+          "hq_osm_ref": "node/3986411587",
+          "wikidata": "Q3422502",
+          "villages": [
+            {
+              "village_id": "SKL-04-01",
+              "name_en": "Burgam",
+              "name_te": "బూరగం",
+              "lat": 18.60660,
+              "lon": 84.30948,
+              "alt_names": [
+                "Booragam"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322365",
+              "wikidata": "Q16317632"
+            },
+            {
+              "village_id": "SKL-04-02",
+              "name_en": "Lingalavalasa",
+              "name_te": "లింగాలవలస",
+              "lat": 18.60419,
+              "lon": 84.15776,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490672606",
+              "wikidata": "Q16317600"
+            },
+            {
+              "village_id": "SKL-04-03",
+              "name_en": "Narasingapalli",
+              "name_te": "నరసింగపల్లి",
+              "lat": 18.66271,
+              "lon": 84.22537,
+              "alt_names": [
+                "Narasingaspalle"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490710668",
+              "wikidata": "Q13000582"
+            },
+            {
+              "village_id": "SKL-04-04",
+              "name_en": "Chakipalli",
+              "name_te": "చాకిపల్లి",
+              "lat": 18.56666,
+              "lon": 84.20277,
+              "alt_names": [
+                "Chakipalle"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490710588",
+              "wikidata": "Q12996634"
+            },
+            {
+              "village_id": "SKL-04-05",
+              "name_en": "Teli Nilapuram",
+              "name_te": "తెలినీలాపురం",
+              "lat": 18.57368,
+              "lon": 84.26452,
+              "alt_names": [
+                "Telineelapuram"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322207",
+              "wikidata": "Q15703523"
+            },
+            {
+              "village_id": "SKL-04-06",
+              "name_en": "Gudem",
+              "name_te": "గూడెం",
+              "lat": 18.63461,
+              "lon": 84.24424,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322329",
+              "wikidata": "Q12995876"
+            },
+            {
+              "village_id": "SKL-04-07",
+              "name_en": "Tirlangi",
+              "name_te": "తిర్లంగి",
+              "lat": 18.59324,
+              "lon": 84.20734,
+              "alt_names": [
+                "Thirlangi"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322211",
+              "wikidata": "Q15703051"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-05",
+          "name_en": "Kotabommali",
+          "name_te": "కోటబొమ్మాళి",
+          "lat": 18.51915,
+          "lon": 84.16228,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Kotabommali",
+          "osm_ref": "relation/10130151",
+          "hq_osm_ref": "node/245648208",
+          "wikidata": "Q59834155",
+          "villages": [
+            {
+              "village_id": "SKL-05-01",
+              "name_en": "Vandrada",
+              "name_te": "వండ్రాడ",
+              "lat": 18.45018,
+              "lon": 84.08716,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322039",
+              "wikidata": "Q13009047"
+            },
+            {
+              "village_id": "SKL-05-02",
+              "name_en": "Tatiparthi",
+              "name_te": "తాటిపర్తి",
+              "lat": 18.55402,
+              "lon": 84.10033,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490710527",
+              "wikidata": "Q15702675"
+            },
+            {
+              "village_id": "SKL-05-03",
+              "name_en": "Chinnasana",
+              "name_te": "చిన్నసాన",
+              "lat": 18.57733,
+              "lon": 84.16506,
+              "alt_names": [
+                "Chinasana"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490672614",
+              "wikidata": "Q12997080"
+            },
+            {
+              "village_id": "SKL-05-04",
+              "name_en": "Duppalapadu",
+              "name_te": "దుప్పలపాడు",
+              "lat": 18.48812,
+              "lon": 84.11249,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322056",
+              "wikidata": "Q12999882"
+            },
+            {
+              "village_id": "SKL-05-05",
+              "name_en": "Lakhamdiddi",
+              "name_te": "లక్కండిద్ది",
+              "lat": 18.48466,
+              "lon": 84.16939,
+              "alt_names": [
+                "Lakkamdiddi"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322071",
+              "wikidata": "Q13008565"
+            },
+            {
+              "village_id": "SKL-05-06",
+              "name_en": "Nimmada",
+              "name_te": "నిమ్మాడ",
+              "lat": 18.45293,
+              "lon": 84.12353,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5487322089",
+              "wikidata": "Q13001177"
+            },
+            {
+              "village_id": "SKL-05-07",
+              "name_en": "Akkayyavalasa",
+              "name_te": "అక్కయ్యవలస",
+              "lat": 18.51734,
+              "lon": 84.12748,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490710562",
+              "wikidata": "Q15687887"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-06",
+          "name_en": "Ranastalam",
+          "name_te": "రణస్థలం",
+          "lat": 18.19795,
+          "lon": 83.70387,
+          "border_state": null,
+          "alt_names": [
+            "Ranasthalam"
+          ],
+          "alt_names_te": [
+            "రణస్ధలం"
+          ],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Ranasthalam",
+          "osm_ref": "relation/10130262",
+          "hq_osm_ref": "node/3988995599",
+          "wikidata": "Q59834179",
+          "villages": [
+            {
+              "village_id": "SKL-06-01",
+              "name_en": "Mentada",
+              "name_te": "మెంటాడ",
+              "lat": 18.09395,
+              "lon": 83.66951,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3990003790",
+              "wikidata": "Q16343690"
+            },
+            {
+              "village_id": "SKL-06-02",
+              "name_en": "Kocherla",
+              "name_te": "కుచ్చెర్ల",
+              "lat": 18.16013,
+              "lon": 83.78143,
+              "alt_names": [
+                "Kotcherla"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5516033002",
+              "wikidata": "Q15692659"
+            },
+            {
+              "village_id": "SKL-06-03",
+              "name_en": "Sancham",
+              "name_te": "సంచం",
+              "lat": 18.17560,
+              "lon": 83.62582,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5516036721",
+              "wikidata": "Q13010888"
+            },
+            {
+              "village_id": "SKL-06-04",
+              "name_en": "Kotapalem",
+              "name_te": "కోటపాలెం",
+              "lat": 18.13589,
+              "lon": 83.73093,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3990003788",
+              "wikidata": "Q15695049"
+            },
+            {
+              "village_id": "SKL-06-05",
+              "name_en": "Derasan",
+              "name_te": "దెరసం",
+              "lat": 18.14835,
+              "lon": 83.68344,
+              "alt_names": [
+                "Derasam"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5516032988",
+              "wikidata": "Q12999957"
+            },
+            {
+              "village_id": "SKL-06-06",
+              "name_en": "Mahanthipalem",
+              "name_te": "మహంతిపాలెం",
+              "lat": 18.18839,
+              "lon": 83.74320,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3988995595",
+              "wikidata": "Q13005900"
+            },
+            {
+              "village_id": "SKL-06-07",
+              "name_en": "Bantupalli",
+              "name_te": "బంటుపల్లి",
+              "lat": 18.18596,
+              "lon": 83.66054,
+              "alt_names": [
+                "Bantupalle"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5516036723",
+              "wikidata": "Q13003567"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-07",
+          "name_en": "Palasa",
+          "name_te": "పలాస",
+          "lat": 18.77191,
+          "lon": 84.40969,
+          "border_state": "Odisha",
+          "alt_names": [
+            "Palasa - Kasibugga",
+            "Palasa Kasibugga"
+          ],
+          "alt_names_te": [
+            "పలాస కాశిబుగ్గ",
+            "పలాస కాశీబుగ్గ"
+          ],
+          "border_states": [
+            "Odisha"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Palasa - Kasibugga",
+          "osm_ref": "relation/10130098",
+          "hq_osm_ref": "node/3426466010",
+          "wikidata": "Q13001772",
+          "villages": [
+            {
+              "village_id": "SKL-07-01",
+              "name_en": "Gurudasupuram",
+              "name_te": "గురుదాసపురం",
+              "lat": 18.80537,
+              "lon": 84.49078,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11470175306",
+              "wikidata": "Q12995794"
+            },
+            {
+              "village_id": "SKL-07-02",
+              "name_en": "Tekkalipatnam",
+              "name_te": "టెక్కలిపట్నం",
+              "lat": 18.73871,
+              "lon": 84.33198,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096058",
+              "wikidata": "Q15702251"
+            },
+            {
+              "village_id": "SKL-07-03",
+              "name_en": "Rentikota",
+              "name_te": "రెంటికోట",
+              "lat": 18.81261,
+              "lon": 84.36896,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096129",
+              "wikidata": "Q13008290"
+            },
+            {
+              "village_id": "SKL-07-04",
+              "name_en": "Garudabhadra",
+              "name_te": "గరుడభద్ర",
+              "lat": 18.76076,
+              "lon": 84.46628,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485207831",
+              "wikidata": "Q15697825"
+            },
+            {
+              "village_id": "SKL-07-05",
+              "name_en": "Garudakhandi",
+              "name_te": "గరుడఖండి",
+              "lat": 18.73453,
+              "lon": 84.39922,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11430327642",
+              "wikidata": "Q12995391"
+            },
+            {
+              "village_id": "SKL-07-06",
+              "name_en": "Tarlakota",
+              "name_te": "తర్లకోట",
+              "lat": 18.80374,
+              "lon": 84.40431,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485207871",
+              "wikidata": "Q12998490"
+            },
+            {
+              "village_id": "SKL-07-07",
+              "name_en": "Bantukotturu",
+              "name_te": "బంటుకొట్టూరు",
+              "lat": 18.75797,
+              "lon": 84.37590,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485207302",
+              "wikidata": "Q13003563"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-08",
+          "name_en": "Ichchapuram",
+          "name_te": "ఇచ్ఛాపురం",
+          "lat": 19.11270,
+          "lon": 84.68872,
+          "border_state": "Odisha",
+          "alt_names": [
+            "Icchapuram"
+          ],
+          "alt_names_te": [
+            "ఇచ్చాపురం"
+          ],
+          "border_states": [
+            "Odisha"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Ichchapuram",
+          "osm_ref": "relation/10128625",
+          "hq_osm_ref": "node/245669071",
+          "wikidata": "Q11110009",
+          "villages": [
+            {
+              "village_id": "SKL-08-01",
+              "name_en": "Thoturu",
+              "name_te": "తోటూరు",
+              "lat": 19.09744,
+              "lon": 84.63702,
+              "alt_names": [
+                "Birlangi Thoturu"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5408906847",
+              "wikidata": null
+            },
+            {
+              "village_id": "SKL-08-02",
+              "name_en": "Bhurjapadu",
+              "name_te": "బుర్జపాడు",
+              "lat": 19.05738,
+              "lon": 84.72723,
+              "alt_names": [
+                "Burjapadu"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5408906827",
+              "wikidata": "Q16317381"
+            },
+            {
+              "village_id": "SKL-08-03",
+              "name_en": "Muchchindra",
+              "name_te": "ముచింద్ర",
+              "lat": 19.15898,
+              "lon": 84.67728,
+              "alt_names": [
+                "Muchindra"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5408906870",
+              "wikidata": "Q16317508"
+            },
+            {
+              "village_id": "SKL-08-04",
+              "name_en": "Boddavada",
+              "name_te": "బొద్దబడ",
+              "lat": 19.13117,
+              "lon": 84.60415,
+              "alt_names": [
+                "Boddabada"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5408906864",
+              "wikidata": "Q13004422"
+            },
+            {
+              "village_id": "SKL-08-05",
+              "name_en": "Dharmapuram",
+              "name_te": "ధర్మపురం",
+              "lat": 19.06698,
+              "lon": 84.67995,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5408906826",
+              "wikidata": "Q13000301"
+            },
+            {
+              "village_id": "SKL-08-06",
+              "name_en": "Telukunchi",
+              "name_te": "తెలుకుంచి",
+              "lat": 19.11671,
+              "lon": 84.65101,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5408906850",
+              "wikidata": "Q15703525"
+            },
+            {
+              "village_id": "SKL-08-07",
+              "name_en": "Loddaputti",
+              "name_te": "లొడ్డపుట్టి",
+              "lat": 19.08611,
+              "lon": 84.66691,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5408906839",
+              "wikidata": "Q16317899"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-09",
+          "name_en": "Mandasa",
+          "name_te": "మందస",
+          "lat": 18.86897,
+          "lon": 84.46326,
+          "border_state": "Odisha",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Odisha"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Mandasa",
+          "osm_ref": "relation/10130047",
+          "hq_osm_ref": "node/2412822045",
+          "wikidata": "Q3428070",
+          "villages": [
+            {
+              "village_id": "SKL-09-01",
+              "name_en": "Bhetalapuram",
+              "name_te": "బేతాళపురం",
+              "lat": 18.80418,
+              "lon": 84.54599,
+              "alt_names": [
+                "Bethalapuram"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485207846",
+              "wikidata": "Q16318066"
+            },
+            {
+              "village_id": "SKL-09-02",
+              "name_en": "Budarasingi",
+              "name_te": "బూదరసింగి",
+              "lat": 18.93781,
+              "lon": 84.45576,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485164707",
+              "wikidata": "Q4984075"
+            },
+            {
+              "village_id": "SKL-09-03",
+              "name_en": "Singupuram",
+              "name_te": "సింగుపురం",
+              "lat": 18.89490,
+              "lon": 84.39618,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485164675",
+              "wikidata": "Q16339585"
+            },
+            {
+              "village_id": "SKL-09-04",
+              "name_en": "Kottapalli",
+              "name_te": "కొత్తపల్లి",
+              "lat": 18.87934,
+              "lon": 84.52571,
+              "alt_names": [
+                "Kothapalle"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485165235",
+              "wikidata": "Q15693468"
+            },
+            {
+              "village_id": "SKL-09-05",
+              "name_en": "Makarajola",
+              "name_te": "మకరజోల",
+              "lat": 18.82414,
+              "lon": 84.47878,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485207913",
+              "wikidata": "Q13005271"
+            },
+            {
+              "village_id": "SKL-09-06",
+              "name_en": "Hamsarali",
+              "name_te": "హంసరాలి",
+              "lat": 18.85798,
+              "lon": 84.42513,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485207891",
+              "wikidata": "Q25561973"
+            },
+            {
+              "village_id": "SKL-09-07",
+              "name_en": "Loharibanda",
+              "name_te": "లోహారిబండ",
+              "lat": 18.83947,
+              "lon": 84.54286,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5485207936",
+              "wikidata": "Q13008996"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-10",
+          "name_en": "Pathapatnam",
+          "name_te": "పాతపట్నం",
+          "lat": 18.74873,
+          "lon": 84.08887,
+          "border_state": "Odisha",
+          "alt_names": [],
+          "alt_names_te": [
+            "పాతపట్నము"
+          ],
+          "border_states": [
+            "Odisha"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Pathapatnam",
+          "osm_ref": "relation/10130149",
+          "hq_osm_ref": "node/3776172358",
+          "wikidata": "Q59834166",
+          "villages": [
+            {
+              "village_id": "SKL-10-01",
+              "name_en": "Temburu",
+              "name_te": "తెంబూరు",
+              "lat": 18.62928,
+              "lon": 84.12554,
+              "alt_names": [
+                "Themburu"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490710634",
+              "wikidata": "Q7698040"
+            },
+            {
+              "village_id": "SKL-10-02",
+              "name_en": "Soda",
+              "name_te": "సోద",
+              "lat": 18.74491,
+              "lon": 84.00321,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5519494924",
+              "wikidata": "Q16341146"
+            },
+            {
+              "village_id": "SKL-10-03",
+              "name_en": "Gurandi",
+              "name_te": "గురంది",
+              "lat": 18.69514,
+              "lon": 84.06987,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5519495016",
+              "wikidata": "Q12995768"
+            },
+            {
+              "village_id": "SKL-10-04",
+              "name_en": "Konangi",
+              "name_te": "కోనంగి",
+              "lat": 18.67087,
+              "lon": 84.14938,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490672599",
+              "wikidata": "Q15695481"
+            },
+            {
+              "village_id": "SKL-10-05",
+              "name_en": "Pedda Mallipuram",
+              "name_te": "పెద్దమల్లిపురం",
+              "lat": 18.65278,
+              "lon": 84.09102,
+              "alt_names": [
+                "Peddamallipuram"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5490710633",
+              "wikidata": "Q16313774"
+            },
+            {
+              "village_id": "SKL-10-06",
+              "name_en": "Rompivalasa",
+              "name_te": "రొంపివలస",
+              "lat": 18.74201,
+              "lon": 84.04763,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486091465",
+              "wikidata": "Q19672805"
+            },
+            {
+              "village_id": "SKL-10-07",
+              "name_en": "Tiddimi",
+              "name_te": "తిద్దిమి",
+              "lat": 18.73839,
+              "lon": 84.11809,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486091480",
+              "wikidata": "Q12998721"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-11",
+          "name_en": "Kothuru",
+          "name_te": "కొత్తూరు",
+          "lat": 18.77870,
+          "lon": 83.88277,
+          "border_state": "Odisha",
+          "alt_names": [
+            "Kotturu"
+          ],
+          "alt_names_te": [],
+          "border_states": [
+            "Odisha"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Kotturu",
+          "osm_ref": "relation/10130215",
+          "hq_osm_ref": "node/245651562",
+          "wikidata": "Q10972584",
+          "villages": [
+            {
+              "village_id": "SKL-11-01",
+              "name_en": "Kurigam",
+              "name_te": "కురిగం",
+              "lat": 18.81041,
+              "lon": 83.97563,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486091443",
+              "wikidata": "Q15692786"
+            },
+            {
+              "village_id": "SKL-11-02",
+              "name_en": "Labba",
+              "name_te": "లబ్బ",
+              "lat": 18.72639,
+              "lon": 83.88065,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5519494656",
+              "wikidata": "Q16316990"
+            },
+            {
+              "village_id": "SKL-11-03",
+              "name_en": "Balada",
+              "name_te": "బాలాడ",
+              "lat": 18.81615,
+              "lon": 83.92212,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5488479375",
+              "wikidata": "Q13003960"
+            },
+            {
+              "village_id": "SKL-11-04",
+              "name_en": "Anguru",
+              "name_te": "అంగూరు",
+              "lat": 18.75977,
+              "lon": 83.97380,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11294592093",
+              "wikidata": "Q12989820"
+            },
+            {
+              "village_id": "SKL-11-05",
+              "name_en": "Venkatapuram",
+              "name_te": "వెంకటాపురం",
+              "lat": 18.76606,
+              "lon": 83.92624,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11431683976",
+              "wikidata": "Q13009829"
+            },
+            {
+              "village_id": "SKL-11-06",
+              "name_en": "Mathala",
+              "name_te": "మతల",
+              "lat": 18.79490,
+              "lon": 83.94139,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5488479385",
+              "wikidata": "Q16342939"
+            },
+            {
+              "village_id": "SKL-11-07",
+              "name_en": "Sirusuvada",
+              "name_te": "సిరుసువాడ",
+              "lat": 18.79897,
+              "lon": 83.89625,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5519494757",
+              "wikidata": "Q13011473"
+            }
+          ]
+        },
+        {
+          "mandal_id": "SKL-12",
+          "name_en": "Meliaputti",
+          "name_te": "మెళియాపుట్టి",
+          "lat": 18.77185,
+          "lon": 84.17277,
+          "border_state": "Odisha",
+          "alt_names": [
+            "Meliyaputti"
+          ],
+          "alt_names_te": [],
+          "border_states": [
+            "Odisha"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Meliyaputti",
+          "osm_ref": "relation/10130095",
+          "hq_osm_ref": "node/5486096090",
+          "wikidata": "Q59834177",
+          "villages": [
+            {
+              "village_id": "SKL-12-01",
+              "name_en": "Goppili",
+              "name_te": "గొప్పిలి",
+              "lat": 18.82348,
+              "lon": 84.35454,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096128",
+              "wikidata": "Q5584323"
+            },
+            {
+              "village_id": "SKL-12-02",
+              "name_en": "Chipurapalli",
+              "name_te": "చీపురుపల్లి",
+              "lat": 18.73987,
+              "lon": 84.30455,
+              "alt_names": [
+                "Cheepurapalle"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096064",
+              "wikidata": "Q12997219"
+            },
+            {
+              "village_id": "SKL-12-03",
+              "name_en": "Bandapalli",
+              "name_te": "బండపల్లి",
+              "lat": 18.70694,
+              "lon": 84.21405,
+              "alt_names": [
+                "Bandapalle"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096036",
+              "wikidata": "Q16315064"
+            },
+            {
+              "village_id": "SKL-12-04",
+              "name_en": "Surjini",
+              "name_te": "సుర్జిని",
+              "lat": 18.77445,
+              "lon": 84.23336,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096089",
+              "wikidata": "Q16340640"
+            },
+            {
+              "village_id": "SKL-12-05",
+              "name_en": "Godda",
+              "name_te": "గొద్ద",
+              "lat": 18.71029,
+              "lon": 84.16040,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096033",
+              "wikidata": "Q12995994"
+            },
+            {
+              "village_id": "SKL-12-06",
+              "name_en": "Muktapur",
+              "name_te": "ముక్తాపురం",
+              "lat": 18.77374,
+              "lon": 84.34333,
+              "alt_names": [
+                "Muktapuram"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486096111",
+              "wikidata": "Q16317418"
+            },
+            {
+              "village_id": "SKL-12-07",
+              "name_en": "Sundarada",
+              "name_te": "సుందరాడ",
+              "lat": 18.73944,
+              "lon": 84.13420,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5486091479",
+              "wikidata": "Q16340306"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "district_id": "NTR",
+      "name_en": "NTR",
+      "name_te": "ఎన్టీఆర్",
+      "lat": 16.80071,
+      "lon": 80.42899,
+      "alt_names": [
+        "NTR District"
+      ],
+      "alt_names_te": [
+        "ఎన్టీఆర్ జిల్లా"
+      ],
+      "coord_source": "interior_point_nearest_centroid",
+      "osm_ref": "relation/14000341",
+      "wikidata": "Q110876763",
+      "mandals": [
+        {
+          "mandal_id": "NTR-01",
+          "name_en": "Vijayawada Rural",
+          "name_te": "విజయవాడ గ్రామీణ",
+          "lat": 16.58918,
+          "lon": 80.64486,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "admin_area_centroid",
+          "hq_name": null,
+          "osm_ref": "relation/10154338",
+          "hq_osm_ref": null,
+          "wikidata": "Q7929301",
+          "villages": [
+            {
+              "village_id": "NTR-01-01",
+              "name_en": "Gudavalli",
+              "name_te": "గూడవల్లి",
+              "lat": 16.50942,
+              "lon": 80.74983,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5523175461",
+              "wikidata": "Q12424146"
+            },
+            {
+              "village_id": "NTR-01-02",
+              "name_en": "Gollapudi",
+              "name_te": "గొల్లపూడి",
+              "lat": 16.53745,
+              "lon": 80.58490,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11479000004",
+              "wikidata": "Q12996111"
+            },
+            {
+              "village_id": "NTR-01-03",
+              "name_en": "Paidurupadu",
+              "name_te": "పైదురుపాడు",
+              "lat": 16.60032,
+              "lon": 80.57865,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4759485234",
+              "wikidata": "Q12438715"
+            },
+            {
+              "village_id": "NTR-01-04",
+              "name_en": "Nunna",
+              "name_te": "నున్న",
+              "lat": 16.57875,
+              "lon": 80.68381,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4793653626",
+              "wikidata": "Q15262994"
+            },
+            {
+              "village_id": "NTR-01-05",
+              "name_en": "Kotturu",
+              "name_te": "కొత్తూరు",
+              "lat": 16.62047,
+              "lon": 80.62213,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645738552",
+              "wikidata": "Q6434040"
+            },
+            {
+              "village_id": "NTR-01-06",
+              "name_en": "Ambapuram",
+              "name_te": "అంబాపురం",
+              "lat": 16.56509,
+              "lon": 80.62620,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645738549",
+              "wikidata": "Q12413024"
+            },
+            {
+              "village_id": "NTR-01-07",
+              "name_en": "Rayanapadu",
+              "name_te": "రాయనపాడు",
+              "lat": 16.57343,
+              "lon": 80.56869,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/1685808056",
+              "wikidata": "Q12449863"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-02",
+          "name_en": "Ibrahimpatnam",
+          "name_te": "ఇబ్రహీంపట్నం",
+          "lat": 16.59400,
+          "lon": 80.52253,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Ibrahimpatnam",
+          "osm_ref": "relation/10150493",
+          "hq_osm_ref": "node/7133971290",
+          "wikidata": "Q18125838",
+          "villages": [
+            {
+              "village_id": "NTR-02-01",
+              "name_en": "Damuluru",
+              "name_te": "దాములూరు",
+              "lat": 16.60487,
+              "lon": 80.41311,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754865629",
+              "wikidata": "Q5212991"
+            },
+            {
+              "village_id": "NTR-02-02",
+              "name_en": "Mulapadu",
+              "name_te": "మూలపాడు",
+              "lat": 16.61166,
+              "lon": 80.46833,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3521447059",
+              "wikidata": "Q6933747"
+            },
+            {
+              "village_id": "NTR-02-03",
+              "name_en": "Elaprolu",
+              "name_te": "ఎలప్రోలు",
+              "lat": 16.60234,
+              "lon": 80.55866,
+              "alt_names": [],
+              "alt_names_te": [
+                "ఈలప్రోలు"
+              ],
+              "place": "village",
+              "osm_ref": "node/4759481049",
+              "wikidata": "Q5353513"
+            },
+            {
+              "village_id": "NTR-02-04",
+              "name_en": "Guntupalle",
+              "name_te": "గుంటుపల్లి",
+              "lat": 16.56849,
+              "lon": 80.54769,
+              "alt_names": [
+                "Guntupalli"
+              ],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645885358",
+              "wikidata": "Q5619488"
+            },
+            {
+              "village_id": "NTR-02-05",
+              "name_en": "Jupudi",
+              "name_te": "జూపూడి",
+              "lat": 16.60446,
+              "lon": 80.49772,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3521447063",
+              "wikidata": "Q12429129"
+            },
+            {
+              "village_id": "NTR-02-06",
+              "name_en": "Kotikalapudi",
+              "name_te": "కోటికలపూడి",
+              "lat": 16.60572,
+              "lon": 80.44526,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754865626",
+              "wikidata": "Q12421147"
+            },
+            {
+              "village_id": "NTR-02-07",
+              "name_en": "Kethanakonda",
+              "name_te": "కేతనకొండ",
+              "lat": 16.62270,
+              "lon": 80.45261,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3521447058",
+              "wikidata": "Q12420483"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-03",
+          "name_en": "Kanchikacherla",
+          "name_te": "కంచికచర్ల",
+          "lat": 16.68546,
+          "lon": 80.39208,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [
+            "కంచికచెర్ల"
+          ],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Kanchikacherla",
+          "osm_ref": "relation/10150495",
+          "hq_osm_ref": "node/245637475",
+          "wikidata": "Q24946228",
+          "villages": [
+            {
+              "village_id": "NTR-03-01",
+              "name_en": "Vemulapalle",
+              "name_te": "వేములపల్లి",
+              "lat": 16.67014,
+              "lon": 80.30416,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754886921",
+              "wikidata": "Q13010183"
+            },
+            {
+              "village_id": "NTR-03-02",
+              "name_en": "Chevitikallu",
+              "name_te": "చేవిటికల్లు",
+              "lat": 16.61789,
+              "lon": 80.36014,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3430647580",
+              "wikidata": "Q5094356"
+            },
+            {
+              "village_id": "NTR-03-03",
+              "name_en": "Bathinapadu",
+              "name_te": "బతినపాడు",
+              "lat": 16.64721,
+              "lon": 80.38694,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645738556",
+              "wikidata": "Q16315273"
+            },
+            {
+              "village_id": "NTR-03-04",
+              "name_en": "Moguluru",
+              "name_te": "మోగులూరు",
+              "lat": 16.63764,
+              "lon": 80.33534,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3430647583",
+              "wikidata": "Q12939249"
+            },
+            {
+              "village_id": "NTR-03-05",
+              "name_en": "Pendyala",
+              "name_te": "పెండ్యాల",
+              "lat": 16.69755,
+              "lon": 80.31523,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754861029",
+              "wikidata": "Q12438522"
+            },
+            {
+              "village_id": "NTR-03-06",
+              "name_en": "Perakalapadu",
+              "name_te": "పెరకలపాడు",
+              "lat": 16.70637,
+              "lon": 80.37494,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3521447047",
+              "wikidata": "Q13002893"
+            },
+            {
+              "village_id": "NTR-03-07",
+              "name_en": "Paritala",
+              "name_te": "పరిటాల",
+              "lat": 16.65899,
+              "lon": 80.40934,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754865627",
+              "wikidata": "Q7137519"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-04",
+          "name_en": "Chandarlapadu",
+          "name_te": "చందర్లపాడు",
+          "lat": 16.69375,
+          "lon": 80.20146,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Chandarlapadu",
+          "osm_ref": "relation/10150170",
+          "hq_osm_ref": "node/4754841143",
+          "wikidata": "Q16257659",
+          "villages": [
+            {
+              "village_id": "NTR-04-01",
+              "name_en": "Eturu",
+              "name_te": "ఏటూరు",
+              "lat": 16.62978,
+              "lon": 80.29582,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3430647581",
+              "wikidata": "Q5405091"
+            },
+            {
+              "village_id": "NTR-04-02",
+              "name_en": "Punnavalli",
+              "name_te": "పున్నవల్లి",
+              "lat": 16.62933,
+              "lon": 80.21519,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754883223",
+              "wikidata": "Q12438234"
+            },
+            {
+              "village_id": "NTR-04-03",
+              "name_en": "Muppalla",
+              "name_te": "ముప్పాళ్ళ",
+              "lat": 16.73166,
+              "lon": 80.25450,
+              "alt_names": [],
+              "alt_names_te": [
+                "ముప్పాల్ల"
+              ],
+              "place": "village",
+              "osm_ref": "node/4754841146",
+              "wikidata": "Q6937110"
+            },
+            {
+              "village_id": "NTR-04-04",
+              "name_en": "Gudimetla",
+              "name_te": "గుడిమెట్ల",
+              "lat": 16.73422,
+              "lon": 80.15495,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754883228",
+              "wikidata": "Q12995682"
+            },
+            {
+              "village_id": "NTR-04-05",
+              "name_en": "Kasarabada",
+              "name_te": "కసరబడ",
+              "lat": 16.66938,
+              "lon": 80.14543,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754883225",
+              "wikidata": "Q15692180"
+            },
+            {
+              "village_id": "NTR-04-06",
+              "name_en": "Thotaravulapadu",
+              "name_te": "తోటరవులపాడు",
+              "lat": 16.67724,
+              "lon": 80.27914,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754886922",
+              "wikidata": "Q7796907"
+            },
+            {
+              "village_id": "NTR-04-07",
+              "name_en": "Konayapalem",
+              "name_te": "కొనయపాలెం",
+              "lat": 16.74254,
+              "lon": 80.20328,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754861034",
+              "wikidata": "Q12420948"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-05",
+          "name_en": "Nandigama",
+          "name_te": "నందిగామ",
+          "lat": 16.77347,
+          "lon": 80.28553,
+          "border_state": "Telangana",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Nandigama",
+          "osm_ref": "relation/10150171",
+          "hq_osm_ref": "node/245638443",
+          "wikidata": "Q24946064",
+          "villages": [
+            {
+              "village_id": "NTR-05-01",
+              "name_en": "Pedavaram",
+              "name_te": "పెద్దవరం",
+              "lat": 16.76786,
+              "lon": 80.16818,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5630995952",
+              "wikidata": "Q12932653"
+            },
+            {
+              "village_id": "NTR-05-02",
+              "name_en": "Jonnalagadda",
+              "name_te": "జొన్నలగడ్డ",
+              "lat": 16.87490,
+              "lon": 80.33119,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5380109086",
+              "wikidata": "Q12429479"
+            },
+            {
+              "village_id": "NTR-05-03",
+              "name_en": "Kanchela",
+              "name_te": "కంచేల",
+              "lat": 16.70239,
+              "lon": 80.29923,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754841144",
+              "wikidata": "Q12417549"
+            },
+            {
+              "village_id": "NTR-05-04",
+              "name_en": "Rudravaram",
+              "name_te": "రుద్రవరం",
+              "lat": 16.79963,
+              "lon": 80.35085,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754841130",
+              "wikidata": "Q12450361"
+            },
+            {
+              "village_id": "NTR-05-05",
+              "name_en": "Thakkellapadu",
+              "name_te": "తక్కెళ్ళపాడు",
+              "lat": 16.77931,
+              "lon": 80.22799,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5630995955",
+              "wikidata": "Q12431461"
+            },
+            {
+              "village_id": "NTR-05-06",
+              "name_en": "Konduru",
+              "name_te": "కొండూరు",
+              "lat": 16.83147,
+              "lon": 80.31225,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754865321",
+              "wikidata": "Q6429053"
+            },
+            {
+              "village_id": "NTR-05-07",
+              "name_en": "Konathamatmakuru",
+              "name_te": "కొణతమాత్మకూరు",
+              "lat": 16.85143,
+              "lon": 80.36158,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5380109084",
+              "wikidata": "Q12421277"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-06",
+          "name_en": "Jaggayyapeta",
+          "name_te": "జగ్గయ్యపేట",
+          "lat": 16.89301,
+          "lon": 80.09865,
+          "border_state": "Telangana",
+          "alt_names": [
+            "Jaggaiahpeta"
+          ],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Jaggayyapeta",
+          "osm_ref": "relation/10150174",
+          "hq_osm_ref": "node/245638877",
+          "wikidata": "Q2010431",
+          "villages": [
+            {
+              "village_id": "NTR-06-01",
+              "name_en": "Indugapalle",
+              "name_te": "ఇందుగపల్లి",
+              "lat": 16.97354,
+              "lon": 80.18432,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5377980365",
+              "wikidata": "Q12415455"
+            },
+            {
+              "village_id": "NTR-06-02",
+              "name_en": "Bandipalem",
+              "name_te": "బండిపాలెం",
+              "lat": 16.81944,
+              "lon": 80.18747,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258825",
+              "wikidata": "Q12439920"
+            },
+            {
+              "village_id": "NTR-06-03",
+              "name_en": "Takkellapadu",
+              "name_te": "తక్కెళ్ళపాడు",
+              "lat": 16.96007,
+              "lon": 80.05886,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258855",
+              "wikidata": "Q12998406"
+            },
+            {
+              "village_id": "NTR-06-04",
+              "name_en": "Budawada",
+              "name_te": "బూదవాడ",
+              "lat": 16.87610,
+              "lon": 80.03022,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/1679696206",
+              "wikidata": "Q12442362"
+            },
+            {
+              "village_id": "NTR-06-05",
+              "name_en": "Ravirala",
+              "name_te": "రవిరాల",
+              "lat": 16.82681,
+              "lon": 80.10426,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269537",
+              "wikidata": "Q12448885"
+            },
+            {
+              "village_id": "NTR-06-06",
+              "name_en": "Buchavaram",
+              "name_te": "బూచవరం",
+              "lat": 16.97477,
+              "lon": 80.11870,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258839",
+              "wikidata": "Q13004088"
+            },
+            {
+              "village_id": "NTR-06-07",
+              "name_en": "Tirumalagiri",
+              "name_te": "తిరుమల గిరి",
+              "lat": 16.90870,
+              "lon": 80.13726,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5377980363",
+              "wikidata": "Q12432126"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-07",
+          "name_en": "Vatsavai",
+          "name_te": "వత్సవాయి",
+          "lat": 16.98001,
+          "lon": 80.24326,
+          "border_state": "Telangana",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Vatsavai",
+          "osm_ref": "relation/10150173",
+          "hq_osm_ref": "node/782311762",
+          "wikidata": "Q48728367",
+          "villages": [
+            {
+              "village_id": "NTR-07-01",
+              "name_en": "Dechupalem",
+              "name_te": "దేచుపాలెం",
+              "lat": 16.94596,
+              "lon": 80.13006,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258840",
+              "wikidata": "Q5249137"
+            },
+            {
+              "village_id": "NTR-07-02",
+              "name_en": "Talluru",
+              "name_te": "తాళ్ళూరు",
+              "lat": 16.92477,
+              "lon": 80.30967,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5380109089",
+              "wikidata": "Q12431803"
+            },
+            {
+              "village_id": "NTR-07-03",
+              "name_en": "Bhimavaram",
+              "name_te": "భీమవరం",
+              "lat": 16.90136,
+              "lon": 80.17825,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269526",
+              "wikidata": "Q12444176"
+            },
+            {
+              "village_id": "NTR-07-04",
+              "name_en": "Polampalle",
+              "name_te": "పోలంపల్లి",
+              "lat": 17.00633,
+              "lon": 80.18610,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258834",
+              "wikidata": "Q12438777"
+            },
+            {
+              "village_id": "NTR-07-05",
+              "name_en": "Kanneveedu",
+              "name_te": "కన్నెవీడు",
+              "lat": 16.96060,
+              "lon": 80.19149,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/781950880",
+              "wikidata": "Q6364038"
+            },
+            {
+              "village_id": "NTR-07-06",
+              "name_en": "Vemulanarva",
+              "name_te": "వెములనర్వ",
+              "lat": 16.99211,
+              "lon": 80.28216,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645738558",
+              "wikidata": "Q12453326"
+            },
+            {
+              "village_id": "NTR-07-07",
+              "name_en": "Kambampadu",
+              "name_te": "కంభంపాడు",
+              "lat": 16.94446,
+              "lon": 80.27462,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258828",
+              "wikidata": "Q12417591"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-08",
+          "name_en": "Penuganchiprolu",
+          "name_te": "పెనుగంచిప్రోలు",
+          "lat": 16.90342,
+          "lon": 80.24672,
+          "border_state": "Telangana",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Penuganchiprolu",
+          "osm_ref": "relation/10150172",
+          "hq_osm_ref": "node/245638919",
+          "wikidata": "Q48728365",
+          "villages": [
+            {
+              "village_id": "NTR-08-01",
+              "name_en": "Sanagapadu",
+              "name_te": "శనగపాడు",
+              "lat": 16.81807,
+              "lon": 80.28806,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645738564",
+              "wikidata": "Q12453765"
+            },
+            {
+              "village_id": "NTR-08-02",
+              "name_en": "Konakanchi",
+              "name_te": "కొనకంచి",
+              "lat": 16.82664,
+              "lon": 80.19910,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258823",
+              "wikidata": "Q12420946"
+            },
+            {
+              "village_id": "NTR-08-03",
+              "name_en": "Gummadidurru",
+              "name_te": "గుమ్మడిదుర్రు",
+              "lat": 16.86773,
+              "lon": 80.29554,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754861023",
+              "wikidata": "Q12423920"
+            },
+            {
+              "village_id": "NTR-08-04",
+              "name_en": "Mundlapadu",
+              "name_te": "ముండ్లపాడు",
+              "lat": 16.85550,
+              "lon": 80.23428,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269521",
+              "wikidata": "Q12446947"
+            },
+            {
+              "village_id": "NTR-08-05",
+              "name_en": "Thotacherla",
+              "name_te": "తోటచెర్ల",
+              "lat": 16.81503,
+              "lon": 80.25100,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754841153",
+              "wikidata": "Q12432631"
+            },
+            {
+              "village_id": "NTR-08-06",
+              "name_en": "Venkatapuram",
+              "name_te": "వెంకటపురం",
+              "lat": 16.84121,
+              "lon": 80.26731,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754841155",
+              "wikidata": "Q12453305"
+            },
+            {
+              "village_id": "NTR-08-07",
+              "name_en": "Subbayagudem",
+              "name_te": "సుబ్బాయిగూడెం",
+              "lat": 16.87211,
+              "lon": 80.26462,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754841156",
+              "wikidata": "Q13011649"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-09",
+          "name_en": "Tiruvuru",
+          "name_te": "తిరువూరు",
+          "lat": 17.11330,
+          "lon": 80.61074,
+          "border_state": "Telangana",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Tiruvuru",
+          "osm_ref": "relation/10150514",
+          "hq_osm_ref": "node/4750883521",
+          "wikidata": "Q48988742",
+          "villages": [
+            {
+              "village_id": "NTR-09-01",
+              "name_en": "Erramadu",
+              "name_te": "ఎర్రమాడు",
+              "lat": 17.07210,
+              "lon": 80.51045,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269545",
+              "wikidata": "Q5395478"
+            },
+            {
+              "village_id": "NTR-09-02",
+              "name_en": "Mallela",
+              "name_te": "మల్లేల",
+              "lat": 17.05988,
+              "lon": 80.68578,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883524",
+              "wikidata": "Q12445727"
+            },
+            {
+              "village_id": "NTR-09-03",
+              "name_en": "Ganugapadu",
+              "name_te": "గానుగపాడు",
+              "lat": 17.02573,
+              "lon": 80.57511,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258878",
+              "wikidata": "Q12423545"
+            },
+            {
+              "village_id": "NTR-09-04",
+              "name_en": "Ramannapalem",
+              "name_te": "రామన్నపాలెం",
+              "lat": 17.04525,
+              "lon": 80.63153,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645737404",
+              "wikidata": "Q12940685"
+            },
+            {
+              "village_id": "NTR-09-05",
+              "name_en": "Vamakuntla",
+              "name_te": "వామకుంట్ల",
+              "lat": 17.09038,
+              "lon": 80.56127,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751273121",
+              "wikidata": "Q12452405"
+            },
+            {
+              "village_id": "NTR-09-06",
+              "name_en": "Chittela",
+              "name_te": "చిట్టేల",
+              "lat": 17.07522,
+              "lon": 80.60375,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269543",
+              "wikidata": "Q12996839"
+            },
+            {
+              "village_id": "NTR-09-07",
+              "name_en": "Akkapalem",
+              "name_te": "అక్కపాలెం",
+              "lat": 17.13210,
+              "lon": 80.58150,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11494569375",
+              "wikidata": "Q4701322"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-10",
+          "name_en": "Gampalagudem",
+          "name_te": "గంపలగూడెం",
+          "lat": 16.99550,
+          "lon": 80.52112,
+          "border_state": "Telangana",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Gampalagudem",
+          "osm_ref": "relation/10150513",
+          "hq_osm_ref": "node/11669070443",
+          "wikidata": "Q24908284",
+          "villages": [
+            {
+              "village_id": "NTR-10-01",
+              "name_en": "Nemali",
+              "name_te": "నెమలి",
+              "lat": 17.06653,
+              "lon": 80.39672,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/2153262397",
+              "wikidata": "Q12436022"
+            },
+            {
+              "village_id": "NTR-10-02",
+              "name_en": "Rajavaram",
+              "name_te": "రాజవరం",
+              "lat": 16.96603,
+              "lon": 80.41881,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751272922",
+              "wikidata": "Q12940482"
+            },
+            {
+              "village_id": "NTR-10-03",
+              "name_en": "Narikampadu",
+              "name_te": "నారికంపాడు",
+              "lat": 16.92760,
+              "lon": 80.59387,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11428940409",
+              "wikidata": "Q12435604"
+            },
+            {
+              "village_id": "NTR-10-04",
+              "name_en": "Gullapudi",
+              "name_te": "గుల్లపూడి",
+              "lat": 17.05203,
+              "lon": 80.50542,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/2154553142",
+              "wikidata": "Q15699292"
+            },
+            {
+              "village_id": "NTR-10-05",
+              "name_en": "Utukuru",
+              "name_te": "ఊటుకూరు",
+              "lat": 17.01866,
+              "lon": 80.43357,
+              "alt_names": [],
+              "alt_names_te": [
+                "ఉతుకూరు"
+              ],
+              "place": "village",
+              "osm_ref": "node/1835407179",
+              "wikidata": "Q12991946"
+            },
+            {
+              "village_id": "NTR-10-06",
+              "name_en": "Chennavaram",
+              "name_te": "చెన్నవరం",
+              "lat": 16.97633,
+              "lon": 80.48095,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258870",
+              "wikidata": "Q12426829"
+            },
+            {
+              "village_id": "NTR-10-07",
+              "name_en": "Kanumuru",
+              "name_te": "కనుమూరు",
+              "lat": 16.99998,
+              "lon": 80.56226,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269929",
+              "wikidata": "Q12417982"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-11",
+          "name_en": "Vissannapeta",
+          "name_te": "విస్సన్నపేట",
+          "lat": 16.94189,
+          "lon": 80.78378,
+          "border_state": "Telangana",
+          "alt_names": [
+            "Vissannapet"
+          ],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Vissannapeta",
+          "osm_ref": "relation/10154342",
+          "hq_osm_ref": "node/245639040",
+          "wikidata": "Q48728380",
+          "villages": [
+            {
+              "village_id": "NTR-11-01",
+              "name_en": "Vemireddipalle",
+              "name_te": "వేమిరెడ్డిపల్లి",
+              "lat": 17.05625,
+              "lon": 80.74143,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751258861",
+              "wikidata": "Q12453444"
+            },
+            {
+              "village_id": "NTR-11-02",
+              "name_en": "Tella Devarapalle",
+              "name_te": "తెల్ల దేవరపల్లి",
+              "lat": 16.97764,
+              "lon": 80.72782,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645737393",
+              "wikidata": "Q12432442"
+            },
+            {
+              "village_id": "NTR-11-03",
+              "name_en": "Kondaparva",
+              "name_te": "కొండపర్వ",
+              "lat": 16.90787,
+              "lon": 80.83002,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4754865326",
+              "wikidata": "Q12420901"
+            },
+            {
+              "village_id": "NTR-11-04",
+              "name_en": "Narasapuram",
+              "name_te": "నరసాపురం",
+              "lat": 16.98426,
+              "lon": 80.80932,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883348",
+              "wikidata": "Q12435103"
+            },
+            {
+              "village_id": "NTR-11-05",
+              "name_en": "Putrela",
+              "name_te": "పుట్రేల",
+              "lat": 17.02449,
+              "lon": 80.71742,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883340",
+              "wikidata": "Q12438166"
+            },
+            {
+              "village_id": "NTR-11-06",
+              "name_en": "Chandrupatla",
+              "name_te": "చండ్రుపట్ల",
+              "lat": 16.96850,
+              "lon": 80.75744,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883337",
+              "wikidata": "Q12425555"
+            },
+            {
+              "village_id": "NTR-11-07",
+              "name_en": "Tata Kuntla",
+              "name_te": "తాటకుంట్ల",
+              "lat": 16.95856,
+              "lon": 80.79903,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883529",
+              "wikidata": "Q12431875"
+            }
+          ]
+        },
+        {
+          "mandal_id": "NTR-12",
+          "name_en": "Mylavaram",
+          "name_te": "మైలవరం",
+          "lat": 16.76120,
+          "lon": 80.64182,
+          "border_state": "Telangana",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Telangana"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Mylavaram",
+          "osm_ref": "relation/10150517",
+          "hq_osm_ref": "node/4271295296",
+          "wikidata": "Q48728364",
+          "villages": [
+            {
+              "village_id": "NTR-12-01",
+              "name_en": "Morusumilli",
+              "name_te": "మొరుసుమిల్లి",
+              "lat": 16.85371,
+              "lon": 80.57646,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269922",
+              "wikidata": "Q12447814"
+            },
+            {
+              "village_id": "NTR-12-02",
+              "name_en": "T.Gannavaram",
+              "name_te": "టి.గన్నవరం",
+              "lat": 16.75374,
+              "lon": 80.72751,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4759481577",
+              "wikidata": "Q12430011"
+            },
+            {
+              "village_id": "NTR-12-03",
+              "name_en": "Tholukodu",
+              "name_te": "తోలుకోడు",
+              "lat": 16.80771,
+              "lon": 80.67663,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883322",
+              "wikidata": "Q12432623"
+            },
+            {
+              "village_id": "NTR-12-04",
+              "name_en": "Chilukurivarigudem",
+              "name_te": "చిలుకూరివారిగూడెం",
+              "lat": 16.83671,
+              "lon": 80.62617,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5645738534",
+              "wikidata": "Q16890234"
+            },
+            {
+              "village_id": "NTR-12-05",
+              "name_en": "Ganapavaram",
+              "name_te": "గణపవరం",
+              "lat": 16.73779,
+              "lon": 80.69034,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883921",
+              "wikidata": "Q12423252"
+            },
+            {
+              "village_id": "NTR-12-06",
+              "name_en": "Chandragudem",
+              "name_te": "చంద్రగూడెం",
+              "lat": 16.79683,
+              "lon": 80.63011,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4751269538",
+              "wikidata": "Q5071335"
+            },
+            {
+              "village_id": "NTR-12-07",
+              "name_en": "Keerthirayanigudem",
+              "name_te": "కీర్తిరాయనిగూడెం",
+              "lat": 16.77172,
+              "lon": 80.69002,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/4750883353",
+              "wikidata": "Q12419764"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "district_id": "CTR",
+      "name_en": "Chittoor",
+      "name_te": "చిత్తూరు",
+      "lat": 13.18010,
+      "lon": 78.92792,
+      "alt_names": [
+        "Chittoor District",
+        "Chitturu"
+      ],
+      "alt_names_te": [
+        "చిత్తూరు జిల్లా"
+      ],
+      "coord_source": "boundary_area_centroid",
+      "osm_ref": "relation/2022304",
+      "wikidata": "Q15213",
+      "mandals": [
+        {
+          "mandal_id": "CTR-01",
+          "name_en": "Chittoor",
+          "name_te": "చిత్తూరు",
+          "lat": 13.21612,
+          "lon": 79.09728,
+          "border_state": "Tamil Nadu",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Chittoor",
+          "osm_ref": "relation/10240208",
+          "hq_osm_ref": "node/245619134",
+          "wikidata": "Q11103437",
+          "villages": [
+            {
+              "village_id": "CTR-01-01",
+              "name_en": "Kurchivedu",
+              "name_te": "కుర్చివీడు",
+              "lat": 13.15356,
+              "lon": 79.20910,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5527751921",
+              "wikidata": "Q12993747"
+            },
+            {
+              "village_id": "CTR-01-02",
+              "name_en": "Peddisettipalle",
+              "name_te": "పెద్దిసెట్టిపల్లె",
+              "lat": 13.09589,
+              "lon": 79.07711,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484514",
+              "wikidata": "Q13002843"
+            },
+            {
+              "village_id": "CTR-01-03",
+              "name_en": "Guvvakallu",
+              "name_te": "గువ్వకల్లు",
+              "lat": 13.17111,
+              "lon": 79.14571,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/7896786820",
+              "wikidata": "Q12995842"
+            },
+            {
+              "village_id": "CTR-01-04",
+              "name_en": "Mapakshi",
+              "name_te": "మాపాక్షి",
+              "lat": 13.14256,
+              "lon": 79.09190,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484531",
+              "wikidata": "Q15814096"
+            },
+            {
+              "village_id": "CTR-01-05",
+              "name_en": "Anagallu",
+              "name_te": "అనగల్లు",
+              "lat": 13.18691,
+              "lon": 79.19850,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484027",
+              "wikidata": "Q12990269"
+            },
+            {
+              "village_id": "CTR-01-06",
+              "name_en": "Thalambedu",
+              "name_te": "తాళంబేడు",
+              "lat": 13.16203,
+              "lon": 79.16954,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484061",
+              "wikidata": "Q15702790"
+            },
+            {
+              "village_id": "CTR-01-07",
+              "name_en": "Diguvamasapalle",
+              "name_te": "దిగువమాసపల్లె",
+              "lat": 13.18486,
+              "lon": 79.16191,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484050",
+              "wikidata": "Q5276379"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-02",
+          "name_en": "Gudipala",
+          "name_te": "గుడిపాల",
+          "lat": 13.08776,
+          "lon": 79.11442,
+          "border_state": "Tamil Nadu",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Gudipala",
+          "osm_ref": "relation/10240207",
+          "hq_osm_ref": "node/5885484519",
+          "wikidata": "Q60366754",
+          "villages": [
+            {
+              "village_id": "CTR-02-01",
+              "name_en": "Naragallu",
+              "name_te": "నరగల్లు",
+              "lat": 13.13797,
+              "lon": 79.21313,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5527751919",
+              "wikidata": "Q13000547"
+            },
+            {
+              "village_id": "CTR-02-02",
+              "name_en": "Mandi Krishnapuram",
+              "name_te": "మంది కృష్ణాపురం",
+              "lat": 13.03260,
+              "lon": 79.18437,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5527751886",
+              "wikidata": "Q13005251"
+            },
+            {
+              "village_id": "CTR-02-03",
+              "name_en": "Mogaralapalle",
+              "name_te": "మొగరాలపల్లె",
+              "lat": 13.13626,
+              "lon": 79.15197,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484489",
+              "wikidata": "Q16343859"
+            },
+            {
+              "village_id": "CTR-02-04",
+              "name_en": "Venkata Lakshmamba Puram",
+              "name_te": "వెంకట లక్ష్మాంబపురం",
+              "lat": 13.09233,
+              "lon": 79.18429,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11655054536",
+              "wikidata": "Q16346515"
+            },
+            {
+              "village_id": "CTR-02-05",
+              "name_en": "Chittapara",
+              "name_te": "చిత్తపార",
+              "lat": 13.04192,
+              "lon": 79.09164,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5527751844",
+              "wikidata": "Q15700415"
+            },
+            {
+              "village_id": "CTR-02-06",
+              "name_en": "Thimmaiahpalle",
+              "name_te": "తిమ్మయ్యపల్లె",
+              "lat": 13.06125,
+              "lon": 79.16721,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5527751889",
+              "wikidata": "Q15702878"
+            },
+            {
+              "village_id": "CTR-02-07",
+              "name_en": "Pasumanda",
+              "name_te": "పసుమంద",
+              "lat": 13.09569,
+              "lon": 79.15152,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484487",
+              "wikidata": "Q13001864"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-03",
+          "name_en": "Puthalapattu",
+          "name_te": "పూతలపట్టు",
+          "lat": 13.34752,
+          "lon": 79.09440,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Puthalapattu",
+          "osm_ref": "relation/10240206",
+          "hq_osm_ref": "node/243711632",
+          "wikidata": "Q60366772",
+          "villages": [
+            {
+              "village_id": "CTR-03-01",
+              "name_en": "Erracheruvupalle",
+              "name_te": "ఎర్రచెరువుపల్లె",
+              "lat": 13.40643,
+              "lon": 79.03697,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11015126594",
+              "wikidata": "Q15691016"
+            },
+            {
+              "village_id": "CTR-03-02",
+              "name_en": "Chitipiralla",
+              "name_te": "చిదిపిరాళ్ల",
+              "lat": 13.41525,
+              "lon": 79.12879,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11471986432",
+              "wikidata": "Q12996885"
+            },
+            {
+              "village_id": "CTR-03-03",
+              "name_en": "Vavilthota",
+              "name_te": "వావిలతోట",
+              "lat": 13.28533,
+              "lon": 79.09471,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5532157255",
+              "wikidata": "Q13009441"
+            },
+            {
+              "village_id": "CTR-03-04",
+              "name_en": "Polavaram",
+              "name_te": "పోలవరం",
+              "lat": 13.37067,
+              "lon": 79.13760,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5651180342",
+              "wikidata": "Q13003269"
+            },
+            {
+              "village_id": "CTR-03-05",
+              "name_en": "Vepanapalle",
+              "name_te": "వేపనపల్లె",
+              "lat": 13.38403,
+              "lon": 79.08285,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5134692961",
+              "wikidata": "Q13010154"
+            },
+            {
+              "village_id": "CTR-03-06",
+              "name_en": "Palakuru",
+              "name_te": "పాలకూరు",
+              "lat": 13.32832,
+              "lon": 79.06832,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5134499525",
+              "wikidata": "Q16338712"
+            },
+            {
+              "village_id": "CTR-03-07",
+              "name_en": "Potukanuma",
+              "name_te": "పోతుకనుమ",
+              "lat": 13.40415,
+              "lon": 79.07316,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11471986252",
+              "wikidata": "Q13003210"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-04",
+          "name_en": "Bangarupalem",
+          "name_te": "బంగారుపాళ్యం",
+          "lat": 13.19603,
+          "lon": 78.91265,
+          "border_state": "Tamil Nadu",
+          "alt_names": [],
+          "alt_names_te": [
+            "బంగారుపాలెం"
+          ],
+          "border_states": [
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Bangarupalem",
+          "osm_ref": "relation/10240212",
+          "hq_osm_ref": "node/6952912554",
+          "wikidata": "Q60366780",
+          "villages": [
+            {
+              "village_id": "CTR-04-01",
+              "name_en": "Mahasamudram",
+              "name_te": "మహాసముద్రం",
+              "lat": 13.18650,
+              "lon": 79.00730,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5885484557",
+              "wikidata": "Q16315241"
+            },
+            {
+              "village_id": "CTR-04-02",
+              "name_en": "Keeramanda",
+              "name_te": "కీరమండ",
+              "lat": 13.12538,
+              "lon": 78.86333,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490801",
+              "wikidata": "Q15692565"
+            },
+            {
+              "village_id": "CTR-04-03",
+              "name_en": "Sadakuppam",
+              "name_te": "సదాకుప్పం",
+              "lat": 13.26525,
+              "lon": 78.93537,
+              "alt_names": [],
+              "alt_names_te": [
+                "సదకుప్పం"
+              ],
+              "place": "village",
+              "osm_ref": "node/5897206840",
+              "wikidata": "Q13010999"
+            },
+            {
+              "village_id": "CTR-04-04",
+              "name_en": "Mogili",
+              "name_te": "మొగిలి",
+              "lat": 13.18515,
+              "lon": 78.83696,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490682",
+              "wikidata": "Q6890621"
+            },
+            {
+              "village_id": "CTR-04-05",
+              "name_en": "Ragimanipenta",
+              "name_te": "రాగిమణిపెంట",
+              "lat": 13.13621,
+              "lon": 78.91219,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490797",
+              "wikidata": "Q16344237"
+            },
+            {
+              "village_id": "CTR-04-06",
+              "name_en": "Thambuganipalle",
+              "name_te": "తంబుగానిపల్లె",
+              "lat": 13.21819,
+              "lon": 78.97609,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5897206872",
+              "wikidata": "Q15702430"
+            },
+            {
+              "village_id": "CTR-04-07",
+              "name_en": "Bodabandla",
+              "name_te": "బోడబండ్ల",
+              "lat": 13.16869,
+              "lon": 78.94609,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490793",
+              "wikidata": "Q13004560"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-05",
+          "name_en": "Palamaner",
+          "name_te": "పలమనేరు",
+          "lat": 13.20044,
+          "lon": 78.74770,
+          "border_state": "Tamil Nadu",
+          "alt_names": [
+            "Palamaneru",
+            "Palmaner"
+          ],
+          "alt_names_te": [],
+          "border_states": [
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Palamaneru",
+          "osm_ref": "relation/10240058",
+          "hq_osm_ref": "node/3196078260",
+          "wikidata": "Q58380205",
+          "villages": [
+            {
+              "village_id": "CTR-05-01",
+              "name_en": "Kolamasana Palle",
+              "name_te": "కొలమసాన పల్లె",
+              "lat": 13.14907,
+              "lon": 78.67320,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490878",
+              "wikidata": "Q12994637"
+            },
+            {
+              "village_id": "CTR-05-02",
+              "name_en": "Jagamarla",
+              "name_te": "జగమర్ల",
+              "lat": 13.22133,
+              "lon": 78.82439,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5897206842",
+              "wikidata": "Q15701560"
+            },
+            {
+              "village_id": "CTR-05-03",
+              "name_en": "Karidimadugu",
+              "name_te": "కరిడిమడుగు",
+              "lat": 13.12873,
+              "lon": 78.73858,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490823",
+              "wikidata": "Q12992907"
+            },
+            {
+              "village_id": "CTR-05-04",
+              "name_en": "Kurmoi",
+              "name_te": "కురుమోయి",
+              "lat": 13.16529,
+              "lon": 78.73562,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490813",
+              "wikidata": "Q6446170"
+            },
+            {
+              "village_id": "CTR-05-05",
+              "name_en": "Moram",
+              "name_te": "మొరం",
+              "lat": 13.17180,
+              "lon": 78.69336,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490806",
+              "wikidata": "Q13007070"
+            },
+            {
+              "village_id": "CTR-05-06",
+              "name_en": "Pengara Kunta",
+              "name_te": "పెనగరకుంట",
+              "lat": 13.17125,
+              "lon": 78.75822,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490819",
+              "wikidata": "Q13002857"
+            },
+            {
+              "village_id": "CTR-05-07",
+              "name_en": "Samudrapalle",
+              "name_te": "సముద్రపల్లె",
+              "lat": 13.15179,
+              "lon": 78.74870,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490825",
+              "wikidata": "Q16317353"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-06",
+          "name_en": "Venkatagirikota",
+          "name_te": "వెంకటగిరి కోట",
+          "lat": 13.00198,
+          "lon": 78.48686,
+          "border_state": "Karnataka, Tamil Nadu",
+          "alt_names": [],
+          "alt_names_te": [
+            "వెంకటగిరికోట"
+          ],
+          "border_states": [
+            "Karnataka",
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Venkatagirikota",
+          "osm_ref": "relation/10240056",
+          "hq_osm_ref": "node/3199140273",
+          "wikidata": "Q60366798",
+          "villages": [
+            {
+              "village_id": "CTR-06-01",
+              "name_en": "Boya Chinnaganna Palle",
+              "name_te": "బోయ చిన్నగన్న పల్లె",
+              "lat": 12.94054,
+              "lon": 78.58833,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5879486172",
+              "wikidata": "Q16312849"
+            },
+            {
+              "village_id": "CTR-06-02",
+              "name_en": "Thota Kanuma",
+              "name_te": "తోటకనుమ",
+              "lat": 13.07524,
+              "lon": 78.52662,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/3821614489",
+              "wikidata": "Q12999399"
+            },
+            {
+              "village_id": "CTR-06-03",
+              "name_en": "Kongatam",
+              "name_te": "కొంగటం",
+              "lat": 12.95423,
+              "lon": 78.45125,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5879488222",
+              "wikidata": "Q15693101"
+            },
+            {
+              "village_id": "CTR-06-04",
+              "name_en": "Gonumakulapalle",
+              "name_te": "గోనుమాకులపల్లె",
+              "lat": 13.01851,
+              "lon": 78.54051,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5734036117",
+              "wikidata": "Q12996193"
+            },
+            {
+              "village_id": "CTR-06-05",
+              "name_en": "Mudaramdoddi",
+              "name_te": "ముదరాందొడ్డి",
+              "lat": 12.97391,
+              "lon": 78.55641,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5734039525",
+              "wikidata": "Q13006591"
+            },
+            {
+              "village_id": "CTR-06-06",
+              "name_en": "Bairupalle",
+              "name_te": "బైరుపల్లె",
+              "lat": 12.96386,
+              "lon": 78.50582,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5879488201",
+              "wikidata": "Q13004331"
+            },
+            {
+              "village_id": "CTR-06-07",
+              "name_en": "Jounipalle",
+              "name_te": "జౌనిపల్లె",
+              "lat": 13.04142,
+              "lon": 78.49655,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490668",
+              "wikidata": "Q15702175"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-07",
+          "name_en": "Gangavaram",
+          "name_te": "గంగవరం",
+          "lat": 13.21938,
+          "lon": 78.73817,
+          "border_state": "Karnataka",
+          "alt_names": [
+            "Gangāvaram"
+          ],
+          "alt_names_te": [],
+          "border_states": [
+            "Karnataka"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Gangāvaram",
+          "osm_ref": "relation/10240059",
+          "hq_osm_ref": "node/5130998900",
+          "wikidata": "Q60366751",
+          "villages": [
+            {
+              "village_id": "CTR-07-01",
+              "name_en": "Pasupathur",
+              "name_te": "పసుపతూరు",
+              "lat": 13.22016,
+              "lon": 78.58777,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5495023374",
+              "wikidata": "Q16338569"
+            },
+            {
+              "village_id": "CTR-07-02",
+              "name_en": "Kalagatoor",
+              "name_te": "కలగటూరు",
+              "lat": 13.26063,
+              "lon": 78.70630,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5897305196",
+              "wikidata": "Q12992973"
+            },
+            {
+              "village_id": "CTR-07-03",
+              "name_en": "Keelapatla",
+              "name_te": "కీలపట్ల",
+              "lat": 13.23858,
+              "lon": 78.77487,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/8265320353",
+              "wikidata": "Q12993543"
+            },
+            {
+              "village_id": "CTR-07-04",
+              "name_en": "Melumoy",
+              "name_te": "మేలుమోయి",
+              "lat": 13.24162,
+              "lon": 78.73768,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5130998914",
+              "wikidata": "Q13006961"
+            },
+            {
+              "village_id": "CTR-07-05",
+              "name_en": "Maredupalle",
+              "name_te": "మారెడుపల్లె",
+              "lat": 13.21871,
+              "lon": 78.71659,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5884490675",
+              "wikidata": "Q16316357"
+            },
+            {
+              "village_id": "CTR-07-06",
+              "name_en": "Chowdireddipalli",
+              "name_te": null,
+              "lat": 13.21987,
+              "lon": 78.64949,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/13079623504",
+              "wikidata": null
+            },
+            {
+              "village_id": "CTR-07-07",
+              "name_en": "Devalampeta",
+              "name_te": null,
+              "lat": 13.24027,
+              "lon": 78.83145,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11459785416",
+              "wikidata": null
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-08",
+          "name_en": "Kuppam",
+          "name_te": "కుప్పం",
+          "lat": 12.74523,
+          "lon": 78.34433,
+          "border_state": "Tamil Nadu",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Kuppam",
+          "osm_ref": "relation/10240213",
+          "hq_osm_ref": "node/3312922678",
+          "wikidata": "Q58378201",
+          "villages": [
+            {
+              "village_id": "CTR-08-01",
+              "name_en": "Adavi Budugur",
+              "name_te": "అడవి బుడుగూరు",
+              "lat": 12.65640,
+              "lon": 78.43192,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5535621836",
+              "wikidata": "Q12990095"
+            },
+            {
+              "village_id": "CTR-08-02",
+              "name_en": "Noolakunta",
+              "name_te": "నూలకుంట",
+              "lat": 12.72411,
+              "lon": 78.40691,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5493388691",
+              "wikidata": "Q13001299"
+            },
+            {
+              "village_id": "CTR-08-03",
+              "name_en": "Paipalyam",
+              "name_te": "పైపాల్యం",
+              "lat": 12.68396,
+              "lon": 78.35385,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5879488233",
+              "wikidata": "Q16340161"
+            },
+            {
+              "village_id": "CTR-08-04",
+              "name_en": "Urlaobanapalle",
+              "name_te": "ఉర్లఓబనపల్లె",
+              "lat": 12.70692,
+              "lon": 78.31989,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5493388839",
+              "wikidata": "Q12991902"
+            },
+            {
+              "village_id": "CTR-08-05",
+              "name_en": "Pedda Bangarunatham",
+              "name_te": "పెద్ద బంగారునతం",
+              "lat": 12.71616,
+              "lon": 78.36652,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11476800112",
+              "wikidata": "Q13002713"
+            },
+            {
+              "village_id": "CTR-08-06",
+              "name_en": "Mittapalle",
+              "name_te": "మిట్టపల్లె",
+              "lat": 12.69133,
+              "lon": 78.40745,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5535621015",
+              "wikidata": "Q13006333"
+            },
+            {
+              "village_id": "CTR-08-07",
+              "name_en": "Chekkunatham",
+              "name_te": "చెక్కునతం",
+              "lat": 12.66914,
+              "lon": 78.37541,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5535621019",
+              "wikidata": "Q12997289"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-09",
+          "name_en": "Santhipuram",
+          "name_te": "శాంతిపురం",
+          "lat": 12.87303,
+          "lon": 78.40518,
+          "border_state": "Karnataka",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Karnataka"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Santhipuram",
+          "osm_ref": "relation/19894417",
+          "hq_osm_ref": "node/5782581101",
+          "wikidata": "Q60366801",
+          "villages": [
+            {
+              "village_id": "CTR-09-01",
+              "name_en": "Bellakogila",
+              "name_te": "బెల్లకోగిల",
+              "lat": 12.92960,
+              "lon": 78.35668,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5493388648",
+              "wikidata": "Q16317947"
+            },
+            {
+              "village_id": "CTR-09-02",
+              "name_en": "Rallabaduguru",
+              "name_te": "రాళ్లబడుగూరు",
+              "lat": 12.85645,
+              "lon": 78.34254,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5782581127",
+              "wikidata": "Q16344702"
+            },
+            {
+              "village_id": "CTR-09-03",
+              "name_en": "Nanjampeta",
+              "name_te": "నంజంపేట",
+              "lat": 12.82447,
+              "lon": 78.44218,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5782581360",
+              "wikidata": "Q15704883"
+            },
+            {
+              "village_id": "CTR-09-04",
+              "name_en": "Kadapalle",
+              "name_te": "కదపల్లె",
+              "lat": 12.82343,
+              "lon": 78.37531,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5782581119",
+              "wikidata": "Q12992702"
+            },
+            {
+              "village_id": "CTR-09-05",
+              "name_en": "Dandikuppam",
+              "name_te": "దందికుప్పం",
+              "lat": 12.87011,
+              "lon": 78.43873,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5493388622",
+              "wikidata": "Q12999532"
+            },
+            {
+              "village_id": "CTR-09-06",
+              "name_en": "Bendanakuppam",
+              "name_te": "బెండనకుప్పం",
+              "lat": 12.89822,
+              "lon": 78.35469,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5493388646",
+              "wikidata": "Q13004246"
+            },
+            {
+              "village_id": "CTR-09-07",
+              "name_en": "Gundusettipalle",
+              "name_te": "గుండుసెట్టిపల్లె",
+              "lat": 12.89760,
+              "lon": 78.42683,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5493388633",
+              "wikidata": "Q15698309"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-10",
+          "name_en": "Nagari",
+          "name_te": "నగరి",
+          "lat": 13.32063,
+          "lon": 79.58529,
+          "border_state": "Tamil Nadu",
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Nagari",
+          "osm_ref": "relation/10237253",
+          "hq_osm_ref": "node/5518552516",
+          "wikidata": "Q58375519",
+          "villages": [
+            {
+              "village_id": "CTR-10-01",
+              "name_en": "Agaram",
+              "name_te": "అగరం",
+              "lat": 13.33169,
+              "lon": 79.64215,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5518559721",
+              "wikidata": "Q12990000"
+            },
+            {
+              "village_id": "CTR-10-02",
+              "name_en": "Taduku",
+              "name_te": "తడుకు",
+              "lat": 13.27221,
+              "lon": 79.58874,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5494665802",
+              "wikidata": "Q15702480"
+            },
+            {
+              "village_id": "CTR-10-03",
+              "name_en": "Mudipalle",
+              "name_te": "ముదిపల్లె",
+              "lat": 13.29303,
+              "lon": 79.55427,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5494665796",
+              "wikidata": "Q6931822"
+            },
+            {
+              "village_id": "CTR-10-04",
+              "name_en": "Oranthangal Gollakuppam",
+              "name_te": "ఒరాంతంగళ్ గొల్లకుప్పం",
+              "lat": 13.28761,
+              "lon": 79.62575,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5494665799",
+              "wikidata": "Q12992400"
+            },
+            {
+              "village_id": "CTR-10-05",
+              "name_en": "Adavikothuru",
+              "name_te": "అడవికొత్తూరు",
+              "lat": 13.33875,
+              "lon": 79.55057,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5518552506",
+              "wikidata": "Q15688289"
+            },
+            {
+              "village_id": "CTR-10-06",
+              "name_en": "Mangadu",
+              "name_te": "మనగడు",
+              "lat": 13.33745,
+              "lon": 79.60707,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5518559332",
+              "wikidata": "Q16343060"
+            },
+            {
+              "village_id": "CTR-10-07",
+              "name_en": "Veerakaverirajupuram",
+              "name_te": "వీరకావేరిరాజుపురం",
+              "lat": 13.29107,
+              "lon": 79.58326,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5494665795",
+              "wikidata": "Q13009681"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-11",
+          "name_en": "Karvetinagar",
+          "name_te": "కార్వేటినగరం",
+          "lat": 13.42120,
+          "lon": 79.44718,
+          "border_state": "Tamil Nadu",
+          "alt_names": [],
+          "alt_names_te": [
+            "కార్వేటి నగరం"
+          ],
+          "border_states": [
+            "Tamil Nadu"
+          ],
+          "coord_source": "hq_place_node",
+          "hq_name": "Karvetinagar",
+          "osm_ref": "relation/10237251",
+          "hq_osm_ref": "node/245620993",
+          "wikidata": "Q6373773",
+          "villages": [
+            {
+              "village_id": "CTR-11-01",
+              "name_en": "Erramrajupalle",
+              "name_te": "ఎర్రమరాజుపల్లె",
+              "lat": 13.42453,
+              "lon": 79.34615,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5651180179",
+              "wikidata": "Q12992152"
+            },
+            {
+              "village_id": "CTR-11-02",
+              "name_en": "Kollagunta",
+              "name_te": "కొల్లగుంట",
+              "lat": 13.34156,
+              "lon": 79.42187,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5520175357",
+              "wikidata": "Q19462844"
+            },
+            {
+              "village_id": "CTR-11-03",
+              "name_en": "Damodara Maharajapuram",
+              "name_te": "దామోదర మహారాజపురం",
+              "lat": 13.39051,
+              "lon": 79.47310,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5520175324",
+              "wikidata": "Q15704123"
+            },
+            {
+              "village_id": "CTR-11-04",
+              "name_en": "Rajakumaravenkata Bahadurpet",
+              "name_te": "రాజకుమారవేంకట బహదూర్‌పేట్",
+              "lat": 13.39602,
+              "lon": 79.42191,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5520175220",
+              "wikidata": "Q13007731"
+            },
+            {
+              "village_id": "CTR-11-05",
+              "name_en": "Alathur",
+              "name_te": "అలతూరు",
+              "lat": 13.36456,
+              "lon": 79.40575,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5520175365",
+              "wikidata": "Q12990742"
+            },
+            {
+              "village_id": "CTR-11-06",
+              "name_en": "Gazanki",
+              "name_te": "గజంకి",
+              "lat": 13.39858,
+              "lon": 79.35157,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5651180186",
+              "wikidata": "Q12995212"
+            },
+            {
+              "village_id": "CTR-11-07",
+              "name_en": "Kethumatmaharajapuram",
+              "name_te": "కేతుమత్‌మహారాజపురం",
+              "lat": 13.38425,
+              "lon": 79.45521,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5520175325",
+              "wikidata": "Q12993969"
+            }
+          ]
+        },
+        {
+          "mandal_id": "CTR-12",
+          "name_en": "Pulicherla",
+          "name_te": "పులిచెర్ల",
+          "lat": 13.60050,
+          "lon": 79.04104,
+          "border_state": null,
+          "alt_names": [],
+          "alt_names_te": [],
+          "border_states": [],
+          "coord_source": "hq_place_node",
+          "hq_name": "Pulicherla",
+          "osm_ref": "relation/10235791",
+          "hq_osm_ref": "node/5602292002",
+          "wikidata": "Q60366771",
+          "villages": [
+            {
+              "village_id": "CTR-12-01",
+              "name_en": "Kavetigaripalle",
+              "name_te": "కావేటిగారిపల్లె",
+              "lat": 13.53490,
+              "lon": 79.09352,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/11466357774",
+              "wikidata": "Q12993398"
+            },
+            {
+              "village_id": "CTR-12-02",
+              "name_en": "Kallur",
+              "name_te": "కల్లూరు",
+              "lat": 13.55863,
+              "lon": 78.99840,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5602291980",
+              "wikidata": "Q6353958"
+            },
+            {
+              "village_id": "CTR-12-03",
+              "name_en": "Gaddamvaripalle",
+              "name_te": "గడ్డంవారిపల్లె",
+              "lat": 13.58389,
+              "lon": 79.09833,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5602292137",
+              "wikidata": "Q12995277"
+            },
+            {
+              "village_id": "CTR-12-04",
+              "name_en": "Ramireddigaripalle",
+              "name_te": "రామిరెడ్డిగారిపల్లె",
+              "lat": 13.59482,
+              "lon": 79.08472,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5602292135",
+              "wikidata": "Q13008086"
+            },
+            {
+              "village_id": "CTR-12-05",
+              "name_en": "Bandaruvaripalle",
+              "name_te": "బండారువారిపల్లె",
+              "lat": 13.58983,
+              "lon": 79.04365,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5602292004",
+              "wikidata": "Q13003605"
+            },
+            {
+              "village_id": "CTR-12-06",
+              "name_en": "Mangalampeta",
+              "name_te": "మంగళంపేట",
+              "lat": 13.57742,
+              "lon": 79.09357,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "village",
+              "osm_ref": "node/5602292140",
+              "wikidata": "Q19672788"
+            },
+            {
+              "village_id": "CTR-12-07",
+              "name_en": "Ayyavandlapalle",
+              "name_te": "అయ్యవాండ్లపల్లె",
+              "lat": 13.59770,
+              "lon": 79.00349,
+              "alt_names": [],
+              "alt_names_te": [],
+              "place": "hamlet",
+              "osm_ref": "node/5602291997",
+              "wikidata": "Q12990638"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Counts - SKL: 12 mandals / 84 villages; NTR: 12 mandals / 84 villages; CTR: 12 mandals / 84 villages; total 36 mandals, 252 villages.",
+    "OSM admin levels verified: Andhra Pradesh = relation 2022095 (admin_level=4); Srikakulam District (relation 2022096), NTR District (relation 14000341) and Chittoor District (relation 2022304) are admin_level=5; mandals are admin_level=6 relations named '<X> Mandal'.",
+    "Boundaries are OSM's current (post-2022) ones. Cross-check: Wikidata P131 (located in) of every selected mandal names the same post-2022 district (all 36 match).",
+    "OSM coverage: inside the district areas Overpass returned 30 admin_level=6 relations for Srikakulam, 17 for NTR (Vijayawada is mapped as one 'Vijayawada Urban Mandal') and 27 for Chittoor. Official mandal lists may differ; only mandals mapped in OSM were used. 12 mandals per district were picked for geographic spread (district HQ, interior, coast, state borders).",
+    "District lat/lon: area-weighted centroid of the OSM boundary polygon for SKL and CTR. For NTR the centroid falls outside the strongly concave boundary, so lat/lon is the nearest 0.01-degree grid point inside the district that is at least ~3 km from its edge (coord_source=interior_point_nearest_centroid).",
+    "Mandal lat/lon: the mandal HQ place node (place=city/town/village) inside the mandal; hq_name and hq_osm_ref identify it. Exception: NTR-01 Vijayawada Rural has no matching HQ place node inside its polygon (the HQ is Vijayawada city), so it uses the mandal area centroid (coord_source=admin_area_centroid).",
+    "border_state is from OSM topology: the mandal relation shares boundary ways with the neighbouring state's admin_level=4 relation (shared length 4.9-83.9 km for flagged mandals). CTR-06 Venkatagirikota touches both Karnataka and Tamil Nadu, so border_state is the comma-joined string 'Karnataka, Tamil Nadu' and border_states (list) holds both. null = no shared boundary with another state in OSM.",
+    "Villages: place=village/hamlet nodes inside the mandal area (Overpass area query), 7 per mandal. Nodes whose name:te romanises consistently with the English name were preferred, then picks were spread by farthest-point sampling from the HQ. Names with 'Hw', 'Colony', brackets or digits, and names repeated within a mandal, were skipped.",
+    "Telugu coverage (OSM name:te only): districts 3/3, mandals 36/36, villages 250/252. Missing name:te in OSM: CTR-07-06 Chowdireddipalli, CTR-07-07 Devalampeta.",
+    "alt_names = English spelling variants: OSM tags (name vs name:en, alt_name, old_name, official_name), the mandal HQ node's name when it differs from the mandal name (e.g. Ranastalam/Ranasthalam, Kothuru/Kotturu, Palamaner/Palamaneru, Meliaputti/Meliyaputti), and Wikidata English labels/aliases that differ (e.g. Chicacole, Jaggaiahpeta, Thotada, Booragam). OSM itself carries very few alt_name/old_name tags in these districts. alt_names_te = Telugu variants from the HQ node or Wikidata labels/aliases (e.g. ఆమదాలవలస vs ఆముదాలవలస).",
+    "Wikidata cross-check (query.wikidata.org, CC0, 2026-10-21): 249/252 villages have a wikidata tag; their OSM coordinates are within 1.8 km of Wikidata P625 (median 0.10 km). Mandal HQ coordinates are within 1.4 km of the mandal item's P625 except: NTR-01 Vijayawada Rural 9.3 km; CTR-12 Pulicherla 4.4 km. Pulicherla's Wikidata alias 'Pulicherla H/O Reddivaripalle mandal' suggests the office is in Reddivaripalle; the Pulicherla town node is kept because it matches the mandal name. Vijayawada Rural uses the area centroid (see above).",
+    "Data conflicts handled: OSM node 5487322128 in Kotabommali is named 'Gangavaram' but has name:te గంగరాం and Wikidata label 'Gangaram', so it was left out. The Wikidata Telugu label for NTR-10-04 Gullapudi (Q15699292) reads గొల్లపూడి (Gollapudi, a different village, see NTR-01-02), so it was not used. These English/Telugu mismatches were kept as real-world variation: SKL-06-05 Derasan (te దెరసం; Wikidata 'Derasam' is in alt_names), SKL-08-04 Boddavada (te బొద్దబడ; Wikidata 'Boddabada' is in alt_names), CTR-03-02 Chitipiralla (te చిదిపిరాళ్ల, i.e. Chidipiralla).",
+    "Diacritics: OSM name 'Gangāvaram' (CTR-07 HQ node) is ASCII-folded in name_en and the original is kept in alt_names.",
+    "Repeated English names across the gazetteer (real ambiguity, useful for disambiguation tests): Singupuram, Venkatapuram. Note also Kotturu village in Vijayawada Rural vs the Kothuru mandal (HQ node 'Kotturu') in Srikakulam.",
+    "Extra fields beyond the requested schema, kept for provenance/verification: alt_names_te, border_states, coord_source, hq_name, osm_ref, hq_osm_ref, wikidata, place. osm_ref is 'node/<id>' or 'relation/<id>' on openstreetmap.org.",
+    "Licence: OSM data is ODbL; any map or redistribution must credit 'OpenStreetMap contributors'. Wikidata is CC0."
+  ]
+}
