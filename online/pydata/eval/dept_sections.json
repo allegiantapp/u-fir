@@ -1,0 +1,66 @@
+{
+ "question": "Would the sections the officer actually used have been suggested?",
+ "method": "Each test case is given suggestions built only from cases registered before it.",
+ "test_period": "01 Jul 2026 to 31 Oct 2026",
+ "cases_tested": 837,
+ "first_suggestion_was_the_charge_used": 0.8614,
+ "charge_used_was_in_top_3": 0.9821,
+ "cases_with_no_earlier_similar_case": 0,
+ "by_kind_of_crime": [
+  {
+   "nature": "Duty Paid - Liquor",
+   "cases": 316,
+   "first": 0.823,
+   "top3": 0.972
+  },
+  {
+   "nature": "Illicitly Distilled - Liquor",
+   "cases": 274,
+   "first": 0.978,
+   "top3": 0.989
+  },
+  {
+   "nature": "Fermented Jaggery Wash",
+   "cases": 151,
+   "first": 0.709,
+   "top3": 1.0
+  },
+  {
+   "nature": "Public Consumption",
+   "cases": 86,
+   "first": 0.988,
+   "top3": 0.988
+  },
+  {
+   "nature": "Duty Paid - Beer",
+   "cases": 4,
+   "first": 0.0,
+   "top3": 0.75
+  },
+  {
+   "nature": "A4 Shops - MRP Violation",
+   "cases": 3,
+   "first": 0.0,
+   "top3": 1.0
+  },
+  {
+   "nature": "Dry Ganja",
+   "cases": 1,
+   "first": 1.0,
+   "top3": 1.0
+  },
+  {
+   "nature": "Non-Duty Paid - Liquor",
+   "cases": 1,
+   "first": 0.0,
+   "top3": 1.0
+  },
+  {
+   "nature": "A4 Shops - Un-authorized storage of Liquor",
+   "cases": 1,
+   "first": 0.0,
+   "top3": 0.0
+  }
+ ],
+ "note": "The answer is what officers charged, in one standard spelling. Stations differ in habit, so a miss is not always an error; it can be a difference worth reviewing."
+}

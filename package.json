@@ -1,12 +1,15 @@
 {
   "name": "ufir-online",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "u-FIR online view-only copy (Node.js). The full app is the Python backend in backend/.",
+  "description": "u-FIR online copy: the real u-FIR (backend/ufir) running inside Node.js with Pyodide.",
   "main": "online/server.js",
   "scripts": {
     "start": "node online/server.js",
     "build": "node -e \"console.log('online/dist is prebuilt; nothing to build')\""
+  },
+  "dependencies": {
+    "pyodide": "314.0.8"
   },
   "engines": { "node": ">=18" }
 }

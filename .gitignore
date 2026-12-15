@@ -40,3 +40,6 @@ _backup/
 # Hosted demo: only the locked bundle is committed, never the plain one or its key
 deploy/data.tar.gz
 deploy/DATA_KEY.txt
+
+# Online copy: the database it saves while running
+online/runtime/

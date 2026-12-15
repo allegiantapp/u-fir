@@ -1,0 +1,52 @@
+{
+ "method": "Three risk models, each a time-split backtest on the department's own records.",
+ "test_year": "2025-07-01 to 2026-07-01",
+ "person": {
+  "question": "Booked again within 12 months?",
+  "train_rows": 20722,
+  "n": 3482,
+  "base_rate": 0.2369,
+  "accuracy": 0.8323,
+  "accuracy_if_always_no": 0.7631,
+  "precision_top5pct": 0.931,
+  "auc": 0.887,
+  "threshold": 0.375,
+  "precision": 0.5774,
+  "recall": 0.7552,
+  "precision_top10pct": 0.8592,
+  "recall_top10pct": 0.3624,
+  "lift_vs_random": 3.63
+ },
+ "outlet": {
+  "question": "Fails its next decoy check?",
+  "train_rows": 1608,
+  "n": 396,
+  "base_rate": 0.1515,
+  "accuracy": 0.8611,
+  "accuracy_if_always_no": 0.8485,
+  "precision_top5pct": 0.6316,
+  "auc": 0.7412,
+  "threshold": 0.3,
+  "precision": 0.549,
+  "recall": 0.4667,
+  "precision_top20pct": 0.4177,
+  "recall_top20pct": 0.55,
+  "lift_vs_random": 2.76
+ },
+ "place": {
+  "question": "Excise offence in this village next month?",
+  "train_rows": 9072,
+  "n": 3024,
+  "base_rate": 0.3677,
+  "accuracy": 0.7007,
+  "accuracy_if_always_no": 0.6323,
+  "precision_top5pct": 0.8675,
+  "auc": 0.7025,
+  "threshold": 0.325,
+  "precision": 0.5194,
+  "recall": 0.6511,
+  "precision_top10pct": 0.7682,
+  "recall_top10pct": 0.2086,
+  "lift_vs_random": 2.09
+ }
+}

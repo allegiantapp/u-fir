@@ -1,0 +1,250 @@
+{
+ "generated_at": "2026-10-21T22:39:38",
+ "data": "synthetic (seeded simulation); see answer_key/stats.json",
+ "extraction": {
+  "all": {
+   "persons": {
+    "precision": 1.0,
+    "recall": 0.986,
+    "f1": 0.993,
+    "support": 1708
+   },
+   "seizures": {
+    "precision": 0.983,
+    "recall": 0.983,
+    "f1": 0.983,
+    "support": 1102
+   },
+   "vehicles": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 469
+   },
+   "sections": {
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.974,
+    "support": 1011
+   },
+   "field_accuracy": {
+    "father": 1.0,
+    "age": 1.0,
+    "residence": 0.993
+   }
+  },
+  "en": {
+   "persons": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 1461
+   },
+   "seizures": {
+    "precision": 0.984,
+    "recall": 0.984,
+    "f1": 0.984,
+    "support": 931
+   },
+   "vehicles": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 389
+   },
+   "sections": {
+    "precision": 1.0,
+    "recall": 0.961,
+    "f1": 0.98,
+    "support": 830
+   },
+   "field_accuracy": {
+    "father": 1.0,
+    "age": 1.0,
+    "residence": 0.995
+   }
+  },
+  "mixed": {
+   "persons": {
+    "precision": 1.0,
+    "recall": 0.884,
+    "f1": 0.938,
+    "support": 207
+   },
+   "seizures": {
+    "precision": 0.97,
+    "recall": 0.97,
+    "f1": 0.97,
+    "support": 132
+   },
+   "vehicles": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 70
+   },
+   "sections": {
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.974,
+    "support": 139
+   },
+   "field_accuracy": {
+    "father": 1.0,
+    "age": 1.0,
+    "residence": 0.983
+   }
+  },
+  "te": {
+   "persons": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 40
+   },
+   "seizures": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 39
+   },
+   "vehicles": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 10
+   },
+   "sections": {
+    "precision": 1.0,
+    "recall": 0.714,
+    "f1": 0.833,
+    "support": 42
+   },
+   "field_accuracy": {
+    "father": 1.0,
+    "age": 1.0,
+    "residence": 1.0
+   }
+  },
+  "engine": [
+   "rules"
+  ]
+ },
+ "resolution": {
+  "mentions_evaluated": 12876,
+  "true_people": 3744,
+  "predicted_people": 4007,
+  "pairwise": {
+   "precision": 0.985,
+   "recall": 0.9446,
+   "f1": 0.9644
+  },
+  "bcubed": {
+   "precision": 0.9906,
+   "recall": 0.9576
+  },
+  "repeat_offenders": {
+   "true": 1470,
+   "flagged": 1463,
+   "precision": 0.9891,
+   "recall": 0.9707
+  }
+ },
+ "networks": {
+  "hidden_networks": 24,
+  "detected_networks": 33,
+  "recovered(jaccard>=0.5)": 24,
+  "mean_best_jaccard": 0.819
+ },
+ "sections": {
+  "cases": 500,
+  "top1_in_charged_sections": 0.924,
+  "all_charged_sections_in_top3": 0.99,
+  "section_recall_at3": 0.9928,
+  "note": "Ground truth is what officers actually charged; stations differ in habit (Prohibition Act vs Excise Act for arrack)."
+ },
+ "risk": {
+  "method": "Three risk models, each a time-split backtest on the department's own records.",
+  "test_year": "2025-07-01 to 2026-07-01",
+  "person": {
+   "question": "Booked again within 12 months?",
+   "train_rows": 20722,
+   "n": 3482,
+   "base_rate": 0.2369,
+   "accuracy": 0.8323,
+   "accuracy_if_always_no": 0.7631,
+   "precision_top5pct": 0.931,
+   "auc": 0.887,
+   "threshold": 0.375,
+   "precision": 0.5774,
+   "recall": 0.7552,
+   "precision_top10pct": 0.8592,
+   "recall_top10pct": 0.3624,
+   "lift_vs_random": 3.63
+  },
+  "outlet": {
+   "question": "Fails its next decoy check?",
+   "train_rows": 1608,
+   "n": 396,
+   "base_rate": 0.1515,
+   "accuracy": 0.8611,
+   "accuracy_if_always_no": 0.8485,
+   "precision_top5pct": 0.6316,
+   "auc": 0.7412,
+   "threshold": 0.3,
+   "precision": 0.549,
+   "recall": 0.4667,
+   "precision_top20pct": 0.4177,
+   "recall_top20pct": 0.55,
+   "lift_vs_random": 2.76
+  },
+  "place": {
+   "question": "Excise offence in this village next month?",
+   "train_rows": 9072,
+   "n": 3024,
+   "base_rate": 0.3677,
+   "accuracy": 0.7007,
+   "accuracy_if_always_no": 0.6323,
+   "precision_top5pct": 0.8675,
+   "auc": 0.7025,
+   "threshold": 0.325,
+   "precision": 0.5194,
+   "recall": 0.6511,
+   "precision_top10pct": 0.7682,
+   "recall_top10pct": 0.2086,
+   "lift_vs_random": 2.09
+  }
+ },
+ "dataset": {
+  "cases": 8433,
+  "people_in_records": 3744,
+  "accused_mentions_in_register": 11192,
+  "documents": 1497,
+  "document_cases": 400,
+  "outlets": 277,
+  "decoy_checks": 2004,
+  "networks": 24,
+  "stations": 15,
+  "cases_by_category": {
+   "illicit_distillation": 1926,
+   "belt_shop": 1227,
+   "id_liquor_transport": 2092,
+   "ganja": 965,
+   "ndpl_transport": 1501,
+   "fermented_wash": 722
+  },
+  "cases_by_year_index": {
+   "0": 1556,
+   "1": 1591,
+   "2": 1912,
+   "3": 1690,
+   "4": 1684
+  },
+  "repeat_offenders(>=2 cases)": 1470,
+  "documents_by_language": {
+   "en": 1286,
+   "mixed": 181,
+   "te": 30
+  }
+ }
+}

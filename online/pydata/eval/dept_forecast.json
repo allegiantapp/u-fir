@@ -1,0 +1,147 @@
+{
+ "question": "Will this village see at least one excise case next month?",
+ "data": "Department test register only. No sample data, no outside data.",
+ "model": "dept-lgbm-2026.12",
+ "villages": 1300,
+ "months_of_data": 22,
+ "period": "Jan 2025 to Oct 2026",
+ "trained_on": "Jul 2025 to Jun 2026 (15600 village-months)",
+ "tested_on": "Jul 2026 to Oct 2026 (5200 village-months, never seen in training)",
+ "test_months": [
+  "Jul 2026",
+  "Aug 2026",
+  "Sep 2026",
+  "Oct 2026"
+ ],
+ "model_result": {
+  "villages_with_a_case_share": 0.1137,
+  "auc": 0.7986,
+  "top10pct_had_a_case": 0.4327,
+  "top10pct_share_of_all_affected_villages": 0.3807,
+  "times_better_than_chance": 3.81,
+  "of_top_20_each_month_had_a_case": [
+   12,
+   12,
+   9,
+   9
+  ],
+  "of_top_20_average": 10.5
+ },
+ "simple_rule_result": {
+  "villages_with_a_case_share": 0.1137,
+  "auc": 0.7036,
+  "top10pct_had_a_case": 0.3731,
+  "top10pct_share_of_all_affected_villages": 0.3283,
+  "times_better_than_chance": 3.28,
+  "of_top_20_each_month_had_a_case": [
+   13,
+   14,
+   10,
+   11
+  ],
+  "of_top_20_average": 12.0
+ },
+ "simple_rule": "Rank villages by the number of cases in the last 3 months.",
+ "model_beats_simple_rule": false,
+ "verdict": "The model ranks the wider list (top 10% of villages) better; for the 20 worst villages the simple rule does as well or better.",
+ "forecast_month": "November 2026",
+ "top_villages": [
+  {
+   "village": "West Yadavalli",
+   "mandal": "Lingapalem",
+   "chance": 0.824,
+   "cases_last_3_months": 7
+  },
+  {
+   "village": "Marripudi",
+   "mandal": "Rangampeta",
+   "chance": 0.787,
+   "cases_last_3_months": 8
+  },
+  {
+   "village": "Gadarada",
+   "mandal": "Korukonda",
+   "chance": 0.777,
+   "cases_last_3_months": 6
+  },
+  {
+   "village": "Burugupudi",
+   "mandal": "Korukonda",
+   "chance": 0.718,
+   "cases_last_3_months": 7
+  },
+  {
+   "village": "Devarapalli",
+   "mandal": "Devarapalle",
+   "chance": 0.693,
+   "cases_last_3_months": 9
+  },
+  {
+   "village": "Kanupuru",
+   "mandal": "Korukonda",
+   "chance": 0.676,
+   "cases_last_3_months": 3
+  },
+  {
+   "village": "Butchempeta",
+   "mandal": "Korukonda",
+   "chance": 0.625,
+   "cases_last_3_months": 7
+  },
+  {
+   "village": "Elakolanu",
+   "mandal": "Rangampeta",
+   "chance": 0.622,
+   "cases_last_3_months": 8
+  },
+  {
+   "village": "Nidadavole Town",
+   "mandal": "Nidadavole Municipality",
+   "chance": 0.591,
+   "cases_last_3_months": 6
+  },
+  {
+   "village": "Kotikesavaram",
+   "mandal": "Korukonda",
+   "chance": 0.583,
+   "cases_last_3_months": 2
+  },
+  {
+   "village": "Kamavarapukota",
+   "mandal": "Kamavarapukota",
+   "chance": 0.575,
+   "cases_last_3_months": 6
+  },
+  {
+   "village": "Dowleswaram",
+   "mandal": "Rajamahendravaram Rural",
+   "chance": 0.572,
+   "cases_last_3_months": 5
+  },
+  {
+   "village": "Srikrishnapatnam",
+   "mandal": "Rajanagaram",
+   "chance": 0.557,
+   "cases_last_3_months": 2
+  },
+  {
+   "village": "Venkatanagaram",
+   "mandal": "Rajamahendravaram Rural",
+   "chance": 0.552,
+   "cases_last_3_months": 0
+  },
+  {
+   "village": "Katheru",
+   "mandal": "Rajamahendravaram Rural",
+   "chance": 0.55,
+   "cases_last_3_months": 3
+  }
+ ],
+ "cases_left_out_no_village_recorded": 338,
+ "limits": [
+  "Only 22 months of history, from 14 stations in 2 districts.",
+  "Seasonal patterns (festivals, harvest months) cannot be learned from under two years.",
+  "It forecasts where cases are booked, which also depends on where raids are carried out.",
+  "A forecast is a prompt for patrol planning, not proof against anyone."
+ ]
+}

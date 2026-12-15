@@ -1,0 +1,108 @@
+{
+ "loaded_at": "2026-12-09T12:06:24",
+ "source": "Datasets for u-FIR (1).zip",
+ "rows_read": 5098,
+ "cases_loaded": 5098,
+ "rows_not_loaded": [],
+ "period": {
+  "from": "2025-01-01",
+  "to": "2026-10-31"
+ },
+ "districts": 2,
+ "stations": 14,
+ "mandals": 52,
+ "villages": 1300,
+ "cases_by_station": {
+  "Bhimadole, Eluru": 167,
+  "Chintalapudi, Eluru": 711,
+  "Devarapalli, East Godavari": 249,
+  "Eluru, Eluru": 211,
+  "Jangareddy Gudem, Eluru": 253,
+  "Kaikaluru, Eluru": 208,
+  "Korukonda, East Godavari": 710,
+  "Kovvuru, East Godavari": 188,
+  "Nidadavolu, East Godavari": 226,
+  "Nuzvid, Eluru": 342,
+  "Polavaram, Eluru": 223,
+  "Rajamahendravaram (North), East Godavari": 494,
+  "Rajamahendravaram (South), East Godavari": 781,
+  "Rangampeta, East Godavari": 335
+ },
+ "cases_by_nature": {
+  "Illicitly Distilled - Liquor": 1781,
+  "Duty Paid - Liquor": 1490,
+  "Fermented Jaggery Wash": 1051,
+  "Public Consumption": 657,
+  "Non-Duty Paid - Liquor": 31,
+  "A4 Shops - MRP Violation": 13,
+  "Toddy Samples - TCS": 11,
+  "Duty Paid - Beer": 10,
+  "Black Jaggery": 10,
+  "Non-Duty Paid - Beer": 9,
+  "A4 Shops - Permitting Consumption of Liquor in the licensed premises": 8,
+  "Dry Ganja": 5,
+  "A4 Shops - Un-authorized storage of Liquor": 4,
+  "Bars - Sample drawn for dilution Check": 3,
+  "A4 Shops - Sample drawn for dilution Check": 3,
+  "A4 Shops - Non-adherence of Business hours": 2,
+  "A4 Shops - Double Door Exit": 1,
+  "A4 Shops - Sales by other than nowkarnama": 1,
+  "Bars - Non-adherence of Business hours": 1,
+  "Narcotics Drugs & Psychotropic Substances": 1,
+  "A4 Shops - Non production of Records / License / Nowkarnama": 1,
+  "A4 Shops - Dilution of Liquor": 1,
+  "Rectified Spirit": 1,
+  "A4 Shops - Loose Sale": 1,
+  "Toddy Samples - TFT": 1,
+  "A4 Shops - Underage Sale": 1
+ },
+ "accused": {
+  "entries": 5619,
+  "arrested": 4181,
+  "to_be_arrested": 1438,
+  "cases_with_nobody_named": 390
+ },
+ "sections": {
+  "ways_written": 91,
+  "after_tidying": 73,
+  "sections_read": 9960,
+  "found_in_verified_list": 9959,
+  "cases_without_a_section_read": 17
+ },
+ "seizures": {
+  "entries": 5386,
+  "litres": 761169.9,
+  "kgs": 33304.1
+ },
+ "vehicles": {
+  "counted_in_register": 230,
+  "registration_numbers_found_in_text": 66
+ },
+ "map_points": {
+  "cases_with_a_point": 5098,
+  "sharing_a_placeholder_point": 38,
+  "cases_without_village": 338
+ },
+ "check_against_sheet_total": {
+  "litres": {
+   "sheet_total_row": 761169.946,
+   "sum_of_rows": 761169.946,
+   "match": true
+  },
+  "kgs": {
+   "sheet_total_row": 33304.07,
+   "sum_of_rows": 33304.07,
+   "match": true
+  },
+  "nos": {
+   "sheet_total_row": 2366.0,
+   "sum_of_rows": 2369.07,
+   "match": false
+  },
+  "vehicles": {
+   "sheet_total_row": 230.0,
+   "sum_of_rows": 230.0,
+   "match": true
+  }
+ }
+}
