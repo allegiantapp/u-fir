@@ -34,7 +34,14 @@ const ready = (async () => {
   const t0 = Date.now();
   const { loadPyodide } = await import("pyodide");
   const indexURL = path.dirname(require.resolve("pyodide/package.json")) + path.sep;
-  py = await loadPyodide({ indexURL, packageCacheDir: path.join(PY, "packages") });
+  // Hosting panels (Hostinger) start the app without a usable keyboard input, so give Python an empty
+  // one and send its printed output to the log, instead of letting Pyodide open the process streams.
+  py = await loadPyodide({
+    indexURL, packageCacheDir: path.join(PY, "packages"),
+    stdin: () => null,
+    stdout: (s) => console.log(s),
+    stderr: (s) => console.error(s),
+  });
   await py.loadPackage(PACKAGES, { messageCallback: () => {}, errorCallback: (e) => log(e) });
   const site = py.runPython("import site; site.getsitepackages()[0]");
   for (const w of fs.readdirSync(path.join(PY, "wheels"))) {
